@@ -85,6 +85,7 @@ Geo.toolbar(G1,function(o){return new Geo.TypeLayer(window.DATA.points,o)},{});
 var m2=Lf.map("map3").setView([21.0,105.8],11),G2=Geo.init(m2,"hn",{types:true,bands:true,cat:true});
 Geo.toolbar(G2,function(o){return new Geo.TypeLayer(N.hnPts,o)},{});
 N.hnStations.forEach(function(s){Geo.stMarker(s.lat,s.lng,{color:"#c2410c"}).bindTooltip(s.n,{permanent:true,direction:"right",offset:[0,0],className:"stl"}).bindPopup("<b>"+s.n+"</b><br>"+(s.line==="2A"?"Line 2A":"Line 3")+" (OSM, unverified)<br>"+s.lat.toFixed(5)+", "+s.lng.toFixed(5)).addTo(m2)});
+if(window.NETALL&&window.NETALL.hn){window.NETALL.hn.lines.forEach(function(l){var o=l.st==="op";l.ls.forEach(function(seg){Lf.polyline(seg,{color:o?"#0079b8":l.st==="uc"?"#dc2626":"#7c8795",weight:o?3:l.st==="uc"?2:1.3,opacity:o?.9:.65,dashArray:o?null:l.st==="uc"?"7 5":"2 5"}).bindPopup("<b>"+(l.name||l.code)+"</b> ("+l.st+")").addTo(m2)})})}
 var ch={};function mk(id,cfg){if(ch[id])ch[id].destroy();ch[id]=new Chart($(id).getContext("2d"),cfg)}
 var D=window.DATA||{};
 function tbl(id,head,rows){$(id).innerHTML="<thead><tr>"+head.map(function(h){return"<th>"+h+"</th>"}).join("")+"</tr></thead><tbody>"+rows.map(function(r){return"<tr>"+r.map(function(c){return"<td>"+c+"</td>"}).join("")+"</tr>"}).join("")+"</tbody>"}
