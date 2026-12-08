@@ -192,17 +192,18 @@ function eqHTML(){var t=T[L],d=t.d_terms,k=S.term==null?0:S.term;
  var parts=["ln Pᵢ","=  α +","Σ βₖ·Ringᵢₖ","+","γ′Xᵢ","+","δ₍g₎","+","εᵢ"],map={0:0,2:1,4:2,6:3,8:4};
  return "<div class='vzeq' role='group'>"+parts.map(function(p,i){return map[i]!=null?"<button type='button' class='vzq"+(k===map[i]?" on":"")+"' data-q='"+map[i]+"'>"+p+"</button>":"<span>"+p+"</span>"}).join("")+"</div><p class='vzdesc'><b>"+d[k][0]+"</b> — "+d[k][1]+"</p>"}
 function calcHTML(){var t=T[L],p=Math.exp(S.beta)-1;return "<div class='vzcalc'><label>"+t.d_calc+" <input id='vzBeta' type='range' min='-0.2' max='0.8' step='0.001' value='"+S.beta+"'> <b id='vzBv'>"+nf(S.beta,3)+"</b></label><p class='vzres'>"+t.d_res+" <b id='vzPv'>"+nf(p*100,1)+"%</b> <span class='vzf'>"+t.d_f+"</span></p></div>"}
-function render(){var t=T[L];
+function render(){var t=T[L];var NAEL=window.__NAEL||(window.__NAEL=$("netall-s"));
  var panel=function(id,h,p,body,note){return "<article class='vzc' id='"+id+"'><h3>"+h+"</h3><p>"+p+"</p>"+body+(note?"<p class='sub'>"+note+"</p>":"")+"</article>"};
  var rdef=S.ring!=null?"<b>"+t.rk[S.ring]+"</b> · "+t.rdef[S.ring]+" · "+t.walk+": ≈ "+Math.round(RR[S.ring]/83.3)+" "+t.min:"<b>"+t.ref+"</b> · "+t.a_hint;
  root.innerHTML=
   "<div class='vzg'>"+
   panel("vzA",t.a_h,t.a_p,"<div class='vztabs' role='tablist'><button type='button' role='tab' aria-selected='"+(S.scale==="city")+"' data-sc='city'>"+t.a_t1+"</button><button type='button' role='tab' aria-selected='"+(S.scale==="station")+"' data-sc='station'>"+t.a_t2+"</button></div><div class='vzrow'><div id='vzRing'>"+ringSVG()+"</div><div><h4>"+t.a_bars+"</h4>"+barsSVG()+"</div></div><p class='vzdef' id='vzDef' aria-live='polite'>"+(S.scale==="station"?rdef:"")+"</p>",t.a_note)+
+  "<div id='vzNetSlot' style='grid-column:1/-1'></div>"+
   theoryPanel()+
   panel("vzC",t.c_h,t.c_p,"<div class='vztabs' role='tablist'>"+["all","ant","op"].map(function(k){return "<button type='button' role='tab' aria-selected='"+(S.phase===k)+"' data-ph='"+k+"'>"+t.c_ph[k]+"</button>"}).join("")+"</div><div id='vzTime'>"+timeSVG()+"</div><p class='vzdef' aria-live='polite'>"+t["c_"+S.phase]+"</p>")+
   panel("vzD",t.d_h,t.d_p,"<div id='vzEq'>"+eqHTML()+"</div>"+calcHTML(),t.d_ex+" "+t.d_n)+
   "</div>";
- wire()}
+ wire();var slot=$("vzNetSlot");if(NAEL&&slot){slot.appendChild(NAEL);NAEL.style.display="";if(window.XNA&&XNA()&&XNA().map)setTimeout(function(){XNA().map.invalidateSize()},200)}}
 function wire(){
  root.querySelectorAll("[data-sc]").forEach(function(b){b.addEventListener("click",function(){S.scale=b.getAttribute("data-sc");S.ring=null;render()})});
  root.querySelectorAll("[data-ph]").forEach(function(b){b.addEventListener("click",function(){S.phase=b.getAttribute("data-ph");render()})});

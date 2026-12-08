@@ -66,12 +66,18 @@ function attach(map,opts){opts=opts||{};
   Promise.all([TD,PH]).then(function(v){var d=v[0],ph=v[1];if(!d||!S.on||my!==SEQ)return;var cs=[];if(ok("hcm"))cs.push("hcm");if(ok("hn"))cs.push("hn");
    cs.forEach(function(c){var C=d[c];
     if(S.rg){var R=c==="hcm"?[C.rings_ops,C.rings_con]:[C.rings],RC={"500":"#b45309","800":"#d97706","1000":"#f59e0b"};R.forEach(function(rs,ri){["1000","800","500"].forEach(function(k){if(rs&&rs[k])Lf.geoJSON({type:"Feature",geometry:rs[k]},{interactive:false,style:{color:RC[k],weight:1,fillColor:RC[k],fillOpacity:ri?.05:.1,dashArray:ri?"4 4":null}}).addTo(grp)})})}
+    var NA=window.NETALL&&window.NETALL[c];
+    if(S.st&&NA&&NA.lines){NA.lines.forEach(function(l){var o=l.st==="op",uc=l.st==="uc",col=o?"#0079b8":uc?"#dc2626":"#64748b";l.ls.forEach(function(seg){Lf.polyline(seg,{color:col,weight:o?3.2:uc?2.2:1.5,opacity:o?.95:.8,dashArray:o?null:uc?"7 5":"2 5"}).bindPopup("<b>"+esc(l.name||l.code)+"</b><br>"+t[o?"s1":uc?"s2":"s3"]+(l.q?" ("+esc(l.q)+")":"")).addTo(grp)})})}
+    if(S.r&&NA&&NA.rings){NA.rings.forEach(function(r){r.ls.forEach(function(seg){Lf.polyline(seg,{color:"#a16207",weight:2,opacity:.75}).bindTooltip(esc(r.n||""),{sticky:true}).addTo(grp)})})}
+	    if(c==="hn"&&S.po){var HN_POLES=[[21.03,105.85,"Đô thị trung tâm","Central Urban Area"],[21.02,105.66,"Cực phía Tây (Hòa Lạc)","West Pole (Hòa Lạc)"],[21.26,105.86,"Cực phía Bắc (Sóc Sơn)","North Pole (Sóc Sơn)"],[20.80,105.90,"Cực phía Nam (Phú Xuyên)","South Pole (Phú Xuyên)"],[21.14,105.48,"Đô thị Sơn Tây – Ba Vì","Sơn Tây – Ba Vì Area"]];HN_POLES.forEach(function(q){var m=Lf.circleMarker([q[0],q[1]],{radius:12,color:"#be123c",weight:2.5,fillColor:"#be123c",fillOpacity:.25}).bindPopup("<b>"+esc(L==="vi"?q[2]:q[3])+"</b>");tip(m,L==="vi"?q[2]:q[3]);m.addTo(grp)})}
     if(S.st)C.stations.forEach(function(s){var col=s.s==="operating"?"#0079b8":s.s==="under_construction"?"#ea580c":"#7c8795";var m=Lf.circleMarker([s.p[1],s.p[0]],{radius:s.s==="operating"?6:5,color:"#fff",weight:1.2,fillColor:col,fillOpacity:.95});
      m.bindTooltip(esc(s.n)+" · "+t.line+" "+esc(s.l==="chua_gan"?"–":s.l)+" · "+t[s.s==="operating"?"s1":s.s==="under_construction"?"s2":"s3"]);m.addTo(grp)})});
    if(ph&&ok("hcm")){var cav=L==="vi"?ph.meta.caveat_vi:ph.meta.caveat_en;
     if(S.tp){ph.metro2.forEach(function(a){Lf.geoJSON(a.geom,{style:{color:"#7e22ce",weight:1.5,fillOpacity:.15}}).bindPopup("<b>Metro 2 TOD: "+esc(a.name)+"</b><br>"+a.ha+" ha<hr><small>"+esc(cav)+"</small>",{maxWidth:280}).addTo(grp)});
      ph.nq98.forEach(function(a){if(a.geom)Lf.geoJSON(a.geom,{style:{color:"#0f766e",weight:1.5,fillOpacity:.15}}).bindPopup("<b>#"+a.id+" "+esc(a.name)+"</b><br>"+a.ha+" ha · "+esc(a.line)+"<hr><small>"+esc(cav)+"</small>",{maxWidth:280}).addTo(grp)})}
-    if(S.po)ph.poles.forEach(function(q){Lf.circleMarker([q.lat,q.lon],{radius:10,color:"#be123c",weight:2.5,fillColor:"#be123c",fillOpacity:.25}).bindPopup("<b>"+esc(q.name)+"</b><br>"+esc(q.role)+"<hr><small>"+esc(cav)+"</small>",{maxWidth:280}).addTo(grp)})}})}
+    if(S.po){
+     ph.poles.forEach(function(q){var m=Lf.circleMarker([q.lat,q.lon],{radius:12,color:"#be123c",weight:2.5,fillColor:"#be123c",fillOpacity:.25}).bindPopup("<b>"+esc(q.name)+"</b><br>"+esc(q.role)+"<hr><small>"+esc(cav)+"</small>",{maxWidth:280});tip(m,q.name);m.addTo(grp)});
+    }}})}
  function draw(){grp.clearLayers();if(!S.on)return;var t=T[L];extra();
   if(S.z)Z.forEach(function(z){if(!ok(z[0]))return;var m=Lf.circleMarker([z[1],z[2]],{radius:8,color:"#fff",weight:1.5,fillColor:CITY[z[0]].col,fillOpacity:.9});
    m.bindPopup("<b>"+esc(L==="vi"?z[3]:z[4])+"</b><br>"+esc(L==="vi"?z[5]:z[6])+srcs(z[0]),{maxWidth:300});tip(m,L==="vi"?z[3]:z[4]);m.addTo(grp)});

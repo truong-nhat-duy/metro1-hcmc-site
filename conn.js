@@ -67,7 +67,7 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return
 function hav(a,b,c,d){var R=6371008.8,p=Math.PI/180,x=Math.sin((c-a)*p/2),y=Math.sin((d-b)*p/2),h=x*x+Math.cos(a*p)*Math.cos(c*p)*y*y;return 2*R*Math.asin(Math.sqrt(h))}
 var map=Lf.map("mapConn",{preferCanvas:true});map.fitBounds([[8.3,102.0],[23.5,109.6]]);
 var BASES={osm:["https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap contributors"}],
- carto:["https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",{maxZoom:19,subdomains:"abcd",attribution:"© OpenStreetMap contributors © CARTO"}],
+ carto:["https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,maxNativeZoom:16,attribution:"Tiles © Esri, HERE, Garmin, © OpenStreetMap contributors"}],
  sat:["https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:18,attribution:"Tiles © Esri"}]};
 var BASE=null,BK="osm",TOK=0,TERR=0,FELL=false;
 function msg(k){var m=$("connMapMsg");if(!m){m=document.createElement("div");m.id="connMapMsg";m.className="mapmsg";m.setAttribute("role","status");$("mapConn").parentNode.insertBefore(m,$("mapConn").nextSibling)}m.textContent=k?T[L][k]:"";m.style.display=k?"block":"none"}
@@ -77,6 +77,7 @@ function setBase(k,auto){if(BASE)map.removeLayer(BASE);BK=k;TOK=0;TERR=0;var b=B
  BASE.addTo(map);BASE.bringToBack()}
 $("cBase").addEventListener("change",function(){FELL=false;msg(null);setBase($("cBase").value)});
 setBase("osm");
+setTimeout(function(){["cProv","cNetAll"].forEach(function(id){var c=document.getElementById(id);if(c&&!c.checked){c.checked=true;c.dispatchEvent(new Event("change"))}})},600);
 function fixSize(){map.invalidateSize()}
 window.addEventListener("resize",fixSize);window.addEventListener("load",function(){setTimeout(fixSize,200)});
 if(window.ResizeObserver)new ResizeObserver(fixSize).observe($("mapConn"));
@@ -85,8 +86,8 @@ setTimeout(fixSize,300);setTimeout(fixSize,1500);
 if(window.AQ)AQ.attach(map,{pos:"topright"});if(window.PLAN)PLAN.attach(map,{pos:"topright"});
 var cv=Lf.canvas({padding:.3});
 var LAY={},DAT={},PEND={};
-var FILES={prov:"data/prov34.json",gadm:"data/gadm1.json",road:"data/roads.json",rail:"data/rail.json",tod:"data/tod_layers.json",plan:"data/plan_hcm.json",bus:"data/bus_routes.json",poi:"data/poi_vn.json",wg:"data/walkgrid.json",ai:"data/amen_index.json"};
-function load(k){if(DAT[k])return Promise.resolve(DAT[k]);if(PEND[k])return PEND[k];
+var FILES={prov:"data/prov34.json",gadm:"data/gadm1.json",road:"data/roads.json",rail:"data/rail.json",tod:"data/tod_layers.json",plan:"data/plan_hcm.json",bus:"data/bus_routes.json",poi:"data/poi_vn.json",val:"data/valhalla_geo.json",wg:"data/walkgrid.json",ai:"data/amen_index.json"};
+function load(k){if(k==="netall")return Promise.resolve(window.NETALL||{});if(DAT[k])return Promise.resolve(DAT[k]);if(PEND[k])return PEND[k];
  PEND[k]=fetch(FILES[k]).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){DAT[k]=j;return j});return PEND[k]}
 /* amenity tiles: 0.5 degree cells, rows [lat,lng,category,sub,name?] */
 var TILE={};
@@ -105,6 +106,10 @@ function build(k){var g=Lf.featureGroup(),d=DAT[k];
  if(k==="bus")d.forEach(function(r){if(r.g)gj(r.g,{color:"#16a34a",weight:1.2,opacity:.55}).bindTooltip(esc((r.ref?r.ref+" · ":"")+(r.n||"")),{sticky:true}).addTo(g)});
  if(k==="poi"){var col={air:"#0ea5e9",rail:"#475569",metro:"#0079b8",busst:"#16a34a",uni:"#7c3aed",hosp:"#e11d48",attr:"#d97706",mall:"#db2777"};
   d.forEach(function(p){Lf.circleMarker([p[1],p[0]],{radius:3,color:col[p[2]]||"#334155",weight:1,fillOpacity:.7,renderer:cv}).bindTooltip(esc(p[3]||"")+" · "+(T[L].hub[p[2]]||p[2])).addTo(g)})}
+ if(k==="val"){Lf.geoJSON(d.iso,{style:{color:"#16a34a",weight:1.5,fillColor:"#16a34a",fillOpacity:.2}}).addTo(g);
+  Lf.geoJSON(d.ov,{style:{color:"#dc2626",weight:1.2,fillColor:"#dc2626",fillOpacity:.18}}).addTo(g)}
+ if(k==="netall"){["hcm","hn"].forEach(function(c){var D=d[c];if(!D)return;(D.lines||[]).forEach(function(l){var o=l.st==="op",uc=l.st==="uc",col=o?"#0079b8":uc?"#dc2626":"#64748b";
+  l.ls.forEach(function(seg){Lf.polyline(seg,{color:col,weight:o?3:uc?2.2:1.5,opacity:o?.9:.75,dashArray:o?null:uc?"7 5":"2 5"}).bindTooltip(esc(l.name||l.code)).addTo(g)})})})}
  return g}
 /* stations: Ho Chi Minh City table plus Hanoi table */
 var ALL=N.hcmStations.map(function(s,i){return{s:s,c:"hcm",i:i}}).filter(function(x){return x.s.line!=="NA"||!N.hcmStations.some(function(q){return q!==x.s&&q.line!=="NA"&&hav(q.lat,q.lng,x.s.lat,x.s.lng)<150})}).filter(function(x,k,arr){return!arr.slice(0,k).some(function(y){return y.s.n===x.s.n&&y.s.line===x.s.line&&hav(y.s.lat,y.s.lng,x.s.lat,x.s.lng)<150})}).concat((N.hnStations||[]).map(function(s,i){return{s:s,c:"hn",i:i}}));
@@ -121,12 +126,13 @@ function refreshAm(){var z=map.getZoom(),st=$("connLoad");AMG.forEach(function(g
    var m=Lf.circleMarker([r[0],r[1]],{radius:3,color:AMC[r[2]],weight:1,fillOpacity:.75,renderer:cv});if(r[4])m.bindTooltip(esc(r[4]));m.addTo(AMG[r[2]])})});
   st.textContent=n>=9000?"9,000+":""}).catch(function(){st.textContent=T[L].err})}
 map.on("moveend",function(){if(AMON.some(Boolean))refreshAm()});
-var CHK={prov:"cProv",gadm:"cGadm",road:"cRoad",rail:"cRail",tod:"cTod",plan:"cPlan",bus:"cBus",poi:"cPoi"};
+var CHK={prov:"cProv",gadm:"cGadm",road:"cRoad",rail:"cRail",tod:"cTod",plan:"cPlan",bus:"cBus",poi:"cPoi",val:"cVal",netall:"cNetAll"};
 function toggle(k){var on=$(CHK[k]).checked,st=$("connLoad");
  if(!on){if(LAY[k])map.removeLayer(LAY[k]);return}
  st.textContent=T[L].loading;
  load(k).then(function(){if(!LAY[k])LAY[k]=build(k);if($(CHK[k]).checked)LAY[k].addTo(map);st.textContent=""}).catch(function(){st.textContent=T[L].err;$(CHK[k]).checked=false})}
-Object.keys(CHK).forEach(function(k){$(CHK[k]).addEventListener("change",function(){toggle(k)})});
+Object.keys(CHK).forEach(function(k){if($(CHK[k]))$(CHK[k]).addEventListener("change",function(){toggle(k)})});
+[["cqNet","cNetAll"],["cqVal","cVal"],["cqRoad","cRoad"],["cqBus","cBus"],["cqTod","cTod"],["cqProv","cProv"]].forEach(function(p){var a=$(p[0]),b=$(p[1]);if(!a||!b)return;a.addEventListener("change",function(){b.checked=a.checked;b.dispatchEvent(new Event("change"))});b.addEventListener("change",function(){a.checked=b.checked})});
 $("cStn").addEventListener("change",function(){if($("cStn").checked)STNG.addTo(map);else map.removeLayer(STNG)});
 [["cSo","op"],["cSu","uc"],["cSp","pl"]].forEach(function(q){$(q[0]).addEventListener("change",function(){if($(q[0]).checked)STNG.addLayer(STS[q[1]]);else STNG.removeLayer(STS[q[1]])})});
 ["cA0","cA1","cA2","cA3","cA4"].forEach(function(id,i){$(id).addEventListener("change",function(){AMON[i]=$(id).checked;refreshAm()})});

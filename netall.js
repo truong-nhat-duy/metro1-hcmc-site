@@ -39,7 +39,9 @@ function build(){
  $("naStat").innerHTML="<span><b>"+D.lines.length+"</b> "+t.n_l+"</span><span><b>"+D.stations.length+"</b> "+t.n_s+"</span><span style='color:"+COL.op+"'><b>"+sc("op")+"</b> "+t.n_o+"</span><span style='color:"+COL.uc+"'><b>"+sc("uc")+"</b> "+t.n_u+"</span><span style='color:"+COL.pl+"'><b>"+sc("pl")+"</b> "+t.n_p+"</span>";
  $("naLg").innerHTML="<b>"+t.lgt+"</b> <i style='background:"+COL.op+"'></i>"+t.op+" <i style='background:"+COL.uc+"'></i>"+t.uc+" <i style='background:"+COL.pl+"'></i>"+t.pl+" <i style='background:#a16207'></i>"+t.ring+" <i style='background:#7c3aed'></i>"+t.pole;
  sync();var v=VIEW[city];map.setView(v.c,v.z)}
-function sync(){["lines","stn","ring","pole","e5","t800","t1k"].forEach(function(k){var c=$("na_"+k),g=NS.g[k];if(!c||!g)return;if(c.checked)g.addTo(NS.map);else NS.map.removeLayer(g)})}
+function bnd(){var G=NS.G&&NS.G[city],other=NS.G&&NS.G[city==="hcm"?"hn":"hcm"];if(!G)return;
+ [["na_dist","dist"],["na_ward","ward"],["na_cur","cur"],["na_curW","curW"]].forEach(function(p){var c=$(p[0]);[other&&other[p[1]]].forEach(function(l){if(l&&NS.map.hasLayer(l))NS.map.removeLayer(l)});var l=G[p[1]];if(!c||!l)return;if(c.checked)l.addTo(NS.map);else NS.map.removeLayer(l)})}
+function sync(){bnd();["lines","stn","ring","pole","e5","t800","t1k"].forEach(function(k){var c=$("na_"+k),g=NS.g[k];if(!c||!g)return;if(c.checked)g.addTo(NS.map);else NS.map.removeLayer(g)})}
 var SIM={
  l1_m1d:{city:"hcm",code:"h-1a",r:5000,col:"#0079b8",en:"Metro 1 (14 stations) · M1d within 5 km, 2-km cell FE: β = −0.059 (p_CR1 = 0.085, wild bootstrap p = 0.218). Control: >2,000 m in same 2-km cell (7,723 listings in 2,000–5,000 m).",vi:"Metro 1 (14 ga) · M1d trong 5 km, FE ô 2 km: β = −0,059 (p_CR1 = 0,085, wild bootstrap p = 0,218). Đối chứng: >2.000 m trong cùng ô 2 km (7.723 tin trong 2.000–5.000 m)."},
  l1_f5:{city:"hcm",code:"h-1a",r:5000,col:"#ea580c",en:"Metro 1 · F5 (5-km cell FE): β = −0.153; within 500 m (2-km FE) +17.6% (β = 0.162, p < 0.001). Rough gradient mixes corridor location.",vi:"Metro 1 · F5 (FE ô 5 km): β = −0,153; trong 500 m (FE ô 2 km) +17,6% (β = 0,162, p < 0,001). Độ dốc gộp cả lợi thế vị trí hành lang."},
@@ -65,7 +67,7 @@ function vgMap(){
  var el=$("mapVg");if(!el||el._vg||!Lf)return;el._vg=1;
  fetch("data/valhalla_geo.json").then(function(r){return r.json()}).then(function(V){
   var map=Lf.map(el,{minZoom:10}).setView([10.81,106.75],12);
-  Lf.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",{attribution:"© OpenStreetMap contributors, © CARTO",maxZoom:18}).addTo(map);
+  Lf.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,maxNativeZoom:16,attribution:"Tiles © Esri, HERE, Garmin, © OpenStreetMap contributors"}).addTo(map);
   var iso=Lf.geoJSON(V.iso,{style:{color:"#16a34a",weight:1.5,fillColor:"#16a34a",fillOpacity:.22}}).addTo(map);
   var buf=Lf.geoJSON(V.buf,{style:{color:"#2563eb",weight:1.5,dashArray:"5 4",fillColor:"#2563eb",fillOpacity:.08}});
   var ov=Lf.geoJSON(V.ov,{style:{color:"#dc2626",weight:1.2,fillColor:"#dc2626",fillOpacity:.22}}).addTo(map);
@@ -76,9 +78,11 @@ function vgMap(){
 }
 function init(){var el=$("mapNetAll");if(!el||NS||!Lf||!NA)return;
  var map=Lf.map(el,{minZoom:8}).setView(VIEW.hcm.c,VIEW.hcm.z);
- Lf.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",{attribution:"© OpenStreetMap contributors, © CARTO",maxZoom:18}).addTo(map);
- NS={map:map,g:{}};["lines","stn","ring","pole","e5","t800","t1k"].forEach(function(k){NS.g[k]=Lf.layerGroup()});
- ["lines","stn","ring","pole","e5","t800","t1k"].forEach(function(k){var c=$("na_"+k);if(c)c.addEventListener("change",sync)});
+ NS={map:map,g:{},G:{}};
+ if(window.Geo&&window.GEO){["hcm","hn"].forEach(function(c){if(!GEO[c])return;var G=Geo.init(map,c,{nolegend:true,ext:false});NS.G[c]=G;[G.dist,G.ward,G.lines,G.ext,G.cur,G.curW,G.cat].forEach(function(l){if(l&&map.hasLayer(l))map.removeLayer(l)})});
+  NS.G.hcm&&NS.G.hn&&(NS.baseCtl=true)}
+ else Lf.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,maxNativeZoom:16,attribution:"Tiles © Esri, HERE, Garmin, © OpenStreetMap contributors"}).addTo(map);["lines","stn","ring","pole","e5","t800","t1k"].forEach(function(k){NS.g[k]=Lf.layerGroup()});
+ ["lines","stn","ring","pole","e5","t800","t1k","dist","ward","cur","curW"].forEach(function(k){var c=$("na_"+k);if(c)c.addEventListener("change",sync)});
  $("naCity").addEventListener("change",function(){city=this.value;build()});
  document.querySelectorAll("#naSimCtl [data-sim]").forEach(function(b){b.addEventListener("click",function(){drawSim(this.getAttribute("data-sim"))})});
  txt();build();drawSim("l1_m1d")}
