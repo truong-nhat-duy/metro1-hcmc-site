@@ -55,7 +55,7 @@ function lang(){var l="en";try{var s=localStorage.getItem("lang");if(s==="vi"||s
  if(document.documentElement.lang==="vi")l="vi";return l}
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function attach(map,opts){opts=opts||{};
- var S={on:!!opts.on,city:opts.city||"both",z:true,a:true,r:true,h:true,lab:true,rl:false,ro:false,st:true,rg:false,tp:true,po:true},TD=null,PH=null,SEQ=0,grp=Lf.layerGroup(),ctl=Lf.control({position:opts.pos||"topright"}),el,L=lang();
+ var S={on:!!opts.on,city:opts.city||"both",z:true,a:true,r:true,h:true,lab:false,rl:false,ro:false,st:true,rg:false,tp:true,po:true},TD=null,PH=null,SEQ=0,grp=Lf.layerGroup(),ctl=Lf.control({position:opts.pos||"topright"}),el,L=lang();
  ctl.onAdd=function(){el=Lf.DomUtil.create("div","aqp leaflet-bar");Lf.DomEvent.disableClickPropagation(el);Lf.DomEvent.disableScrollPropagation(el);ui();return el};
  function ok(c){return S.city==="both"||S.city===c}
  function srcs(c){return "<hr><small>"+T[L].cav+"<br>"+T[L].src+": <a href='"+SRC[c].u+"' target='_blank' rel='noopener'>"+esc(SRC[c].t)+"</a></small>"}
