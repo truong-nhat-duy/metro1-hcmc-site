@@ -511,6 +511,28 @@ walking catchment is built from the same routing data to compare with
 the 1,000 m circle, and the difference between the two areas is tested
 with an indicator for listings inside the circle but outside the walking
 catchment.</p>
+<p>The cost of reaching a station is not only walking time. The working
+hypothesis is that residents reach stations mainly on their own
+motorbike or by hailing a motorbike or car through an app (ride-hailing)
+[Cần bổ sung nguồn/số liệu tại đây về cơ cấu phương thức đến ga]. If the
+fare for a short trip consists of a large fixed component plus a small
+per-kilometre component [Cần bổ sung nguồn/số liệu tại đây về biểu
+cước], access by these modes costs about the same at any short distance.
+The generalised cost of a trip to the station, travel time plus fare,
+then rises only slowly with distance over the first few kilometres, so a
+location 300 m from a station and one 1,300 m away face similar access
+costs. This reading is consistent with the flat price surface observed
+within 1.5 km, but it remains a hypothesis because the data do not
+record the access mode. Valhalla returns motorbike travel time but not
+fares, and app fare schedules are not in the model, so the current
+measure captures time cost and not monetary cost. Constructing a
+generalised cost (time multiplied by the value of time, plus the fare)
+and comparing it with walking time is an extension that has not been
+estimated.</p>
+<figure class="photo"><img src="assets/photo/ride_bike.jpg" alt="A motorbike ride-hailing trip with a Xanh SM driver (photographed in Hanoi, 2024). Access to stations by app-hailed motorbike is the access mode discussed in this section; the photo is illustrative and is not data." loading="lazy"><figcaption>Photo 1. A motorbike ride-hailing trip with a Xanh SM driver (photographed in Hanoi, 2024). Access to stations by app-hailed motorbike is the access mode discussed in this section; the photo is illustrative and is not data.<span class="src-note">Source: Newone, CC0, <a href="https://commons.wikimedia.org/wiki/File:NewOne_-_Xanh_SM_VinFast_Feliz_S_cyan_01.jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
+
+
+<figure class="photo"><img src="assets/photo/ride_car.jpg" alt="Electric cars of the Xanh SM ride-hailing fleet waiting at a depot (Vietnam). Illustrative only." loading="lazy"><figcaption>Photo 2. Electric cars of the Xanh SM ride-hailing fleet waiting at a depot (Vietnam). Illustrative only.<span class="src-note">Source: Newone, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Newone_-_GSM_Cyan_electric_SUV_VinFast_VF_e34_01.jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
 <h2 id="en-hedonic-specification">Hedonic specification</h2>
 <p>The main specification regresses the log asking price per square
 metre of listing <span class="math inline">\(i\)</span> in 2 km grid
@@ -959,7 +981,7 @@ only at the edge of the corridor, as predicted by the polycentric model
 of a continuous upper envelope rather than concentric rings around the
 station. This is why H2 is not supported, and also why the ring
 coefficients cannot be read as a distance-decay function.</p>
-<figure class="photo"><img src="assets/photo/traffic.jpg" alt="Motorbike traffic in Ho Chi Minh City." loading="lazy"><figcaption>Photo A. Motorbike traffic in Ho Chi Minh City.<span class="src-note">Source: M M from Switzerland, CC BY-SA 2.0, <a href="https://commons.wikimedia.org/wiki/File:Vietnam_(3998449040).jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
+<figure class="photo"><img src="assets/photo/traffic.jpg" alt="Motorbike traffic in Ho Chi Minh City." loading="lazy"><figcaption>Photo 3. Motorbike traffic in Ho Chi Minh City.<span class="src-note">Source: M M from Switzerland, CC BY-SA 2.0, <a href="https://commons.wikimedia.org/wiki/File:Vietnam_(3998449040).jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
 
 <figure class="pf"><img src="assets/fig/fig_en_polycentric.png?v=1209" alt="Median asking price per m² (hexagons with at least 5 listings) and the five growth poles of the 100-year plan." loading="lazy"><figcaption><b>Figure 2.</b> Median asking price per m² (hexagons with at least 5 listings) and the five growth poles of the 100-year plan.</figcaption></figure>
 
@@ -1294,7 +1316,7 @@ separate value formed during the announcement phase from that due to the
 station’s inherent location, so the correct conclusion is that
 capitalisation occurred before the operation date, not that
 capitalisation does not exist.</p>
-<figure class="photo"><img src="assets/photo/hanoi.jpg" alt="Hanoi Metro Line 2A train at a station." loading="lazy"><figcaption>Photo B. Hanoi Metro Line 2A train at a station.<span class="src-note">Source: Louis Anderson, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Hanoi_Metro_train_entering_Vanh_Dai_3_station.jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
+<figure class="photo"><img src="assets/photo/hanoi.jpg" alt="Hanoi Metro Line 2A train at a station." loading="lazy"><figcaption>Photo 4. Hanoi Metro Line 2A train at a station.<span class="src-note">Source: Louis Anderson, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Hanoi_Metro_train_entering_Vanh_Dai_3_station.jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
 
 <p>Hanoi provides a useful comparison because Line 2A has operated since
 late 2018, so if capitalisation exists, most of it had occurred before
@@ -1446,7 +1468,7 @@ the asking prices here.</p>
 <figure class="pf"><img src="assets/fig/web_prior.png?v=1209" alt="Premia near stations: published studies and this study." loading="lazy"><figcaption><b>Figure 8.</b> Premia near stations: published studies and this study.</figcaption></figure>
 
 <h1 id="en-sec:thao_luan">Policy discussion and conclusion</h1>
-<figure class="photo"><img src="assets/photo/skyline.jpg" alt="Ho Chi Minh City skyline at blue hour." loading="lazy"><figcaption>Photo C. Ho Chi Minh City skyline at blue hour.<span class="src-note">Source: Radek Kucharski, CC BY 2.0, <a href="https://commons.wikimedia.org/wiki/File:Saigon_at_Blue_Hour.jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
+<figure class="photo"><img src="assets/photo/skyline.jpg" alt="Ho Chi Minh City skyline at blue hour." loading="lazy"><figcaption>Photo 5. Ho Chi Minh City skyline at blue hour.<span class="src-note">Source: Radek Kucharski, CC BY 2.0, <a href="https://commons.wikimedia.org/wiki/File:Saigon_at_Blue_Hour.jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
 
 <h2 id="en-reading-the-four-patterns-through-the-mechanism">Reading the
 four patterns through the mechanism</h2>
@@ -2909,6 +2931,26 @@ thông tin Akaike. Vùng đi bộ 10 phút dựng từ cùng dữ liệu định
 so với vòng tròn 1.000 m, và phần chênh lệch giữa hai vùng được kiểm tra
 bằng một biến chỉ báo cho tin nằm trong vòng tròn nhưng ngoài vùng đi
 bộ.</p>
+<p>Chi phí tiếp cận ga không chỉ là thời gian đi bộ. Giả thuyết ở đây là
+người dân tới ga chủ yếu bằng xe máy cá nhân hoặc bằng xe máy, ô tô gọi
+qua ứng dụng (xe công nghệ) [Cần bổ sung nguồn/số liệu tại đây về cơ cấu
+phương thức đến ga]. Nếu cước chuyến ngắn gồm một phần cố định lớn cộng
+một phần nhỏ theo km [Cần bổ sung nguồn/số liệu tại đây về biểu cước],
+thì chi phí tiếp cận bằng các phương thức này ít đổi theo quãng đường.
+Khi đó chi phí tổng quát của một chuyến tới ga, gồm thời gian di chuyển
+cộng cước, tăng chậm theo khoảng cách trong phạm vi vài km, và một vị
+trí cách ga 300 m hay 1.300 m có chi phí tiếp cận gần nhau. Cách đọc này
+phù hợp với mặt bằng giá phẳng quan sát được trong phạm vi 1,5 km, nhưng
+vẫn là giả thuyết vì dữ liệu không đo phương thức đến ga. Bộ định tuyến
+Valhalla cho thời gian đi xe máy, nhưng không cho cước; biểu cước của
+các ứng dụng chưa được đưa vào mô hình, nên phép đo hiện tại chỉ phản
+ánh chi phí thời gian, không phản ánh chi phí tiền. Việc dựng chi phí
+tổng quát (thời gian nhân giá trị thời gian cộng cước) và so sánh với
+thời gian đi bộ là một hướng mở rộng, chưa được ước lượng.</p>
+<figure class="photo"><img src="assets/photo/ride_bike.jpg" alt="Một chuyến xe máy công nghệ của tài xế Xanh SM (chụp tại Hà Nội, 2024). Đi xe máy gọi qua ứng dụng tới ga là phương thức tiếp cận được bàn trong mục này; ảnh chỉ minh họa, không phải dữ liệu." loading="lazy"><figcaption>Ảnh 1. Một chuyến xe máy công nghệ của tài xế Xanh SM (chụp tại Hà Nội, 2024). Đi xe máy gọi qua ứng dụng tới ga là phương thức tiếp cận được bàn trong mục này; ảnh chỉ minh họa, không phải dữ liệu.<span class="src-note">Nguồn: Newone, CC0, <a href="https://commons.wikimedia.org/wiki/File:NewOne_-_Xanh_SM_VinFast_Feliz_S_cyan_01.jpg" target="_blank" rel="noopener">qua Wikimedia Commons</a>.</span></figcaption></figure>
+
+
+<figure class="photo"><img src="assets/photo/ride_car.jpg" alt="Xe điện của đội xe công nghệ Xanh SM đang chờ tại bãi (Việt Nam). Chỉ để minh họa." loading="lazy"><figcaption>Ảnh 2. Xe điện của đội xe công nghệ Xanh SM đang chờ tại bãi (Việt Nam). Chỉ để minh họa.<span class="src-note">Nguồn: Newone, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Newone_-_GSM_Cyan_electric_SUV_VinFast_VF_e34_01.jpg" target="_blank" rel="noopener">qua Wikimedia Commons</a>.</span></figcaption></figure>
 <h2 id="vi-đặc-tả-hưởng-thụ">Đặc tả hưởng thụ</h2>
 <p>Đặc tả chính hồi quy logarit giá rao trên mỗi mét vuông của tin <span
 class="math inline">\(i\)</span> trong ô lưới 2 km <span
@@ -3332,7 +3374,7 @@ giá vì thế phẳng trong vùng đi bộ và chỉ đổi độ dốc ở rì
 không phải các vòng đồng tâm quanh ga. Đây là lý do H2 không được ủng
 hộ, và cũng là lý do không thể đọc hệ số vành như một hàm suy giảm theo
 khoảng cách.</p>
-<figure class="photo"><img src="assets/photo/traffic.jpg" alt="Giao thông xe máy ở Thành phố Hồ Chí Minh." loading="lazy"><figcaption>Ảnh A. Giao thông xe máy ở Thành phố Hồ Chí Minh.<span class="src-note">Nguồn: M M from Switzerland, CC BY-SA 2.0, <a href="https://commons.wikimedia.org/wiki/File:Vietnam_(3998449040).jpg" target="_blank" rel="noopener">qua Wikimedia Commons</a>.</span></figcaption></figure>
+<figure class="photo"><img src="assets/photo/traffic.jpg" alt="Giao thông xe máy ở Thành phố Hồ Chí Minh." loading="lazy"><figcaption>Ảnh 3. Giao thông xe máy ở Thành phố Hồ Chí Minh.<span class="src-note">Nguồn: M M from Switzerland, CC BY-SA 2.0, <a href="https://commons.wikimedia.org/wiki/File:Vietnam_(3998449040).jpg" target="_blank" rel="noopener">qua Wikimedia Commons</a>.</span></figcaption></figure>
 
 <figure class="pf"><img src="assets/fig/fig_vi_polycentric.png?v=1209" alt="Giá rao/m² trung vị (ô lục giác ≥ 5 tin) và 5 cực động lực của quy hoạch tầm nhìn 100 năm." loading="lazy"><figcaption><b>Hình 2.</b> Giá rao/m² trung vị (ô lục giác ≥ 5 tin) và 5 cực động lực của quy hoạch tầm nhìn 100 năm.</figcaption></figure>
 
@@ -3636,7 +3678,7 @@ là điều phù hợp với lý thuyết về hiệu ứng kỳ vọng. Dữ li
 tách được phần giá trị hình thành trong giai đoạn công bố khỏi phần do
 vị trí ga vốn có, nên kết luận đúng là vốn hóa diễn ra sớm hơn thời điểm
 vận hành, không phải vốn hóa không tồn tại.</p>
-<figure class="photo"><img src="assets/photo/hanoi.jpg" alt="Tàu Metro Tuyến 2A Hà Nội tại một nhà ga." loading="lazy"><figcaption>Ảnh B. Tàu Metro Tuyến 2A Hà Nội tại một nhà ga.<span class="src-note">Nguồn: Louis Anderson, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Hanoi_Metro_train_entering_Vanh_Dai_3_station.jpg" target="_blank" rel="noopener">qua Wikimedia Commons</a>.</span></figcaption></figure>
+<figure class="photo"><img src="assets/photo/hanoi.jpg" alt="Tàu Metro Tuyến 2A Hà Nội tại một nhà ga." loading="lazy"><figcaption>Ảnh 4. Tàu Metro Tuyến 2A Hà Nội tại một nhà ga.<span class="src-note">Nguồn: Louis Anderson, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Hanoi_Metro_train_entering_Vanh_Dai_3_station.jpg" target="_blank" rel="noopener">qua Wikimedia Commons</a>.</span></figcaption></figure>
 
 <p>Hà Nội cho một phép đối chiếu hữu ích vì Tuyến 2A đã vận hành từ cuối
 năm 2018, nên nếu có vốn hóa thì phần lớn đã diễn ra trước lát cắt thu
@@ -3768,7 +3810,7 @@ mở tuyến, nên độ lớn không so trực tiếp với giá rao ở đây.
 <figure class="pf"><img src="assets/fig/web_prior_vi.png?v=1209" alt="Phần bù quanh ga: nghiên cứu đã công bố và nghiên cứu này." loading="lazy"><figcaption><b>Hình 8.</b> Phần bù quanh ga: nghiên cứu đã công bố và nghiên cứu này.</figcaption></figure>
 
 <h1 id="vi-sec:thao_luan">Thảo luận chính sách và kết luận</h1>
-<figure class="photo"><img src="assets/photo/skyline.jpg" alt="Toàn cảnh Thành phố Hồ Chí Minh vào giờ xanh." loading="lazy"><figcaption>Ảnh C. Toàn cảnh Thành phố Hồ Chí Minh vào giờ xanh.<span class="src-note">Nguồn: Radek Kucharski, CC BY 2.0, <a href="https://commons.wikimedia.org/wiki/File:Saigon_at_Blue_Hour.jpg" target="_blank" rel="noopener">qua Wikimedia Commons</a>.</span></figcaption></figure>
+<figure class="photo"><img src="assets/photo/skyline.jpg" alt="Toàn cảnh Thành phố Hồ Chí Minh vào giờ xanh." loading="lazy"><figcaption>Ảnh 5. Toàn cảnh Thành phố Hồ Chí Minh vào giờ xanh.<span class="src-note">Nguồn: Radek Kucharski, CC BY 2.0, <a href="https://commons.wikimedia.org/wiki/File:Saigon_at_Blue_Hour.jpg" target="_blank" rel="noopener">qua Wikimedia Commons</a>.</span></figcaption></figure>
 
 <h2 id="vi-đọc-bốn-mô-thức-qua-cơ-chế">Đọc bốn mô thức qua cơ chế</h2>
 <p>Bốn mô thức của Mục <a href="#vi-sec:ket_qua"

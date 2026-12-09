@@ -22,4 +22,12 @@ function labels(){$$("canvas").forEach(function(c){if(c.getAttribute("role"))ret
  $$(".leaflet-container").forEach(function(m){if(m.getAttribute("role"))return;var s=m.closest("section"),h=s&&$("h2",s);m.setAttribute("role","region");m.setAttribute("aria-label",(vi()?"Bản đồ tương tác: ":"Interactive map: ")+(h?h.textContent:""))})}
 setTimeout(labels,1500);setTimeout(labels,5000);
 var lb=document.getElementById("lang");if(lb)lb.addEventListener("click",function(){setTimeout(function(){sk.textContent=vi()?"Bỏ qua điều hướng":"Skip to content";bt.setAttribute("aria-label",vi()?"Lên đầu trang":"Back to top");$$("[role=region].leaflet-container").forEach(function(m){m.removeAttribute("role")});$$("canvas").forEach(function(c){c.removeAttribute("role")});labels()},400)});
+
+// CSV export for every data table
+function csvOf(t){return Array.prototype.map.call(t.rows,function(r){return Array.prototype.map.call(r.cells,function(c){return '"'+c.textContent.replace(/\s+/g," ").trim().replace(/"/g,'""')+'"'}).join(",")}).join("\r\n")}
+function addCsv(){$$(".tw").forEach(function(w){var t=w.querySelector("table");if(!t||w.dataset.csv||!t.rows.length)return;w.dataset.csv=1;
+ var b=document.createElement("button");b.type="button";b.className="csvb";b.textContent="CSV";b.setAttribute("aria-label",vi()?"Tải bảng dạng CSV":"Download table as CSV");
+ b.addEventListener("click",function(){var blob=new Blob(["\ufeff"+csvOf(t)],{type:"text/csv;charset=utf-8"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=(w.closest("section")?w.closest("section").id:"table")+".csv";document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},500)});
+ w.parentNode.insertBefore(b,w)})}
+setTimeout(addCsv,2500);setTimeout(addCsv,7000);
 })();

@@ -245,7 +245,7 @@ function bidDraw(){var cv=$("cBid");if(!cv)return;var t=T[L],pk=+$("brPk").value
 var LF="all";
 function litDraw(){var el=$("litTb");if(!el)return;var t=T[L];
  $$("#litChips button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-f")===LF);b.textContent=t["lit_"+b.getAttribute("data-f")]});
- var rows=LIT.filter(function(r){return LF==="all"||r.t.split(",").indexOf(LF)>-1});
+ var q=($("litQ")||{}).value||"";q=q.trim().toLowerCase();var strip=function(h){return String(h).replace(/<[^>]*>/g," ").toLowerCase()};var rows=LIT.filter(function(r){return(LF==="all"||r.t.split(",").indexOf(LF)>-1)&&(!q||strip([typeof r.c==="object"?r.c[L]:r.c,r.j,r.set[L],r.f[L],r.m[L]].join(" ")).indexOf(q)>-1)});var lc=$("litCount");if(lc)lc.textContent=rows.length+" / "+LIT.length;
  el.innerHTML="<thead><tr><th>"+t.lt_study+"</th><th>"+t.lt_set+"</th><th>"+t.lt_find+"</th><th>"+t.lt_cmp+"</th></tr></thead><tbody>"+rows.map(function(r){return "<tr><td><b>"+(r.u?"<a href=\""+r.u+"\" target=\"_blank\" rel=\"noopener\">":"")+(typeof r.c==="object"?r.c[L]:r.c)+(r.u?"</a>":"")+"</b><br><small>"+r.j+"</small></td><td>"+r.set[L]+"</td><td>"+r.f[L]+"</td><td>"+r.m[L]+"</td></tr>"}).join("")+"</tbody>";
  var t2=T[L];
  mk("cLit",{type:"bar",data:{labels:LITCH.map(function(x,i){return L==="vi"?LITV[i]:x.l}),datasets:[{label:t2.lit_chart,data:LITCH.map(function(x){return [x.lo===x.hi?Math.max(0,x.lo-.35):x.lo,x.lo===x.hi?x.lo+.35:x.hi]}),backgroundColor:LITCH.map(function(x){return x.k?(css("--acc2")||"#f26a1b"):(css("--acc")||"#0b63c5")}),borderRadius:4,barPercentage:.7}]},
@@ -338,7 +338,7 @@ function init(){
  ["brPk","brDc","brPs","brCd"].forEach(function(i){var e=$(i);if(e)e.addEventListener("input",bidDraw)});
  ["lvTh","lvTa","lvK","lvCap"].forEach(function(i){var e=$(i);if(e)e.addEventListener("input",lvcDraw)});
  var pb=$("lvPlan");if(pb)pb.addEventListener("click",function(){$("lvTa").value=30;$("lvK").value=5;$("lvTh").value=12.9;lvcDraw()});
- $$("#litChips button").forEach(function(b){b.addEventListener("click",function(){LF=b.getAttribute("data-f");litDraw()})});
+ $$("#litChips button").forEach(function(b){b.addEventListener("click",function(){LF=b.getAttribute("data-f");litDraw()})});var lq=$("litQ");if(lq)lq.addEventListener("input",litDraw);
  var lb=$("lang");if(lb)lb.addEventListener("click",function(){setTimeout(function(){L=document.documentElement.lang==="vi"?"vi":"en";render()},40)});
  render();
  var lazy=function(id,fn){var el=$(id);if(!el)return;if(!("IntersectionObserver" in window)){fn();return}var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){o.disconnect();fn()}},{rootMargin:"300px"});o.observe(el)};

@@ -3,7 +3,7 @@
 (function(){
 var L="en";try{var s=localStorage.getItem("lang");if(s==="vi"||s==="en")L=s;else if((navigator.language||"").slice(0,2)==="vi")L="vi"}catch(e){}
 var T={en:{
-n0:"Findings",n1:"1 Problem",n2:"2 Method",n3:"3 Explore",n4:"4 Estimates",n5:"5 Context",n6:"6 Policy",n7:"7 Data",
+n0:"Hypotheses",n1:"1 Problem",n2:"2 Method",n3:"3 Explore",n4:"4 Estimates",n5:"5 Context",n6:"6 Policy",n7:"7 Data",
 c1:"1 · The problem and the theory",i1:"Why a rail line should raise nearby asking prices, what this study asks, and what earlier studies found.",
 c2:"2 · Data and method",i2:"Where the listings come from, how distance rings are built, and what the models can and cannot say.",
 c3:"3 · Explore the map",i3:"Start here. See the listings and rings, the whole network, and check how any place in Vietnam connects to a station.",
@@ -17,7 +17,7 @@ acc2:"Available on request",acc2p:"Aggregated tables and replication material fo
 acc3:"How to ask",acc3p:"Open an issue on the project’s GitHub page (do not post personal data), or contact the author or the Fulbright School of Public Policy and Management.",
 acc_btn:"Ask about the data"
 },vi:{
-n0:"Kết quả chính",n1:"1 Vấn đề",n2:"2 Phương pháp",n3:"3 Khám phá",n4:"4 Ước lượng",n5:"5 Bối cảnh",n6:"6 Chính sách",n7:"7 Dữ liệu",
+n0:"Giả thuyết",n1:"1 Vấn đề",n2:"2 Phương pháp",n3:"3 Khám phá",n4:"4 Ước lượng",n5:"5 Bối cảnh",n6:"6 Chính sách",n7:"7 Dữ liệu",
 c1:"1 · Vấn đề và lý thuyết",i1:"Vì sao một tuyến đường sắt đô thị làm tăng giá rao quanh ga, nghiên cứu hỏi gì, và các nghiên cứu trước đã thấy gì.",
 c2:"2 · Dữ liệu và phương pháp",i2:"Tin đăng đến từ đâu, vành khoảng cách được dựng ra sao, và mô hình nói được, chưa nói được điều gì.",
 c3:"3 · Khám phá bản đồ",i3:"Bắt đầu từ đây. Xem tin đăng và các vành, toàn mạng lưới, và kiểm tra một nơi bất kỳ ở Việt Nam nối với ga ra sao.",
