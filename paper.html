@@ -7,34 +7,78 @@
 <meta name="description" content="Full text of the paper, in English and Vietnamese: land value capitalisation around Ho Chi Minh City Metro Line 1 and the scope for land value capture.">
 <link rel="canonical" href="https://truong-nhat-duy.github.io/metro1-hcmc-site/paper.html">
 <link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&display=swap">
 <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}
 (function(){var L="en";try{var s=localStorage.getItem("lang");if(s==="vi"||s==="en")L=s;else if((navigator.language||"").slice(0,2)==="vi")L="vi"}catch(e){}document.documentElement.lang=L})();</script>
 <style>
-:root{--bg:#f6f5f1;--card:#fff;--ink:#14202e;--mute:#5a6675;--line:#dcdfe3;--acc:#1b63a8;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d131b;--card:#151d28;--ink:#e8edf3;--mute:#9aa8b9;--line:#263241;--acc:#6db3f2}}
-:root[data-theme=dark]{--bg:#0d131b;--card:#151d28;--ink:#e8edf3;--mute:#9aa8b9;--line:#263241;--acc:#6db3f2}
+:root{--bg:#f3f1ea;--card:#fff;--ink:#14202e;--mute:#5a6675;--line:#dcd6c4;--acc:#a6192e;--acc2:#1b3a63;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--measure:760px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d131b;--card:#151d28;--ink:#e8edf3;--mute:#9aa8b9;--line:#2a3340;--acc:#e0566f;--acc2:#6db3f2}}
+:root[data-theme=dark]{--bg:#0d131b;--card:#151d28;--ink:#e8edf3;--mute:#9aa8b9;--line:#2a3340;--acc:#e0566f;--acc2:#6db3f2}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 var(--serif)}
 nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);font-family:var(--sans);font-size:14px}
-nav .in{max-width:780px;margin:auto;padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between}
-nav a{color:var(--acc);text-decoration:none}
+nav .in{max-width:var(--measure);margin:auto;padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between}
+nav a{color:var(--acc2);text-decoration:none}
 nav button{font:inherit;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;padding:4px 10px;cursor:pointer}
-main{max-width:780px;margin:auto;padding:24px 16px 80px}
-h1{font-size:1.5rem;margin:2.2em 0 .6em;line-height:1.3}
-h2{font-size:1.2rem;margin:1.8em 0 .5em;line-height:1.35}
+.layout{max-width:1040px;margin:auto;padding:0 16px;display:flex;gap:32px;align-items:flex-start}
+main{max-width:var(--measure);margin:0;padding:0 0 80px;flex:1;min-width:0}
+.toc{position:sticky;top:56px;width:200px;flex:none;font:13px/1.5 var(--sans);color:var(--mute);padding-top:28px;max-height:calc(100vh - 80px);overflow-y:auto}
+.toc a{display:block;color:var(--mute);text-decoration:none;padding:3px 0;border-left:2px solid transparent}
+.toc a:hover{color:var(--acc2)}
+.toc a.l1{font-weight:600;color:var(--ink);margin-top:.5em}
+@media (max-width:980px){.toc{display:none}.layout{display:block;padding:0}main{max-width:var(--measure);margin:auto;padding:0 16px 80px}}
+/* cover */
+.cover{padding:28px 16px 8px;max-width:var(--measure);margin:auto}
+.accent-bar{height:6px;background:linear-gradient(90deg,var(--acc),var(--acc2));border-radius:3px;margin-bottom:18px}
+.series{font:600 12px/1.4 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
+.cover h1.title{font-family:var(--sans);font-size:1.7rem;font-weight:700;line-height:1.3;margin:0 0 14px;color:var(--ink)}
+.cover .byline{font:15px/1.5 var(--sans);color:var(--mute);margin-bottom:4px}
+.cover .affil{font:14px/1.5 var(--sans);color:var(--mute);font-style:italic}
+.kmsg{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc2);border-radius:6px;padding:16px 18px;margin:22px 0;font:14px/1.6 var(--sans)}
+.kmsg b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--acc2);margin-bottom:8px}
+.kmsg ul{margin:0;padding-left:1.2em}
+.kmsg li{margin:.4em 0}
+.highlights{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 26px}
+.hl{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 10px;text-align:center}
+.hl b{display:block;font:700 22px/1.1 var(--sans);color:var(--acc)}
+.hl span{display:block;font:12px/1.35 var(--sans);color:var(--mute);margin-top:4px}
+@media (max-width:620px){.highlights{grid-template-columns:repeat(2,1fr)}}
+figure.hero{margin:0 0 20px;text-align:center}
+figure.hero img{width:100%;max-height:360px;object-fit:cover;border-radius:8px;display:block}
+figure.hero figcaption{font:12px/1.4 var(--sans);color:var(--mute);margin-top:6px;text-align:left}
+.cite{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin:2em 0;font:13px/1.5 var(--sans)}
+.cite b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin-bottom:6px}
+.cite code{display:block;font:12.5px/1.5 ui-monospace,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:var(--ink)}
+footer.pf{max-width:var(--measure);margin:2em auto 0;padding:18px 16px 40px;font:13px/1.5 var(--sans);color:var(--mute);border-top:1px solid var(--line)}
+footer.pf a{color:var(--acc2)}
+/* body typography */
+main h1{font-family:var(--sans);font-size:1.45rem;font-weight:700;margin:2.4em 0 .6em;line-height:1.3;counter-reset:h2}
+main h2{font-family:var(--sans);font-size:1.12rem;font-weight:600;margin:1.9em 0 .55em;line-height:1.35}
 .center,.paper-head{text-align:center}
-a{color:var(--acc)}
-p{margin:.8em 0}
+a{color:var(--acc2)}
+p{margin:.8em 0;text-align:justify;text-justify:inter-word;hyphens:auto}
 .table-wrap,table{max-width:100%}
 .tw{overflow-x:auto;margin:1em 0}
-table{border-collapse:collapse;font:13px/1.4 var(--sans);margin:0 auto}
-th,td{padding:4px 8px;border-bottom:1px solid var(--line)}
-thead th{border-bottom:2px solid var(--ink)}
-caption{font:600 14px/1.4 var(--sans);text-align:left;padding:6px 0}
+table{border-collapse:collapse;font:13px/1.4 var(--sans);margin:0 auto;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+th,td{padding:5px 9px;border-bottom:none}
+thead th{border-bottom:1px solid var(--line)}
+caption{font:600 13.5px/1.45 var(--sans);text-align:left;padding:0 0 8px;caption-side:top}
+caption::before{content:"";}
 .math.display{overflow-x:auto}
+figure.pf{margin:1.4em 0;text-align:center}
+figure.pf img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+figure.pf figcaption{font:12.5px/1.5 var(--sans);color:var(--mute);margin-top:6px;text-align:left}
+figure.pf figcaption b{color:var(--ink)}
+figure.photo{margin:1.4em 0}
+figure.photo img{width:100%;max-height:320px;object-fit:cover;border-radius:8px;display:block}
+figure.photo figcaption{font:12.5px/1.5 var(--sans);color:var(--mute);margin-top:6px;text-align:left}
+.src-note{font:12px var(--sans);color:var(--mute);display:block;margin-top:2px}
 .csl-entry{font-size:15px;line-height:1.5;margin:.6em 0;padding-left:1.5em;text-indent:-1.5em;word-break:break-word}
 html[lang=en] [data-l=vi],html[lang=vi] [data-l=en]{display:none}
 html[lang=en] article[data-l=vi],html[lang=vi] article[data-l=en]{display:none}
+html[lang=en] .toc[data-l=vi],html[lang=vi] .toc[data-l=en]{display:none}
+html[lang=en] .cover[data-l=vi],html[lang=vi] .cover[data-l=en]{display:none}
 .note{font:13px var(--sans);color:var(--mute);border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin-bottom:1.5em;background:var(--card)}
 </style>
 <script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"]]},options:{skipHtmlTags:["script","noscript","style","textarea","pre"]}}</script>
@@ -45,6 +89,80 @@ html[lang=en] article[data-l=vi],html[lang=vi] article[data-l=en]{display:none}
 <a href="index.html">&larr; <span data-l="en">Back to site</span><span data-l="vi">Về trang chủ</span></a>
 <span><button id="theme" aria-label="Theme">&#9680;</button> <button id="lang" aria-label="Language"></button></span>
 </div></nav>
+
+<div class="cover" data-l="en">
+<div class="accent-bar"></div>
+<div class="series">Working Paper &middot; December 2026</div>
+<h1 class="title">Land value capitalisation around urban rail in a motorcycle-dependent city: evidence from Ho Chi Minh City Metro Line 1 and the scope for land value capture</h1>
+<div class="byline">Truong Nhat Duy</div>
+<div class="affil">Fulbright School of Public Policy and Management, Fulbright University Vietnam</div>
+<div class="kmsg"><b>Key messages</b><ul>
+<li>Asking prices per square metre are about 17.6% higher within 500 m of a Metro Line 1 station than beyond 2 km, controlling for a 2 km grid cell; the gap is a conditional, within-cell gradient, not a causal Metro effect.</li>
+<li>The premium is flat inside the corridor rather than decaying smoothly with distance, consistent with access by motorbike rather than on foot.</li>
+<li>The gradient is concentrated in land (+33.8%) and almost absent for houses (+2.3%, not distinguishable from zero), pointing to land assembly and redevelopment rather than a uniform housing-market effect.</li>
+<li>A comparable gradient in Hanoi, where Metro Line 2A has operated since 2018, is small and statistically indistinguishable from a placebo station, suggesting most of the Ho Chi Minh City gradient already existed before the operation date.</li>
+<li>Taken at face value, the gradient implies incremental land value of about VND 27.4 trillion inside the 1,000 m zone, equivalent to 62.6% of total project investment &mdash; large enough to be policy-relevant, but the design cannot separate this from pre-existing land values or siting of stations on already-valuable land.</li>
+</ul></div>
+<div class="highlights">
+<div class="hl"><b>+17.6%</b><span>asking price per m&sup2; within 500 m of a station vs. beyond 2 km (same 2 km cell)</span></div>
+<div class="hl"><b>13.4 km&sup2;</b><span>10-minute walking catchment, 38% of the 1,000 m legal TOD circle</span></div>
+<div class="hl"><b>+33.8% / +2.3%</b><span>premium on land vs. on houses in the same distance ring</span></div>
+<div class="hl"><b>VND 27.4T</b><span>implied incremental land value, 62.6% of the VND 43,757bn project cost</span></div>
+</div>
+<figure class="hero"><img src="assets/photo/metro1.jpg" alt="Metro Line 1 train near Ben Thanh station" loading="eager">
+<figcaption>Metro Line 1 train near Ben Thanh station. Source: Kateru Zakuro, CC BY 4.0, <a href="https://commons.wikimedia.org/wiki/File:L111_BenThanh_Train_Front_(20250202).jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</figcaption></figure>
+</div>
+
+<div class="cover" data-l="vi">
+<div class="accent-bar"></div>
+<div class="series">Bản thảo &middot; 12/2026</div>
+<h1 class="title">Vốn hóa giá trị đất quanh đường sắt đô thị trong đô thị phụ thuộc xe máy: bằng chứng từ Metro số 1 Thành phố Hồ Chí Minh và dư địa thu hồi giá trị đất</h1>
+<div class="byline">Trương Nhật Duy</div>
+<div class="affil">Trường Chính sách công và Quản lý Fulbright, Đại học Fulbright Việt Nam</div>
+<div class="kmsg"><b>Ý chính</b><ul>
+<li>Giá rao/m&sup2; trong 500 m quanh ga Metro số 1 cao hơn khoảng 17,6% so với tin ngoài 2 km, đã kiểm soát ô lưới 2 km; đây là gradient có điều kiện trong mẫu, không phải tác động nhân quả của Metro.</li>
+<li>Chênh lệch phẳng trong hành lang chứ không giảm dần theo khoảng cách, phù hợp với tiếp cận bằng xe máy hơn là đi bộ.</li>
+<li>Gradient tập trung ở đất (+33,8%) và gần như vắng ở nhà (+2,3%, không phân biệt được với 0), gợi ý vai trò của gom đất và tái phát triển hơn là hiệu ứng đồng nhất trên toàn thị trường nhà ở.</li>
+<li>Gradient tương tự ở Hà Nội, nơi Tuyến 2A đã vận hành từ 2018, nhỏ và không phân biệt được với một ga giả định, cho thấy phần lớn gradient ở TP.HCM đã tồn tại trước ngày vận hành.</li>
+<li>Nếu nhận hệ số theo nghĩa đơn giản, gradient tương ứng khoảng 27,4 nghìn tỷ đồng giá trị đất tăng thêm trong vùng 1.000 m, bằng 62,6% tổng mức đầu tư dự án &mdash; đủ lớn để có ý nghĩa chính sách, nhưng thiết kế không tách được phần này khỏi giá trị đất đã có từ trước hoặc việc đặt ga ở nơi đất đã đắt.</li>
+</ul></div>
+<div class="highlights">
+<div class="hl"><b>+17,6%</b><span>giá rao/m&sup2; trong 500 m so với ngoài 2 km (cùng ô 2 km)</span></div>
+<div class="hl"><b>13,4 km&sup2;</b><span>vùng đi bộ 10 phút, bằng 38% vòng tròn pháp lý TOD 1.000 m</span></div>
+<div class="hl"><b>+33,8% / +2,3%</b><span>chênh lệch trên đất so với trên nhà, cùng vành khoảng cách</span></div>
+<div class="hl"><b>27,4 nghìn tỷ</b><span>giá trị đất tăng thêm suy ra, bằng 62,6% tổng vốn 43.757 tỷ đồng</span></div>
+</div>
+<figure class="hero"><img src="assets/photo/metro1.jpg" alt="Tàu Metro số 1 gần ga Bến Thành" loading="eager">
+<figcaption>Tàu Metro số 1 gần ga Bến Thành. Nguồn: Kateru Zakuro, CC BY 4.0, <a href="https://commons.wikimedia.org/wiki/File:L111_BenThanh_Train_Front_(20250202).jpg" target="_blank" rel="noopener">qua Wikimedia Commons</a>.</figcaption></figure>
+</div>
+
+<div class="layout">
+<nav class="toc" data-l="en" aria-label="Table of contents">
+<a class="l1" href="#en-sec:gioithieu">1. Introduction</a>
+<a class="l1" href="#en-sec:khung">2. Theoretical framework and institutions</a>
+<a href="#en-six-hypotheses">2.2 Six hypotheses</a>
+<a class="l1" href="#en-sec:du_lieu">3. Data and empirical strategy</a>
+<a href="#en-hedonic-specification">3.3 Hedonic specification</a>
+<a class="l1" href="#en-sec:ket_qua">4. Results</a>
+<a href="#en-timing-of-capitalisation">4.5 Timing of capitalisation</a>
+<a href="#en-summary-by-hypothesis">4.6 Summary by hypothesis</a>
+<a class="l1" href="#en-sec:thao_luan">5. Policy discussion and conclusion</a>
+<a href="#en-limitations">5.4 Limitations</a>
+<a class="l1" href="#en-online-appendix-four-key-robustness-tables">Online appendix</a>
+</nav>
+<nav class="toc" data-l="vi" aria-label="Mục lục">
+<a class="l1" href="#vi-sec:gioithieu">1. Giới thiệu</a>
+<a class="l1" href="#vi-sec:khung">2. Khung lý thuyết và thể chế</a>
+<a href="#vi-sáu-giả-thuyết">2.2 Sáu giả thuyết</a>
+<a class="l1" href="#vi-sec:du_lieu">3. Dữ liệu và chiến lược thực nghiệm</a>
+<a href="#vi-đặc-tả-hưởng-thụ">3.3 Đặc tả hưởng thụ</a>
+<a class="l1" href="#vi-sec:ket_qua">4. Kết quả</a>
+<a href="#vi-thời-điểm-vốn-hóa">4.5 Thời điểm vốn hóa</a>
+<a href="#vi-tổng-hợp-theo-giả-thuyết">4.6 Tổng hợp theo giả thuyết</a>
+<a class="l1" href="#vi-sec:thao_luan">5. Thảo luận chính sách và kết luận</a>
+<a href="#vi-hạn-chế">5.4 Hạn chế</a>
+<a class="l1" href="#vi-phụ-lục-trực-tuyến-bốn-bảng-kiểm-định-trọng-yếu">Phụ lục trực tuyến</a>
+</nav>
 <main>
 <div class="note"><span data-l="en">Working paper, December 2026. Associational evidence from asking prices; not a causal estimate of Metro effects. Numbers come from the frozen run v5 and the tables of the manuscript.</span><span data-l="vi">Bản thảo, tháng 12/2026. Bằng chứng mô tả từ giá rao, không phải ước lượng nhân quả về tác động của Metro. Số liệu lấy từ run v5 đã đóng băng và các bảng trong bản thảo.</span></div>
 <article data-l="en">
@@ -582,6 +700,8 @@ class="math inline">\(0.092\)</span> (Table <a href="#en-tab:en_main"
 data-reference-type="ref" data-reference="tab:en_main">1</a>, column 2).
 About 60% of the raw difference is therefore a difference between areas,
 and only the remainder is tied to position within the neighbourhood.</p>
+<figure class="pf"><img src="assets/fig/web_gradient.png?v=1209" alt="Premium by distance bin, 2 km cell fixed effects, 95% confidence intervals. Hanoi stays near zero." loading="lazy"><figcaption><b>Figure 1.</b> Premium by distance bin, 2 km cell fixed effects, 95% confidence intervals. Hanoi stays near zero.</figcaption></figure>
+
 <table id="en-tab:en_main">
 <caption>Asking-price differentials by distance ring</caption>
 <tbody>
@@ -839,6 +959,10 @@ only at the edge of the corridor, as predicted by the polycentric model
 of a continuous upper envelope rather than concentric rings around the
 station. This is why H2 is not supported, and also why the ring
 coefficients cannot be read as a distance-decay function.</p>
+<figure class="photo"><img src="assets/photo/traffic.jpg" alt="Motorbike traffic in Ho Chi Minh City." loading="lazy"><figcaption>Photo A. Motorbike traffic in Ho Chi Minh City.<span class="src-note">Source: M M from Switzerland, CC BY-SA 2.0, <a href="https://commons.wikimedia.org/wiki/File:Vietnam_(3998449040).jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
+
+<figure class="pf"><img src="assets/fig/fig_en_polycentric.png?v=1209" alt="Median asking price per m² (hexagons with at least 5 listings) and the five growth poles of the 100-year plan." loading="lazy"><figcaption><b>Figure 2.</b> Median asking price per m² (hexagons with at least 5 listings) and the five growth poles of the 100-year plan.</figcaption></figure>
+
 <p>Two competing explanations lead to the same flat price surface. If
 residents reach the station mainly by motorbike, distances of 300 m and
 1,300 m differ by only a few minutes of travel, and a flat price surface
@@ -886,6 +1010,8 @@ class="math inline">\(-0.190\)</span> with <span
 class="math inline">\(p=0.0025\)</span> when the sample is restricted to
 2 km. A circular boundary therefore does not describe the area from
 which residents can actually reach the station.</p>
+
+<figure class="pf"><img src="assets/fig/fig_en_tod_zones.png?v=1209" alt="Land inside the 1,000 m limit by line status (upper bound; approved boundaries follow city blocks)." loading="lazy"><figcaption><b>Figure 3.</b> Land inside the 1,000 m limit by line status (upper bound; approved boundaries follow city blocks).</figcaption></figure>
 <h2 id="en-robustness-and-spatial-inference">Robustness and spatial
 inference</h2>
 <p>The positive sign of the differential survives almost every change of
@@ -1031,6 +1157,8 @@ structure value does not vary with distance and so dilutes the premium
 href="#en-ref-Suzuki2015" role="doc-biblioref">Suzuki et al.
 2015</a>)</span>. Apartments cannot be estimated separately because
 there are only 3 listings within 800 m.</p>
+<figure class="pf"><img src="assets/fig/web_stations.png?v=1209" alt="Premium within 800 m by nearest station (stations with at least 20 listings)." loading="lazy"><figcaption><b>Figure 4.</b> Premium within 800 m by nearest station (stations with at least 20 listings).</figcaption></figure>
+
 <p>Differences across stations are much larger than the line-wide
 average: the hypothesis that stations share the same coefficient is
 rejected with <span class="math inline">\(\chi^2=954\)</span> and <span
@@ -1053,6 +1181,8 @@ collection rate cannot be applied to the whole line, and also why
 station-level analyses should be read only as suggestive, since each
 station rests on a few dozen listings and is not corrected for multiple
 comparisons.</p>
+<figure class="pf"><img src="assets/fig/fig_en_map_station_premia.png?v=1209" alt="Station premia on the map (14 stations): green = positive (p < 0.10), red = negative, grey = not significant." loading="lazy"><figcaption><b>Figure 5.</b> Station premia on the map (14 stations): green = positive (p < 0.10), red = negative, grey = not significant.</figcaption></figure>
+
 <p>The rental market provides a check independent of sale prices,
 because tenants pay for the right to use in the short term, not for
 expected appreciation. Within 500 m, asking rents for apartments are
@@ -1151,6 +1281,8 @@ pre-specified sample; with only two to three pre-periods, the time
 weights carry little information for adjusting trends. The two ways of
 constructing the control group therefore both find no additional
 operating effect.</p>
+<figure class="pf"><img src="assets/fig/web_did.png?v=1209" alt="Ward-level event study with 2019–2024 Wayback listings (reference 2023)." loading="lazy"><figcaption><b>Figure 6.</b> Ward-level event study with 2019–2024 Wayback listings (reference 2023).</figcaption></figure>
+
 <p>Reading this result requires distinguishing two statements. The
 first, that there is no measurable increase after operation, is
 supported by DiD, the event study and SDID. The second, that the Metro
@@ -1162,6 +1294,8 @@ separate value formed during the announcement phase from that due to the
 station’s inherent location, so the correct conclusion is that
 capitalisation occurred before the operation date, not that
 capitalisation does not exist.</p>
+<figure class="photo"><img src="assets/photo/hanoi.jpg" alt="Hanoi Metro Line 2A train at a station." loading="lazy"><figcaption>Photo B. Hanoi Metro Line 2A train at a station.<span class="src-note">Source: Louis Anderson, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Hanoi_Metro_train_entering_Vanh_Dai_3_station.jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
+
 <p>Hanoi provides a useful comparison because Line 2A has operated since
 late 2018, so if capitalisation exists, most of it had occurred before
 the 2025 data-collection cross-section. Without location controls, all
@@ -1286,6 +1420,8 @@ within the same cell. H1 is supported in a descriptive sense. H2 is not
 supported. H3 is not supported. H4 is supported in a descriptive sense.
 H5 has no evidence yet. H6 is supported only at operating stations; the
 expectation part is not sufficiently robust.</p>
+<figure class="pf"><img src="assets/fig/fig_en_evidence_summary.png?v=1209" alt="All estimates side by side: cross-sectional premium (A) and change after opening (B)." loading="lazy"><figcaption><b>Figure 7.</b> All estimates side by side: cross-sectional premium (A) and change after opening (B).</figcaption></figure>
+
 <p>Two layers of evidence must be separated when reading the summary
 table. The descriptive differential in the post-operation cross-section
 is durable in sign and sensitive in magnitude. The change over time in
@@ -1307,7 +1443,11 @@ href="#en-ref-Vichiensan2023" role="doc-biblioref">Vichiensan et al.
 2026</a>)</span>. Those studies use transaction prices or have a
 pre-opening period, so their magnitudes are not directly comparable with
 the asking prices here.</p>
+<figure class="pf"><img src="assets/fig/web_prior.png?v=1209" alt="Premia near stations: published studies and this study." loading="lazy"><figcaption><b>Figure 8.</b> Premia near stations: published studies and this study.</figcaption></figure>
+
 <h1 id="en-sec:thao_luan">Policy discussion and conclusion</h1>
+<figure class="photo"><img src="assets/photo/skyline.jpg" alt="Ho Chi Minh City skyline at blue hour." loading="lazy"><figcaption>Photo C. Ho Chi Minh City skyline at blue hour.<span class="src-note">Source: Radek Kucharski, CC BY 2.0, <a href="https://commons.wikimedia.org/wiki/File:Saigon_at_Blue_Hour.jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
+
 <h2 id="en-reading-the-four-patterns-through-the-mechanism">Reading the
 four patterns through the mechanism</h2>
 <p>The four patterns in Section <a href="#en-sec:ket_qua"
@@ -2457,6 +2597,7 @@ href="https://doi.org/10.56506/IVUD5620">https://doi.org/10.56506/IVUD5620</a>.
 </div>
 </div>
 
+<div class="cite"><b>Cite this paper</b><code>Truong, N. D. (2026). Land value capitalisation around urban rail in a motorcycle-dependent city: evidence from Ho Chi Minh City Metro Line 1 and the scope for land value capture. Working paper, Fulbright School of Public Policy and Management, Fulbright University Vietnam.</code></div>
 </article>
 <article data-l="vi">
 <p><span><em>Bản thảo gửi tạp chí, tháng 12 năm 2026</em></span><br />
@@ -2933,6 +3074,8 @@ class="math inline">\(0{,}092\)</span> (Bảng <a href="#vi-tab:en_main"
 data-reference-type="ref" data-reference="tab:en_main">1</a>, cột 2).
 Khoảng 60% chênh lệch thô vì vậy là chênh lệch giữa các khu vực, phần
 còn lại mới gắn với vị trí trong khu.</p>
+<figure class="pf"><img src="assets/fig/web_gradient_vi.png?v=1209" alt="Chênh lệch theo bậc khoảng cách, hiệu ứng cố định ô 2 km, KTC 95%. Hà Nội quanh 0." loading="lazy"><figcaption><b>Hình 1.</b> Chênh lệch theo bậc khoảng cách, hiệu ứng cố định ô 2 km, KTC 95%. Hà Nội quanh 0.</figcaption></figure>
+
 <table id="vi-tab:en_main">
 <caption>Chênh lệch giá rao theo vành khoảng cách</caption>
 <tbody>
@@ -3189,6 +3332,10 @@ giá vì thế phẳng trong vùng đi bộ và chỉ đổi độ dốc ở rì
 không phải các vòng đồng tâm quanh ga. Đây là lý do H2 không được ủng
 hộ, và cũng là lý do không thể đọc hệ số vành như một hàm suy giảm theo
 khoảng cách.</p>
+<figure class="photo"><img src="assets/photo/traffic.jpg" alt="Giao thông xe máy ở Thành phố Hồ Chí Minh." loading="lazy"><figcaption>Ảnh A. Giao thông xe máy ở Thành phố Hồ Chí Minh.<span class="src-note">Nguồn: M M from Switzerland, CC BY-SA 2.0, <a href="https://commons.wikimedia.org/wiki/File:Vietnam_(3998449040).jpg" target="_blank" rel="noopener">qua Wikimedia Commons</a>.</span></figcaption></figure>
+
+<figure class="pf"><img src="assets/fig/fig_vi_polycentric.png?v=1209" alt="Giá rao/m² trung vị (ô lục giác ≥ 5 tin) và 5 cực động lực của quy hoạch tầm nhìn 100 năm." loading="lazy"><figcaption><b>Hình 2.</b> Giá rao/m² trung vị (ô lục giác ≥ 5 tin) và 5 cực động lực của quy hoạch tầm nhìn 100 năm.</figcaption></figure>
+
 <p>Hai cách giải thích cạnh tranh cùng dẫn tới mặt bằng giá phẳng. Nếu
 người dân tới ga chủ yếu bằng xe máy, khoảng cách 300 m và 1.300 m chỉ
 khác nhau vài phút đi lại, và một mặt bằng giá phẳng là điều hợp lý.
@@ -3230,6 +3377,8 @@ bộ (khoảng tin cậy 95% <span class="math inline">\([-0{,}449,\
 với <span class="math inline">\(p=0{,}0025\)</span> khi giới hạn mẫu
 trong 2 km. Một ranh tròn vì vậy không mô tả đúng vùng mà cư dân thực sự
 tiếp cận được ga.</p>
+
+<figure class="pf"><img src="assets/fig/fig_vi_tod_zones.png?v=1209" alt="Vùng trong ranh tối đa 1.000 m theo tình trạng tuyến (cận trên; ranh duyệt theo ô phố)." loading="lazy"><figcaption><b>Hình 3.</b> Vùng trong ranh tối đa 1.000 m theo tình trạng tuyến (cận trên; ranh duyệt theo ô phố).</figcaption></figure>
 <h2 id="vi-độ-vững-và-suy-luận-không-gian">Độ vững và suy luận không
 gian</h2>
 <p>Dấu dương của chênh lệch sống sót qua gần như mọi thay đổi mẫu, nguồn
@@ -3363,6 +3512,8 @@ trình không đổi theo khoảng cách nên làm loãng phần bù <span
 class="citation" data-cites="Suzuki2015">(<a href="#vi-ref-Suzuki2015"
 role="doc-biblioref">Suzuki và c.s. 2015</a>)</span>. Căn hộ không ước
 lượng riêng được vì chỉ có 3 tin trong 800 m.</p>
+<figure class="pf"><img src="assets/fig/web_stations_vi.png?v=1209" alt="Chênh lệch trong 800 m theo ga gần nhất (ga có ≥ 20 tin)." loading="lazy"><figcaption><b>Hình 4.</b> Chênh lệch trong 800 m theo ga gần nhất (ga có ≥ 20 tin).</figcaption></figure>
+
 <p>Chênh lệch giữa các ga lớn hơn nhiều so với chênh lệch trung bình của
 tuyến: giả thuyết các ga có cùng hệ số bị bác bỏ với <span
 class="math inline">\(\chi^2=954\)</span> và <span
@@ -3382,6 +3533,8 @@ lượng được. Ở các ga nội đô, tiếp cận vốn đã cao nên vàn
 một vị trí mới trong khu. Đây là lý do không thể áp một tỷ lệ thu chung
 cho cả tuyến, và cũng là lý do các phân tích theo ga chỉ nên đọc như gợi
 ý vì mỗi ga dựa trên vài chục tin và không hiệu chỉnh so sánh bội.</p>
+<figure class="pf"><img src="assets/fig/fig_vi_map_station_premia.png?v=1209" alt="Chênh lệch theo ga trên bản đồ (14 ga): xanh = dương (p < 0,10), đỏ = âm, xám = chưa có ý nghĩa." loading="lazy"><figcaption><b>Hình 5.</b> Chênh lệch theo ga trên bản đồ (14 ga): xanh = dương (p < 0,10), đỏ = âm, xám = chưa có ý nghĩa.</figcaption></figure>
+
 <p>Thị trường cho thuê cho một kiểm tra độc lập với giá bán, vì người
 thuê trả tiền cho quyền sử dụng trong ngắn hạn, không cho kỳ vọng tăng
 giá. Trong 500 m, giá thuê chào của căn hộ cao hơn <span
@@ -3472,6 +3625,8 @@ class="math inline">\(0{,}085\)</span> trên mẫu khai báo trước; thiết k
 chỉ có hai đến ba kỳ trước nên trọng số thời gian ít thông tin để điều
 chỉnh xu hướng. Hai cách tạo nhóm đối chứng vì vậy cùng không tìm thấy
 hiệu ứng vận hành tăng thêm.</p>
+<figure class="pf"><img src="assets/fig/web_did_vi.png?v=1209" alt="Event study theo phường với tin Wayback 2019–2024 (mốc 2023)." loading="lazy"><figcaption><b>Hình 6.</b> Event study theo phường với tin Wayback 2019–2024 (mốc 2023).</figcaption></figure>
+
 <p>Đọc kết quả này cần phân biệt hai câu. Câu thứ nhất, không có mức
 tăng đo được sau vận hành, được ủng hộ bởi DiD, event study và SDID. Câu
 thứ hai, Metro không có tác động, không được ủng hộ: thiết kế chỉ đo
@@ -3481,6 +3636,8 @@ là điều phù hợp với lý thuyết về hiệu ứng kỳ vọng. Dữ li
 tách được phần giá trị hình thành trong giai đoạn công bố khỏi phần do
 vị trí ga vốn có, nên kết luận đúng là vốn hóa diễn ra sớm hơn thời điểm
 vận hành, không phải vốn hóa không tồn tại.</p>
+<figure class="photo"><img src="assets/photo/hanoi.jpg" alt="Tàu Metro Tuyến 2A Hà Nội tại một nhà ga." loading="lazy"><figcaption>Ảnh B. Tàu Metro Tuyến 2A Hà Nội tại một nhà ga.<span class="src-note">Nguồn: Louis Anderson, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Hanoi_Metro_train_entering_Vanh_Dai_3_station.jpg" target="_blank" rel="noopener">qua Wikimedia Commons</a>.</span></figcaption></figure>
+
 <p>Hà Nội cho một phép đối chiếu hữu ích vì Tuyến 2A đã vận hành từ cuối
 năm 2018, nên nếu có vốn hóa thì phần lớn đã diễn ra trước lát cắt thu
 thập năm 2025. Khi chưa kiểm soát vị trí, bốn vành đều dương (<span
@@ -3588,6 +3745,8 @@ với đuôi giá; tập trung ở đất và ở các ga phía Đông; và khô
 được ủng hộ. H3 không được ủng hộ. H4 được ủng hộ theo nghĩa mô tả. H5
 chưa có bằng chứng. H6 chỉ được ủng hộ ở ga đã vận hành, phần kỳ vọng
 chưa đủ vững.</p>
+<figure class="pf"><img src="assets/fig/fig_vi_evidence_summary.png?v=1209" alt="Mọi ước lượng cạnh nhau: chênh lệch cắt ngang (A) và thay đổi sau vận hành (B)." loading="lazy"><figcaption><b>Hình 7.</b> Mọi ước lượng cạnh nhau: chênh lệch cắt ngang (A) và thay đổi sau vận hành (B).</figcaption></figure>
+
 <p>Cần tách hai lớp bằng chứng khi đọc bảng tổng hợp. Chênh lệch mô tả
 trong lát cắt sau vận hành bền về dấu và nhạy về độ lớn. Thay đổi theo
 thời gian của chênh lệch phường gần và xa ga không có mức tăng nhưng
@@ -3606,7 +3765,11 @@ href="#vi-ref-Vichiensan2023" role="doc-biblioref">Vichiensan và c.s.
 2023</a>; <a href="#vi-ref-Anggara2026" role="doc-biblioref">Anggara
 2026</a>)</span>. Các nghiên cứu ấy dùng giá giao dịch hoặc có kỳ trước
 mở tuyến, nên độ lớn không so trực tiếp với giá rao ở đây.</p>
+<figure class="pf"><img src="assets/fig/web_prior_vi.png?v=1209" alt="Phần bù quanh ga: nghiên cứu đã công bố và nghiên cứu này." loading="lazy"><figcaption><b>Hình 8.</b> Phần bù quanh ga: nghiên cứu đã công bố và nghiên cứu này.</figcaption></figure>
+
 <h1 id="vi-sec:thao_luan">Thảo luận chính sách và kết luận</h1>
+<figure class="photo"><img src="assets/photo/skyline.jpg" alt="Toàn cảnh Thành phố Hồ Chí Minh vào giờ xanh." loading="lazy"><figcaption>Ảnh C. Toàn cảnh Thành phố Hồ Chí Minh vào giờ xanh.<span class="src-note">Nguồn: Radek Kucharski, CC BY 2.0, <a href="https://commons.wikimedia.org/wiki/File:Saigon_at_Blue_Hour.jpg" target="_blank" rel="noopener">qua Wikimedia Commons</a>.</span></figcaption></figure>
+
 <h2 id="vi-đọc-bốn-mô-thức-qua-cơ-chế">Đọc bốn mô thức qua cơ chế</h2>
 <p>Bốn mô thức của Mục <a href="#vi-sec:ket_qua"
 data-reference-type="ref" data-reference="sec:ket_qua">4</a> không phải
@@ -4722,15 +4885,21 @@ href="https://doi.org/10.56506/IVUD5620">https://doi.org/10.56506/IVUD5620</a>.
 </div>
 </div>
 
+<div class="cite"><b>Trích dẫn</b><code>Trương, N. D. (2026). Vốn hóa giá trị đất quanh đường sắt đô thị trong đô thị phụ thuộc xe máy: bằng chứng từ Metro số 1 Thành phố Hồ Chí Minh và dư địa thu hồi giá trị đất. Bản thảo, Trường Chính sách công và Quản lý Fulbright, Đại học Fulbright Việt Nam.</code></div>
 </article>
 </main>
+</div>
+<footer class="pf">
+<span data-l="en">&copy; 2026 Truong Nhat Duy. Working paper, not peer-reviewed. Figures and text may be reused with attribution. Back to <a href="index.html">project site</a>.</span>
+<span data-l="vi">&copy; 2026 Trương Nhật Duy. Bản thảo, chưa bình duyệt. Có thể dùng lại hình/văn bản khi ghi nguồn. Về <a href="index.html">trang dự án</a>.</span>
+</footer>
 <script>
 (function(){
 var b=document.getElementById("lang"),h=document.documentElement;
 function show(){b.textContent=h.lang==="en"?"VI":"EN";document.title=h.lang==="en"?"Land value capitalisation around Metro Line 1 HCMC: full paper":"Vốn hóa giá trị đất quanh Metro số 1 TP.HCM: toàn văn"}
 b.onclick=function(){var L=h.lang==="en"?"vi":"en";h.lang=L;try{localStorage.setItem("lang",L)}catch(e){}show();window.scrollTo(0,0)};
 document.getElementById("theme").onclick=function(){var t=h.getAttribute("data-theme")==="dark"?"light":"dark";h.setAttribute("data-theme",t);try{localStorage.setItem("theme",t)}catch(e){}};
-document.querySelectorAll("table").forEach(function(t){var w=document.createElement("div");w.className="tw";t.parentNode.insertBefore(w,t);w.appendChild(t)});
+document.querySelectorAll("main table").forEach(function(t){var w=document.createElement("div");w.className="tw";t.parentNode.insertBefore(w,t);w.appendChild(t)});
 show();
 })();
 </script>
