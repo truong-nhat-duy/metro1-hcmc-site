@@ -277,12 +277,12 @@ the shape of the price gradient and one about the composition of assets.
 Households trade off commuting costs against housing costs, so in
 equilibrium land rent equals the residual revenue after other costs are
 deducted. When land is substitutable by capital, the rent gradient is
-convex and building density rises sharply near access nodes. With
-Cobb–Douglas utility and Cobb–Douglas housing production, the
-closed-form model has two quantitative implications. First, if the Metro
-lowers commuting costs at a location, the floor price rises by a factor
-of <span class="math inline">\((1+s)^{1/b}\)</span> and land rent by
-<span class="math inline">\((1+s)^{1/(ab)}\)</span>, where <span
+convex and building density rises near access nodes. With Cobb–Douglas
+utility and Cobb–Douglas housing production, the closed-form model has
+two quantitative implications. First, if the Metro lowers commuting
+costs at a location, the floor price rises by a factor of <span
+class="math inline">\((1+s)^{1/b}\)</span> and land rent by <span
+class="math inline">\((1+s)^{1/(ab)}\)</span>, where <span
 class="math inline">\(s\)</span> is the saving relative to disposable
 income. Second, because <span class="math inline">\(1/a&gt;1\)</span>,
 land responds more strongly than the floor price: an accessibility shock
@@ -296,10 +296,10 @@ centre, secondary employment centres and stations. The envelope is
 continuous and changes slope only at the intersection of two surfaces,
 without creating steps at the conventional 500 m or 800 m marks. An
 important corollary for the empirical design follows: if the market
-prices access along corridors rather than in concentric rings, a ring
-regression will return nearly equal coefficients within the corridor and
-decline only at its edge. This differs from the monotone decay predicted
-by the single-centre model.</p>
+capitalises access along corridors rather than in concentric rings, a
+ring regression will return nearly equal coefficients within the
+corridor and decline only at its edge. This differs from the monotone
+decay predicted by the single-centre model.</p>
 <p>The third mechanism distinguishes two phases of capitalisation. In
 the four-quadrant market framework of <span class="citation"
 data-cites="DiPasqualeWheaton1992 DiPasqualeWheaton1996">DiPasquale and
@@ -395,10 +395,10 @@ href="#en-ref-HDND2024QuyHoach" role="doc-biblioref">Văn Minh 2024</a>;
 <a href="#en-ref-QD1125_2025" role="doc-biblioref">Thủ tướng Chính phủ
 2025</a>)</span>. In that structure, distance to the station is
 simultaneously distance to a growth corridor, so the distance
-coefficient contains both components. This is why the main design
-compares within the same 2 km grid cell rather than only controlling for
-distance to the centre.</p>
-<figure class="pf"><img src="assets/fig/fig_en_masterplan_metro.png?v=1209" alt="Long-horizon urban master plans, schematic growth axes and metro networks of Ho Chi Minh City (to 2040, vision 2060) and Hanoi (to 2045, vision 2065). Schematic representation; not official planning boundaries. Sources: Decisions 1125/QD-TTg and 1569/QD-TTg (via project network layer)." loading="lazy"><figcaption><b>Figure 1.</b> Long-horizon urban master plans, schematic growth axes and metro networks of Ho Chi Minh City (to 2040, vision 2060) and Hanoi (to 2045, vision 2065). Schematic representation; not official planning boundaries. Sources: Decisions 1125/QD-TTg and 1569/QD-TTg (via project network layer).</figcaption></figure>
+coefficient contains both components. The main design therefore compares
+within the same 2 km grid cell rather than only controlling for distance
+to the centre.</p>
+<figure class="pf"><img src="assets/fig/fig_en_masterplan_metro.png?v=1209" alt="Long-horizon urban master plans, schematic growth axes and metro networks of Ho Chi Minh City (to 2040, vision 2060) and Hanoi (to 2045, vision 2065). Schematic representation; not official planning boundaries. Sources: Decision 1125/QD-TTg (Ho Chi Minh City, 2025) and Decision 1668/QD-TTg (Hanoi, 27 Dec 2024); metro lines from the project network layer." loading="lazy"><figcaption><b>Figure 1.</b> Long-horizon urban master plans, schematic growth axes and metro networks of Ho Chi Minh City (to 2040, vision 2060) and Hanoi (to 2045, vision 2065). Schematic representation; not official planning boundaries. Sources: Decision 1125/QD-TTg (Ho Chi Minh City, 2025) and Decision 1668/QD-TTg (Hanoi, 27 Dec 2024); metro lines from the project network layer.</figcaption></figure>
 
 <p>On the fiscal side, the total investment for Line 1 was revised up to
 VND 43,757 billion at 2019 prices, from VND 47,325 billion in 2011, with
@@ -452,7 +452,7 @@ transaction prices, and every observation in the main sample falls after
 <p>Pre-operation data come from web-archive captures of Chợ Tốt (Nhà
 Tốt), Mogi and Batdongsan for 2019–2024. The date of a listing is the
 date the page was archived, not the original posting date. Most archived
-listings carry no coordinates, so the treatment unit of the before–after
+listings have no coordinates, so the treatment unit of the before–after
 design is the ward, and distance is measured from the ward centroid to
 the station. This measurement introduces error into the treatment
 variable; the consequence is limited by a wide threshold of 1,500 m and
@@ -513,10 +513,10 @@ makes up the bulk of the out-of-pocket cost, leaving the monetary
 expense largely flat across short trips; simultaneously, motorbike
 travel time between 300 m and 1,300 m differs by only two to three
 minutes. The generalised cost of access—travel time valued monetarily
-plus out-of-pocket fare—thus exhibits a very shallow gradient over the
-motorbike catchment area. This mechanism provides an economic rationale
-for the flat price surface observed within 1.5 km, contrasting with the
-steep distance decay predicted by pure walking-based monocentric models.
+plus out-of-pocket fare—thus has a shallow gradient over the motorbike
+catchment area. This mechanism provides an economic rationale for the
+flat price surface observed within 1.5 km, contrasting with the steep
+distance decay predicted by pure walking-based monocentric models.
 Nonetheless, this interpretation remains a conceptual hypothesis: the
 listing data do not record the actual access modes of buyers, and the
 Valhalla router captures motorbike travel time without incorporating a
@@ -640,7 +640,7 @@ periods, with standard errors from 500 placebo assignments <span
 class="citation" data-cites="arkhangelsky2021synthetic">(<a
 href="#en-ref-arkhangelsky2021synthetic"
 role="doc-biblioref">Arkhangelsky et al. 2021</a>)</span>. With only two
-to three pre-intervention periods, the time weights carry little
+to three pre-intervention periods, the time weights add little
 information for adjusting trends; SDID is therefore a robustness check
 on DiD. The spatial discontinuity at 800 m and 1,000 m uses a
 bias-corrected estimator with optimal bandwidth and robust confidence
@@ -972,8 +972,8 @@ to <span class="math inline">\(0.076\)</span> in the 1,500–2,000 m bin.
 The price curve is therefore flat within walking range and changes slope
 only at the edge of the corridor, as predicted by the polycentric model
 of a continuous upper envelope rather than concentric rings around the
-station. This is why H2 is not supported, and also why the ring
-coefficients cannot be read as a distance-decay function.</p>
+station. H2 is therefore not supported, and the ring coefficients cannot
+be read as a distance-decay function.</p>
 <figure class="photo"><img src="assets/photo/traffic.jpg" alt="Motorbike traffic in Ho Chi Minh City." loading="lazy"><figcaption>Photo 3. Motorbike traffic in Ho Chi Minh City.<span class="src-note">Source: M M from Switzerland, CC BY-SA 2.0, <a href="https://commons.wikimedia.org/wiki/File:Vietnam_(3998449040).jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
 
 <figure class="pf"><img src="assets/fig/fig_en_polycentric.png?v=1209" alt="Median asking price per m² (hexagons with at least 5 listings) and the five growth poles of the 100-year plan." loading="lazy"><figcaption><b>Figure 3.</b> Median asking price per m² (hexagons with at least 5 listings) and the five growth poles of the 100-year plan.</figcaption></figure>
@@ -1035,11 +1035,11 @@ independent Chợ Tốt source, after dropping shared coordinates, the <span
 class="math inline">\(\le\)</span>500 m ring coefficient is <span
 class="math inline">\(0.101\)</span> with <span
 class="math inline">\(p=0.023\)</span> on 5,681 listings, about half the
-GuLand level. Dropping fake listing IDs and income-generating properties
-gives <span class="math inline">\(0.160\)</span>; switching to 1 km
-cells gives <span class="math inline">\(0.147\)</span> with <span
-class="math inline">\(p=0.011\)</span>. Trimming 1% of prices in both
-tails reduces the coefficient to <span
+GuLand level. Dropping placeholder listing IDs and income-generating
+properties gives <span class="math inline">\(0.160\)</span>; switching
+to 1 km cells gives <span class="math inline">\(0.147\)</span> with
+<span class="math inline">\(p=0.011\)</span>. Trimming 1% of prices in
+both tails reduces the coefficient to <span
 class="math inline">\(0.069\)</span> with <span
 class="math inline">\(p=0.31\)</span>, meaning most of the differential
 lies in high-priced listings. All 60 specifications of the <span
@@ -1117,7 +1117,7 @@ suffice to remove significance. Matching therefore confirms a difference
 relative to similar listings farther away, while also confirming that
 most of that difference is a corridor difference.</p>
 <p>Spatial dependence does not change the sign but changes how the
-coefficients are read. OLS residuals are strongly autocorrelated with
+coefficients are read. OLS residuals are spatially autocorrelated with
 Moran’s <span class="math inline">\(I=0.301\)</span>, and Lagrange
 multiplier tests show that the dependence lies mainly in the errors
 rather than in the lagged dependent variable (robust LM error 228 versus
@@ -1191,11 +1191,10 @@ class="math inline">\(-0.181\)</span>; five stations with fewer than 20
 listings cannot be estimated. At inner-city stations, accessibility is
 already high, so the ring adjacent to the station is no more expensive
 than the rest of the cell; at converting peripheral stations, the
-station opens a new location within the area. This is why a single
-collection rate cannot be applied to the whole line, and also why
-station-level analyses should be read only as suggestive, since each
-station rests on a few dozen listings and is not corrected for multiple
-comparisons.</p>
+station opens a new location within the area. A single collection rate
+therefore cannot be applied to the whole line, and station-level
+analyses should be read only as suggestive, since each station rests on
+a few dozen listings and is not corrected for multiple comparisons.</p>
 <figure class="pf"><img src="assets/fig/fig_en_map_station_premia.png?v=1209" alt="Station premia on the map (14 stations): green = positive (p < 0.10), red = negative, grey = not significant." loading="lazy"><figcaption><b>Figure 6.</b> Station premia on the map (14 stations): green = positive (p < 0.10), red = negative, grey = not significant.</figcaption></figure>
 
 <p>The rental market provides a check independent of sale prices,
@@ -1227,13 +1226,13 @@ cut-offs at 700 m and 900 m give <span
 class="math inline">\(+0.369\)</span> and <span
 class="math inline">\(+0.512\)</span>, dropping a 100 m band reverses
 the sign, and each side has only 7 to 8 clusters at the 5 km cell level.
-This pattern shows that prices vary sharply across areas at the scale of
-a few hundred metres, so a jump at any threshold can easily arise from
-listing composition. The safe conclusion is that the market does not yet
-price a circular boundary, consistent with the flat price surface within
-walking range. The 1,000 m boundary here is a straight line around the
-station centre, not an approved TOD boundary, so the result says nothing
-about the value of TOD-zone status.</p>
+This pattern shows that prices vary across areas at a scale of a few
+hundred metres, so a jump at any threshold can easily arise from listing
+composition. The safe conclusion is that the market does not yet price a
+circular boundary, consistent with the flat price surface within walking
+range. The 1,000 m boundary here is a straight line around the station
+centre, not an approved TOD boundary, so the result says nothing about
+the value of TOD-zone status.</p>
 <p>Two additional analyses frame the results above. The interaction
 between distance and the mixed land-use index is <span
 class="math inline">\(+0.020\)</span> with a standard error of <span
@@ -1293,7 +1292,7 @@ standard error of <span class="math inline">\(0.106\)</span> on the
 extended sample and <span class="math inline">\(-0.120\)</span> with a
 standard error of <span class="math inline">\(0.085\)</span> on the
 pre-specified sample; with only two to three pre-periods, the time
-weights carry little information for adjusting trends. The two ways of
+weights add little information for adjusting trends. The two ways of
 constructing the control group therefore both find no additional
 operating effect.</p>
 <figure class="pf"><img src="assets/fig/web_did.png?v=1209" alt="Ward-level event study with 2019–2024 Wayback listings (reference 2023)." loading="lazy"><figcaption><b>Figure 7.</b> Ward-level event study with 2019–2024 Wayback listings (reference 2023).</figcaption></figure>
@@ -1336,12 +1335,12 @@ class="math inline">\(-0.047\)</span> with <span
 class="math inline">\(p=0.197\)</span> in M1d. Three independent designs
 together show that the Hanoi gradient is small, disappears when compared
 within 1–2 km cells and is indistinguishable from placebo stations,
-while the Ho Chi Minh City gradient is larger but also shrinks sharply
-under local comparison. The difference between the two cities therefore
-lies at the area level, not in the local differential around stations.
-Four competing explanations cannot be separated: line age, unverified
-station coordinates, listing composition and the absence of a
-pre-period. The implication is caution about extrapolation; a large
+while the Ho Chi Minh City gradient is larger but also shrinks
+substantially under local comparison. The difference between the two
+cities therefore lies at the area level, not in the local differential
+around stations. Four competing explanations cannot be separated: line
+age, unverified station coordinates, listing composition and the absence
+of a pre-period. The implication is caution about extrapolation; a large
 gradient on Line 1 is not sufficient to infer that an older, denser
 network passing through already expensive areas would yield a similar
 premium.</p>
@@ -1470,7 +1469,7 @@ data-reference-type="ref" data-reference="sec:ket_qua">4</a> are not
 four separate results but four faces of one mechanism. The slope of the
 premium in distance equals the slope of the cost of reaching the
 station, so a gradient that is flat over 1.5 km means that this cost is
-almost constant within that range. This is hard to reconcile with
+nearly constant within that range. This is hard to reconcile with
 pedestrians, whose access cost rises roughly linearly with distance, and
 easier to reconcile with motorcycles and ride-hailing. The data do not
 measure access mode, so this is a hypothesis, but indirect evidence is
@@ -1489,8 +1488,8 @@ existing house prices will miss most of the intended base, and an
 instrument that targets new development rights reaches that value.</p>
 <p>The third pattern, heterogeneity across stations, reflects position
 on the polycentric bid-rent envelope. In the central core, accessibility
-is already high and land is almost fully developed, so a new station
-barely shifts the price surface. Along the eastern corridor, the line
+is already high and land is largely developed, so a new station barely
+shifts the price surface. Along the eastern corridor, the line
 connecting the core to the innovation pole and still holding convertible
 land, large positive premia appear. This reading is consistent with
 evidence on the role of convertible land in capitalising infrastructure
@@ -1515,9 +1514,9 @@ implications for TOD design and land value capture</h2>
 boundary in Resolution 56/2026/NQ-HĐND is closer to the measured zone of
 influence than the 500 m and 800 m norms, but the issue is not the
 radius. The premium in the 1,000–1,500 m ring is <span
-class="math inline">\(0.163\)</span>, on a par with the inner rings, so
-the 1,000 m line cuts across a flat price surface rather than a kink.
-The 1,000 m zone around the 14 stations covers 35.1 km<span
+class="math inline">\(0.163\)</span>, similar to the inner rings, so the
+1,000 m line cuts across a flat price surface rather than a kink. The
+1,000 m zone around the 14 stations covers 35.1 km<span
 class="math inline">\(^2\)</span>, and the outer 1,000–1,500 m ring adds
 about 25 km<span class="math inline">\(^2\)</span>, so nearly 40% of the
 area with the same premium lies outside the area subject to capture.
@@ -1636,17 +1635,18 @@ class="math inline">\(\times\)</span> platform fixed effects are added,
 and each year has only a few dozen listings in wards near stations.</p>
 <p>The second group of limitations affects the reliability of the
 figures more than the direction of the conclusions. Prices are asking
-prices, not transaction prices, so every coefficient carries bargaining
-bias. The sample has only 563 listings within 800 m and almost no
-apartments, so analysis by station and by property type has wide errors.
-The ring coefficients are sensitive to price tails and to the clustering
-level, and the confidence interval of the continuous coefficient, with
-13 clusters of 5 km cells, contains 0. Station coordinates outside Line
-1 have not been verified. The capture calculation sets the share
-attributable to the Metro at 1 and relies on parameters without sources,
-namely the asking-price discount, the structure share, the net land
-ratio and the capture rate; it therefore indicates the size of the
-opportunity but is not sufficient to prepare a revenue budget.</p>
+prices, not transaction prices, so every coefficient is subject to
+bargaining bias. The sample has only 563 listings within 800 m and
+almost no apartments, so analysis by station and by property type has
+wide errors. The ring coefficients are sensitive to price tails and to
+the clustering level, and the confidence interval of the continuous
+coefficient, with 13 clusters of 5 km cells, contains 0. Station
+coordinates outside Line 1 have not been verified. The capture
+calculation sets the share attributable to the Metro at 1 and relies on
+parameters without sources, namely the asking-price discount, the
+structure share, the net land ratio and the capture rate; it therefore
+indicates the size of the opportunity but is not sufficient to prepare a
+revenue budget.</p>
 <h2 id="en-future-research-and-conclusion">Future research and
 conclusion</h2>
 <p>Four directions follow directly from these limitations. First, once
@@ -2829,7 +2829,7 @@ href="#vi-ref-HDND2024QuyHoach" role="doc-biblioref">Văn Minh 2024</a>;
 khoảng cách tới một hành lang tăng trưởng, nên hệ số của biến khoảng
 cách chứa cả hai thành phần. Đây là lý do thiết kế chính so sánh trong
 cùng ô lưới 2 km thay vì chỉ kiểm soát khoảng cách tới trung tâm.</p>
-<figure class="pf"><img src="assets/fig/fig_vi_masterplan_metro.png?v=1209" alt="Quy hoạch chung dài hạn, trục động lực (sơ đồ) và mạng lưới đường sắt đô thị tại TP.HCM (đến 2040, tầm nhìn 2060) và Hà Nội (đến 2045, tầm nhìn 2065). Hình sơ đồ; không phải ranh giới quy hoạch chính thức. Nguồn: Quyết định 1125/QĐ-TTg và 1569/QĐ-TTg (qua lớp mạng lưới dự án)." loading="lazy"><figcaption><b>Hình 1.</b> Quy hoạch chung dài hạn, trục động lực (sơ đồ) và mạng lưới đường sắt đô thị tại TP.HCM (đến 2040, tầm nhìn 2060) và Hà Nội (đến 2045, tầm nhìn 2065). Hình sơ đồ; không phải ranh giới quy hoạch chính thức. Nguồn: Quyết định 1125/QĐ-TTg và 1569/QĐ-TTg (qua lớp mạng lưới dự án).</figcaption></figure>
+<figure class="pf"><img src="assets/fig/fig_vi_masterplan_metro.png?v=1209" alt="Quy hoạch chung dài hạn, trục động lực (sơ đồ) và mạng lưới đường sắt đô thị tại TP.HCM (đến 2040, tầm nhìn 2060) và Hà Nội (đến 2045, tầm nhìn 2065). Hình sơ đồ; không phải ranh giới quy hoạch chính thức. Nguồn: Quyết định 1125/QĐ-TTg (TP.HCM, 2025) và 1668/QĐ-TTg (Hà Nội, 27/12/2024); tuyến đường sắt đô thị lấy từ lớp mạng lưới của dự án." loading="lazy"><figcaption><b>Hình 1.</b> Quy hoạch chung dài hạn, trục động lực (sơ đồ) và mạng lưới đường sắt đô thị tại TP.HCM (đến 2040, tầm nhìn 2060) và Hà Nội (đến 2045, tầm nhìn 2065). Hình sơ đồ; không phải ranh giới quy hoạch chính thức. Nguồn: Quyết định 1125/QĐ-TTg (TP.HCM, 2025) và 1668/QĐ-TTg (Hà Nội, 27/12/2024); tuyến đường sắt đô thị lấy từ lớp mạng lưới của dự án.</figcaption></figure>
 
 <p>Về phía tài chính, tổng mức đầu tư Tuyến 1 đã điều chỉnh lên 43.757
 tỷ đồng theo mức năm 2019, từ 47.325 tỷ đồng của năm 2011, với khoảng
