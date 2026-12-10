@@ -97,11 +97,11 @@ html[lang=en] .cover[data-l=vi],html[lang=vi] .cover[data-l=en]{display:none}
 <div class="byline">Truong Nhat Duy</div>
 <div class="affil">Fulbright School of Public Policy and Management, Fulbright University Vietnam</div>
 <div class="kmsg"><b>Key messages</b><ul>
-<li>Asking prices per square metre are about 17.6% higher within 500 m of a Metro Line 1 station than beyond 2 km, controlling for a 2 km grid cell; the gap is a conditional, within-cell gradient, not a causal Metro effect.</li>
-<li>The premium is flat inside the corridor rather than decaying smoothly with distance, consistent with access by motorbike rather than on foot.</li>
-<li>The gradient is concentrated in land (+33.8%) and almost absent for houses (+2.3%, not distinguishable from zero), pointing to land assembly and redevelopment rather than a uniform housing-market effect.</li>
-<li>A comparable gradient in Hanoi, where Metro Line 2A has operated since 2018, is small and statistically indistinguishable from a placebo station, suggesting most of the Ho Chi Minh City gradient already existed before the operation date.</li>
-<li>Taken at face value, the gradient implies incremental land value of about VND 27.4 trillion inside the 1,000 m zone, equivalent to 62.6% of total project investment &mdash; large enough to be policy-relevant, but the design cannot separate this from pre-existing land values or siting of stations on already-valuable land.</li>
+<li>Within the same 2 km grid cell, asking prices per square metre are about 17.6% higher for listings within 500 m of a Metro Line 1 station than for listings beyond 2 km. This is a conditional difference within the sample, not a causal Metro effect.</li>
+<li>The premium does not decay with distance; it is nearly flat across the whole corridor, a shape more consistent with reaching stations by motorbike than on foot.</li>
+<li>The premium is concentrated in land (+33.8%) and almost absent for houses (+2.3%, not distinguishable from zero), which points to land assembly and redevelopment rather than a uniform housing-market effect.</li>
+<li>The archived ward-level series shows that the gap was already present in 2019–2022 and did not grow after opening. In Hanoi, where Line 2A has run since 2018, a comparable gradient is small and indistinguishable from a placebo station. Both suggest that most of the Ho Chi Minh City gradient formed before trains began to run.</li>
+<li>Taken at face value, the gradient implies about VND 27.4 trillion of incremental land value inside the 1,000 m zone, equal to 62.6% of total project investment. That is large enough to matter for policy, but the design cannot separate it from pre-existing land values or from stations being sited on land that was already valuable.</li>
 </ul></div>
 <div class="highlights">
 <div class="hl"><b>+17.6%</b><span>asking price per m&sup2; within 500 m of a station vs. beyond 2 km (same 2 km cell)</span></div>
@@ -169,1515 +169,694 @@ html[lang=en] .cover[data-l=vi],html[lang=vi] .cover[data-l=en]{display:none}
 <article data-l="en">
 <hr />
 <h1 id="en-sec:gioithieu">Introduction</h1>
-<p>Urban rail is the largest infrastructure investment that developing
-Asian megacities are making this decade, and it is also the spatial
-intervention most capable of restructuring the land-rent surface.
-Classical urban economic theory predicts that when a rail line cuts
-commuting costs to employment centres, the savings are capitalised into
-rents and land prices around stations <span class="citation"
-data-cites="Alonso1964 Muth1969 Mills1972">(<a href="#en-ref-Alonso1964"
-role="doc-biblioref">Alonso 1964</a>; <a href="#en-ref-Muth1969"
-role="doc-biblioref">Muth 1969</a>; <a href="#en-ref-Mills1972"
-role="doc-biblioref">Mills 1972</a>)</span>. International empirical
-evidence confirms the sign of the relationship but rejects the idea of a
-fixed price uplift: the meta-analysis of <span class="citation"
-data-cites="DebrezionPelsRietveld2007">Debrezion et al. (<a
-href="#en-ref-DebrezionPelsRietveld2007"
-role="doc-biblioref">2007</a>)</span> reports an average premium of
-about <span class="math inline">\(4.2\%\)</span> for housing and <span
-class="math inline">\(16.4\%\)</span> for commercial property within 400
-m, while <span class="citation" data-cites="Rennert2022">Rennert (<a
-href="#en-ref-Rennert2022" role="doc-biblioref">2022</a>)</span> finds
-effects ranging from <span class="math inline">\(-7.4\)</span> to <span
-class="math inline">\(+9.6\)</span> percentage points depending on
-service quality, fares and local housing policy. This range is the
-reason a coefficient cannot be borrowed from another city to set up a
-financing problem.</p>
-<p>For city governments, the practical questions go beyond the sign of
-the relationship to three questions of geometry, composition and timing:
-within what radius the added value sits, in which type of asset it is
-embodied, and at what point in the project life cycle it forms. These
-three answers directly determine the design of a capture instrument. A
-boundary drawn wrongly will charge the wrong people, a base set wrongly
-will miss the intended payers, and a wrong date will leave the budget
-with only the residual after the market has finished pricing. Asian
-experience shows that fiscal success depends on pricing land in its
-pre-line state and on control over the stock of convertible land, not on
-the speed of price growth <span class="citation"
-data-cites="CerveroMurakami2009 Hung2014 Suzuki2015">(<a
-href="#en-ref-CerveroMurakami2009" role="doc-biblioref">Cervero and
-Murakami 2008</a>; <a href="#en-ref-Hung2014" role="doc-biblioref">Hung
-2014</a>; <a href="#en-ref-Suzuki2015" role="doc-biblioref">Suzuki et
-al. 2015</a>)</span>.</p>
-<p>Ho Chi Minh City is a suitable case for these three questions, and
-also a hard one. Metro Line 1 (Ben Thanh–Suoi Tien, about 19.7 km with 3
-underground and 11 elevated stations) entered commercial operation on 22
-December 2024 after almost two decades of preparation and construction.
-The line connects the historic core with a fast-urbanising corridor to
-the east, where the stock of convertible land is still large. The legal
-framework for transit-oriented development (TOD) and land value capture
-was issued in rapid succession over 2023–2026: Resolution 188/2025/QH15
-allows the City to collect the entire additional floor area and the
-added land value within TOD zones <span class="citation"
-data-cites="NghiQuyet188_2025">(<a href="#en-ref-NghiQuyet188_2025"
-role="doc-biblioref">Quốc hội 2025b</a>)</span>, and Resolution
-56/2026/NQ-HDND sets the TOD zone boundary at a maximum of 1,000 m
-around the station centre <span class="citation"
-data-cites="HDND56_2026">(<a href="#en-ref-HDND56_2026"
-role="doc-biblioref">Hội đồng nhân dân Thành phố Hồ Chí Minh
-2026b</a>)</span>. The difficulty is that geocoded transaction data have
-not been released, so the only source with sufficient micro-level
-coverage is online asking prices, and all currently available listings
-were collected after the operation date.</p>
-<p>The paper makes three contributions. First, on measurement, it
-replaces straight-line distance with realistic routed walking time on
-the OpenStreetMap road network to each of the 35 entrances of the 14
-stations, and then compares the 10-minute isochrone with the legal 1,000
-m circle. This measure shows that the circular boundary overstates
-accessibility, and that the overstated portion carries a clearly
-negative market price. Second, on composition, it splits the sample by
-property type and by station to show that the premium sits in land
-rather than in structures, and that it varies with location along a
-polycentric envelope rather than with radius. Third, on timing, it
-builds a 2019–2026 archived series at ward level to test whether the
-price gap switches on after the date trains began to run, together with
-a Hanoi comparison under the same specification.</p>
-<p>The main results form four patterns. The asking-price gap within 500
-m is <span class="math inline">\(17.6\%\)</span> relative to listings
-beyond 2 km within the same 2 km grid cell, and this figure survives
-changes of source, changes of sample, multiple-hypothesis correction and
-four matching methods. The price surface is flat out to about 1.5 km, so
-there is no evidence of decay within walking range. The premium is
-concentrated in land (<span class="math inline">\(+33.8\%\)</span>) and
-in the eastern stations that still have available land, whereas the
-saturated core stations have negative or statistically zero
-coefficients. The ward-level gap had already formed over 2019–2022 and
-did not widen after operation. Converting these patterns into land value
-shows capture potential of the same order as half of total investment,
-but only instruments that tax development rights can transfer part of it
-to the budget.</p>
-<p>The rest of the paper has four sections. Section <a
-href="#en-sec:khung" data-reference-type="ref"
-data-reference="sec:khung">2</a> sets out the theoretical framework and
-the institutional context of TOD in Vietnam. Section <a
-href="#en-sec:du_lieu" data-reference-type="ref"
-data-reference="sec:du_lieu">3</a> describes the data and the empirical
-strategy. Section <a href="#en-sec:ket_qua" data-reference-type="ref"
-data-reference="sec:ket_qua">4</a> reports the results and the
-quantification of capture potential. Section <a href="#en-sec:thao_luan"
-data-reference-type="ref" data-reference="sec:thao_luan">5</a> discusses
-policy, states the limitations and concludes. An appendix contains four
-key robustness tables.</p>
-<h1 id="en-sec:khung">Theoretical framework and the institutional
-context of TOD in Vietnam</h1>
-<h2 id="en-three-mechanisms-from-rent-theory">Three mechanisms from rent
-theory</h2>
-<p>The monocentric Alonso–Muth–Mills model yields one prediction about
-the shape of the price gradient and one about the composition of assets.
-Households trade off commuting costs against housing costs, so in
-equilibrium land rent equals the residual revenue after other costs are
-deducted. When land is substitutable by capital, the rent gradient is
-convex and building density rises near access nodes. With Cobb–Douglas
-utility and Cobb–Douglas housing production, the closed-form model has
-two quantitative implications. First, if the Metro lowers commuting
-costs at a location, the floor price rises by a factor of <span
-class="math inline">\((1+s)^{1/b}\)</span> and land rent by <span
-class="math inline">\((1+s)^{1/(ab)}\)</span>, where <span
-class="math inline">\(s\)</span> is the saving relative to disposable
-income. Second, because <span class="math inline">\(1/a&gt;1\)</span>,
-land responds more strongly than the floor price: an accessibility shock
-is capitalised into land first and more strongly than into structures.
-The second implication is a prediction that can be tested directly by
-splitting the sample by property type.</p>
-<p>The monocentric model says nothing about the shape of the price
-surface in a polycentric city. In such a city, observed prices are the
-upper envelope of competing rent surfaces attached to the historic
-centre, secondary employment centres and stations. The envelope is
-continuous and changes slope only at the intersection of two surfaces,
-without creating steps at the conventional 500 m or 800 m marks. An
-important corollary for the empirical design follows: if the market
-capitalises access along corridors rather than in concentric rings, a
-ring regression will return nearly equal coefficients within the
-corridor and decline only at its edge. This differs from the monotone
-decay predicted by the single-centre model.</p>
-<p>The third mechanism distinguishes two phases of capitalisation. In
-the four-quadrant market framework of <span class="citation"
-data-cites="DiPasqualeWheaton1992 DiPasqualeWheaton1996">DiPasquale and
-Wheaton (<a href="#en-ref-DiPasqualeWheaton1992"
-role="doc-biblioref">1992</a>, <a href="#en-ref-DiPasqualeWheaton1996"
-role="doc-biblioref">1996</a>)</span>, asset price equals rent divided
-by the capitalisation rate, and the capitalisation rate comprises the
-interest rate, a risk premium and expected growth. When a project is
-approved or begins construction, expectations of higher rents raise
-expected growth and lower the risk premium, so prices rise before actual
-rents change. When the line opens, the channel shifts to realised
-access. A post-operation cross-section may therefore already contain
-most of the value, and the absence of a further price jump when trains
-start running is what theory predicts, not evidence of a zero effect. In
-Singapore, the anticipation effect appears about a year before the line
-opens <span class="citation" data-cites="Diao2017">(<a
-href="#en-ref-Diao2017" role="doc-biblioref">Diao et al.
-2017</a>)</span>.</p>
-<p>Beyond these three mechanisms, two measurement issues govern how
-every coefficient should be read. The observed price is an asking price,
-equal to the expected transaction price plus the seller’s bargaining
-margin, and this margin varies with market thickness <span
-class="citation" data-cites="Huynh2012 Lewis2007">(<a
-href="#en-ref-Huynh2012" role="doc-biblioref">Huynh 2012</a>; <a
-href="#en-ref-Lewis2007" role="doc-biblioref">Lewis 2007</a>)</span>.
-The sign of the gradient bias from the mark-up is theoretically
-indeterminate, so the asking-price gradient must be reported as a
-distinct quantity. Second, valuation errors in real estate are strongly
-and positively spatially correlated <span class="citation"
-data-cites="Anselin1988 Elhorst2014">(<a href="#en-ref-Anselin1988"
-role="doc-biblioref">Anselin 1988</a>; <a href="#en-ref-Elhorst2014"
-role="doc-biblioref">Elhorst 2014</a>)</span>; when many listings come
-from the same building or neighbourhood, listing-level standard errors
-over-reject a true null. The author’s Monte Carlo simulation gives a
-rejection rate of <span class="math inline">\(53.2\%\)</span> when each
-building has 12 listings, against <span
-class="math inline">\(6.3\%\)</span> when clustered by building; this is
-the basis for clustering every model on spatial grid cells.</p>
-<h2
-id="en-institutional-context-the-1000-m-boundary-and-development-rights">Institutional
-context: the 1,000 m boundary and development rights</h2>
-<p>The Vietnamese legal framework for TOD is organised around one
-spatial threshold and one bundle of rights. The threshold is a maximum
-radius of 1,000 m from the conventional station centre, set for TOD
-zones by Resolution 56/2026/NQ-HDND of the Ho Chi Minh City People’s
-Council, together with an increase in the maximum land-use coefficient
-of 1.5 times the standard and a reduction of up to 50% in social
-infrastructure norms <span class="citation"
-data-cites="HDND38_2025 HDND21_2026 HDND56_2026">(<a
-href="#en-ref-HDND38_2025" role="doc-biblioref">Hội đồng nhân dân Thành
-phố Hồ Chí Minh 2025</a>, <a href="#en-ref-HDND21_2026"
-role="doc-biblioref">2026a</a>, <a href="#en-ref-HDND56_2026"
-role="doc-biblioref">2026b</a>)</span>. The bundle of rights comprises
-additional development rights, transferable planning quotas and
-financial contribution obligations, as provided in Urban Development Law
-18/2026/QH16 and Decree 35/2026/ND-CP <span class="citation"
-data-cites="LuatPTDT18_2026 NghiDinh35_2026">(<a
-href="#en-ref-LuatPTDT18_2026" role="doc-biblioref">Quốc hội 2026</a>;
-<a href="#en-ref-NghiDinh35_2026" role="doc-biblioref">Chính phủ
-2026</a>)</span>, together with the mechanism to collect 100% of the
-added land value within TOD zones under Resolution 188/2025/QH15 <span
-class="citation" data-cites="NghiQuyet188_2025">(<a
-href="#en-ref-NghiQuyet188_2025" role="doc-biblioref">Quốc hội
-2025b</a>)</span>. Railway Law 95/2025/QH15 allows localities to retain
-up to 100% of revenue from exploiting TOD land to reinvest in the
-network <span class="citation" data-cites="Luat95_2025 TCXD2025TOD">(<a
-href="#en-ref-Luat95_2025" role="doc-biblioref">Quốc hội 2025a</a>; <a
-href="#en-ref-TCXD2025TOD" role="doc-biblioref">Tạp chí Xây dựng
-2025</a>)</span>.</p>
-<p>Three features of this framework have direct consequences for the
-research. First, the 1,000 m threshold divides planning rights and
-incentives, not access to the Metro. Access is continuous across the
-boundary, while development rights change discretely. A price jump at
-the boundary, if present, therefore measures the value of TOD-zone
-status and not the effect of the rail line. Second, the specific
-boundary is adjusted to city blocks, canals and administrative
-boundaries, so the actual boundary is a polygon rather than a circle.
-Third, throughout the data collection period the City had only approved
-planning boundaries for five TOD zones on Line 2 and for the Thu Thiem
-station, while the TOD boundary for Line 1 was still under consultation
-<span class="citation" data-cites="UBND3651_2026 SoXayDung2026TOD">(<a
-href="#en-ref-UBND3651_2026" role="doc-biblioref">Ủy ban nhân dân Thành
-phố Hồ Chí Minh 2026</a>; <a href="#en-ref-SoXayDung2026TOD"
-role="doc-biblioref">Tử Kính 2026</a>)</span>. The 500 m, 800 m and
-1,000 m rings in this paper are therefore empirical spatial yardsticks,
-not enforced incentive boundaries.</p>
-<p>The city’s planning structure complicates the comparison further. The
-100-year master plan organises space into five growth poles and five
-satellite centres, and Line 1 coincides with the axis linking the
-central core to the innovation pole in the East <span class="citation"
-data-cites="HDND2024QuyHoach QD1125_2025">(<a
-href="#en-ref-HDND2024QuyHoach" role="doc-biblioref">Văn Minh 2024</a>;
-<a href="#en-ref-QD1125_2025" role="doc-biblioref">Thủ tướng Chính phủ
-2025</a>)</span>. In that structure, distance to the station is
-simultaneously distance to a growth corridor, so the distance
-coefficient contains both components. The main design therefore compares
-within the same 2 km grid cell rather than only controlling for distance
-to the centre.</p>
-<figure class="pf"><img src="assets/fig/fig_en_masterplan_metro.png?v=1209" alt="Long-horizon urban master plans, schematic growth axes and metro networks of Ho Chi Minh City (to 2040, vision 2060) and Hanoi (to 2045, vision 2065). Schematic representation; not official planning boundaries. Sources: Decision 1125/QD-TTg (Ho Chi Minh City, 2025) and Decision 1668/QD-TTg (Hanoi, 27 Dec 2024); metro lines from the project network layer." loading="lazy"><figcaption><b>Figure 1.</b> Long-horizon urban master plans, schematic growth axes and metro networks of Ho Chi Minh City (to 2040, vision 2060) and Hanoi (to 2045, vision 2065). Schematic representation; not official planning boundaries. Sources: Decision 1125/QD-TTg (Ho Chi Minh City, 2025) and Decision 1668/QD-TTg (Hanoi, 27 Dec 2024); metro lines from the project network layer.</figcaption></figure>
-
-<p>On the fiscal side, the total investment for Line 1 was revised up to
-VND 43,757 billion at 2019 prices, from VND 47,325 billion in 2011, with
-about 88.4% financed by ODA loans <span class="citation"
-data-cites="DoThienAnhTuan2019">(<a href="#en-ref-DoThienAnhTuan2019"
-role="doc-biblioref">Đỗ Thiên Anh Tuấn 2019</a>)</span>. The plan for
-the next seven lines puts 19.4% of capital needs on TOD-derived revenue
-<span class="citation" data-cites="NguyenThanhThu2026Metro4">(<a
-href="#en-ref-NguyenThanhThu2026Metro4" role="doc-biblioref">Nguyễn Xuân
-Thành and Nguyễn Xuân Thu 2026</a>)</span>. These two figures set the
-benchmark for evaluating every capture scenario: a mechanism is fiscally
-meaningful only if it generates revenue of the same order as the capital
-it is expected to replace.</p>
+<p>Urban rail is the largest infrastructure investment that developing Asian megacities are making this decade. It is also the spatial intervention most capable of reshaping the land-rent surface. Classical urban economic theory predicts that when a rail line cuts commuting costs to employment centres, the savings are capitalised into rents and land prices around stations (<a href="#en-ref-Alonso1964">Alonso 1964</a>; <a href="#en-ref-Muth1969">Muth 1969</a>; <a href="#en-ref-Mills1972">Mills 1972</a>). International evidence agrees on the sign of the relationship but not on any fixed uplift. The meta-analysis of Debrezion et al. (<a href="#en-ref-DebrezionPelsRietveld2007">2007</a>) reports an average premium of about 4.2% for housing and 16.4% for commercial property within 400 m. Rennert (<a href="#en-ref-Rennert2022">2022</a>) finds effects ranging from −7.4 to +9.6 percentage points, depending on service quality, fares and local housing policy. That spread is why a city cannot borrow a coefficient from elsewhere to set up the financing of its own line.</p>
+<p>City governments need more than the sign. They need answers to three questions about geometry, composition and timing: within what radius the added value sits, in which type of asset it is embodied, and at what point in the project life cycle it forms. Each answer fixes part of the design of a capture instrument. A boundary drawn in the wrong place charges the wrong people. A base set wrongly misses the intended payers. A date set too late leaves the budget with only the residual after the market has finished pricing. Asian experience shows that fiscal success depends on pricing land in its pre-line state and on control over the stock of convertible land, not on the speed of price growth (<a href="#en-ref-CerveroMurakami2009">Cervero and Murakami 2008</a>; <a href="#en-ref-Hung2014">Hung 2014</a>; <a href="#en-ref-Suzuki2015">Suzuki et al. 2015</a>).</p>
+<p>Ho Chi Minh City is a suitable case for these three questions, and a hard one. Metro Line 1 (Ben Thanh–Suoi Tien) runs about 19.7 km with 3 underground and 11 elevated stations, and entered commercial operation on 22 December 2024 after almost two decades of preparation and construction. It connects the historic core with a fast-urbanising corridor to the east, where the stock of convertible land is still large. The legal framework for transit-oriented development (TOD) and land value capture was also issued in rapid succession over 2023–2026. Resolution 188/2025/QH15 allows the City to collect the entire additional floor area and the added land value within TOD zones (<a href="#en-ref-NghiQuyet188_2025">Quốc hội 2025b</a>). Resolution 56/2026/NQ-HĐND sets the TOD zone boundary at a maximum of 1,000 m around the station centre (<a href="#en-ref-HDND56_2026">Hội đồng nhân dân Thành phố Hồ Chí Minh 2026b</a>). The difficulty lies in the data. Geocoded transaction records have not been released, so the only source with sufficient micro-level coverage is online asking prices, and every currently available listing was collected after the operation date.</p>
+<p>Against this background, the paper makes three contributions. The first concerns measurement. The study replaces straight-line distance with routed walking time on the OpenStreetMap network to each of the 35 entrances of the 14 stations, and compares the resulting 10-minute isochrone with the legal 1,000 m circle. This shows that the circular boundary overstates accessibility, and that the overstated area carries a clearly lower market price. The second concerns composition. By splitting the sample by property type and by station, the study shows that the premium sits in land rather than in structures, and that it varies with a station’s position on a polycentric envelope rather than with radius. The third concerns timing. The study builds a 2019–2026 archived series at ward level to test whether the price gap switches on after trains began to run, and compares the result with Hanoi under the same specification.</p>
+<p>The main results can be summarised as four patterns. First, the asking-price gap within 500 m is 17.6% relative to listings beyond 2 km within the same 2 km grid cell. Its positive sign holds across changes of source, changes of sample, multiple-hypothesis correction and four matching methods, but its size and significance are sensitive to the clustering level and to high-priced listings. Second, the price surface is flat out to about 1.5 km, so there is no evidence of decay within walking range. Third, the premium is concentrated in land (+33.8%) and in the eastern stations that still have available land, whereas the saturated core stations have negative or statistically zero coefficients. Fourth, the ward-level gap had already formed over 2019–2022 and did not widen after operation. Converted into land value, these patterns imply capture potential of the same order as half of total investment. Only instruments that tax development rights, however, can transfer a substantial part of it to the budget.</p>
+<p>The rest of the paper has four sections. Section <a href="#en-sec:khung">2</a> sets out the theoretical framework and the institutional context of TOD in Vietnam. Section <a href="#en-sec:du_lieu">3</a> describes the data and the empirical strategy. Section <a href="#en-sec:ket_qua">4</a> reports the results and quantifies capture potential. Section <a href="#en-sec:thao_luan">5</a> discusses policy, states the limitations and concludes. An appendix contains four key robustness tables.</p>
+<h1 id="en-sec:khung">Theoretical framework and the institutional context of TOD in Vietnam</h1>
+<p>Reading the coefficients in Section 4 correctly requires knowing in advance what theory predicts about the shape of the price curve, about which assets absorb the value, and about when capitalisation happens. This section sets out the three mechanisms behind those predictions and two measurement issues that come with them, and then places them within Vietnam’s emerging TOD framework.</p>
+<h2 id="en-three-mechanisms-from-rent-theory">Three mechanisms from rent theory</h2>
+<p>The first mechanism comes from the monocentric Alonso–Muth–Mills model, which yields one prediction about the shape of the price gradient and one about the composition of assets. Households trade off commuting costs against housing costs, so in equilibrium land rent equals the residual revenue after all other costs are deducted. When capital can substitute for land, the rent gradient is convex and building density rises near access nodes. With Cobb–Douglas utility and Cobb–Douglas housing production, the closed-form model has two quantitative implications. If the Metro lowers commuting costs at a location, the floor price rises by a factor of <span class="math inline">\((1+s)^{1/b}\)</span> and land rent by <span class="math inline">\((1+s)^{1/(ab)}\)</span>, where <span class="math inline">\(s\)</span> is the saving relative to disposable income. Because <span class="math inline">\(1/a&gt;1\)</span>, land responds more strongly than the floor price: an accessibility shock reaches land first and more strongly than it reaches structures. This second implication can be tested directly by splitting the sample by property type.</p>
+<p>The second mechanism starts where the monocentric model falls silent. The model says nothing about the shape of the price surface in a polycentric city, and Ho Chi Minh City is one. There, observed prices are the upper envelope of competing rent surfaces attached to the historic centre, secondary employment centres and stations. The envelope is continuous and changes slope only where two surfaces intersect; it does not create steps at the conventional 500 m or 800 m marks. The corollary for the empirical design matters. If the market capitalises access along corridors rather than in concentric rings, a ring regression will return nearly equal coefficients within the corridor that decline only at its edge. This prediction differs sharply from the monotone decay of the single-centre model, and the data can discriminate between the two.</p>
+<p>The third mechanism concerns time, namely the two phases of capitalisation. In the four-quadrant market framework of DiPasquale and Wheaton (<a href="#en-ref-DiPasqualeWheaton1992">1992</a>, <a href="#en-ref-DiPasqualeWheaton1996">1996</a>), asset price equals rent divided by the capitalisation rate, and the capitalisation rate comprises the interest rate, a risk premium and expected growth. When a project is approved or construction begins, expectations of higher rents raise expected growth and lower the risk premium, so prices rise before actual rents change. Only when the line opens does the channel shift to realised access. A post-operation cross-section may therefore already contain most of the value, and the absence of a further price jump when trains start running is what theory predicts, not evidence of a zero effect. In Singapore, the anticipation effect appears about a year before the line opens (<a href="#en-ref-Diao2017">Diao et al. 2017</a>).</p>
+<p>These three mechanisms describe what the market does. The two measurement issues below describe what the data let us see, and they govern how every coefficient in the paper should be read. The first is that the observed price is an asking price. It equals the expected transaction price plus the seller’s bargaining margin, and that margin varies with market thickness (<a href="#en-ref-Huynh2012">Huynh 2012</a>; <a href="#en-ref-Lewis2007">Lewis 2007</a>). Theory does not pin down the sign of the resulting bias in the gradient, so the asking-price gradient must be reported as a quantity in its own right. The second is that valuation errors in real estate are strongly and positively correlated in space (<a href="#en-ref-Anselin1988">Anselin 1988</a>; <a href="#en-ref-Elhorst2014">Elhorst 2014</a>). When many listings come from the same building or neighbourhood, listing-level standard errors reject a true null far too often. The author’s Monte Carlo simulation gives a rejection rate of 53.2% when each building has 12 listings, against 6.3% when errors are clustered by building. This is why every model in the paper clusters on spatial grid cells.</p>
+<h2 id="en-institutional-context-the-1000-m-boundary-and-development-rights">Institutional context: the 1,000 m boundary and development rights</h2>
+<p>Theory says how the market prices access. The legal framework decides who may turn that value into floor area and who must contribute part of it back. In Vietnam, the framework is organised around one spatial threshold and one bundle of rights. The threshold is a maximum radius of 1,000 m from the conventional station centre, set for TOD zones by Resolution 56/2026/NQ-HĐND of the Ho Chi Minh City People’s Council, together with an increase in the maximum land-use coefficient of up to 1.5 times the standard and a reduction of up to 50% in social infrastructure norms (<a href="#en-ref-HDND38_2025">Hội đồng nhân dân Thành phố Hồ Chí Minh 2025</a>, <a href="#en-ref-HDND21_2026">2026a</a>, <a href="#en-ref-HDND56_2026">2026b</a>). The bundle of rights comprises additional development rights, transferable planning quotas and financial contribution obligations, as provided in Urban Development Law 18/2026/QH16 and Decree 35/2026/NĐ-CP (<a href="#en-ref-LuatPTDT18_2026">Quốc hội 2026</a>; <a href="#en-ref-NghiDinh35_2026">Chính phủ 2026</a>), together with the mechanism to collect 100% of the added land value within TOD zones under Resolution 188/2025/QH15 (<a href="#en-ref-NghiQuyet188_2025">Quốc hội 2025b</a>). Railway Law 95/2025/QH15 allows localities to retain up to 100% of revenue from exploiting TOD land and reinvest it in the network (<a href="#en-ref-Luat95_2025">Quốc hội 2025a</a>; <a href="#en-ref-TCXD2025TOD">Tạp chí Xây dựng 2025</a>).</p>
+<p>Three features of this framework shape the research design directly. The first is that the 1,000 m threshold divides planning rights and incentives, not access to the Metro. Access changes continuously across the boundary, while development rights change discretely. A price jump at the boundary, if present, therefore measures the value of TOD-zone status, not the effect of the rail line. The second is that the actual boundary is adjusted to city blocks, canals and administrative lines, so it is a polygon rather than a circle. The third is that throughout the data collection period the City had approved planning boundaries only for five TOD zones on Line 2 and for Thu Thiem station, while the Line 1 TOD boundary was still under consultation (<a href="#en-ref-UBND3651_2026">Ủy ban nhân dân Thành phố Hồ Chí Minh 2026</a>; <a href="#en-ref-SoXayDung2026TOD">Tử Kính 2026</a>). The 500 m, 800 m and 1,000 m rings in this paper are therefore empirical yardsticks, not enforced incentive boundaries.</p>
+<p>The city’s planning structure complicates the comparison further. The 100-year master plan organises space into five growth poles and five satellite centres, and Line 1 coincides with the axis linking the central core to the innovation pole in the east (<a href="#en-ref-HDND2024QuyHoach">Văn Minh 2024</a>; <a href="#en-ref-QD1125_2025">Thủ tướng Chính phủ 2025</a>). In that structure, distance to a station is also distance to a growth corridor, so the distance coefficient carries both components. This is why the main design compares listings within the same 2 km grid cell rather than only controlling for distance to the centre.</p>
+<figure class="pf">
+<img src="assets/fig/fig_en_masterplan_metro.png?v=1209" alt="Long-horizon urban master plans, schematic growth axes and metro networks of Ho Chi Minh City (to 2040, vision 2060) and Hanoi (to 2045, vision 2065). Schematic representation; not official planning boundaries. Sources: Decision 1125/QD-TTg (Ho Chi Minh City, 2025) and Decision 1668/QD-TTg (Hanoi, 27 Dec 2024); metro lines from the project network layer." loading="lazy">
+<figcaption>
+<b>Figure 1.</b> Long-horizon urban master plans, schematic growth axes and metro networks of Ho Chi Minh City (to 2040, vision 2060) and Hanoi (to 2045, vision 2065). Schematic representation; not official planning boundaries. Sources: Decision 1125/QD-TTg (Ho Chi Minh City, 2025) and Decision 1668/QD-TTg (Hanoi, 27 Dec 2024); metro lines from the project network layer.
+</figcaption>
+</figure>
+<p>On the fiscal side, two figures set the benchmark for every capture scenario in the paper. The total investment for Line 1 was revised up to VND 43,757 billion at 2019 prices, from VND 47,325 billion in 2011, with about 88.4% financed by ODA loans (<a href="#en-ref-DoThienAnhTuan2019">Đỗ Thiên Anh Tuấn 2019</a>). The plan for the next seven lines puts 19.4% of capital needs on TOD-derived revenue (<a href="#en-ref-NguyenThanhThu2026Metro4">Nguyễn Xuân Thành and Nguyễn Xuân Thu 2026</a>). A capture mechanism is fiscally meaningful only if it generates revenue of the same order as the capital it is expected to replace.</p>
 <h2 id="en-six-hypotheses">Six hypotheses</h2>
-<p>From the three mechanisms above, the paper tests six hypotheses. H1
-predicts a positive conditional gap between listings near and far from a
-station within the same grid cell. H2 predicts that the gap declines
-monotonically with distance, with the 0–500 m ring higher than the
-500–800 m ring. H3 predicts that the gap increases after the commercial
-operation date relative to the construction period. H4 predicts that the
-gap differs significantly across stations. H5 predicts a larger gap
-where land use is mixed. H6 predicts that the gradient is strongest
-around operating stations and weakens with the line’s stage of
-implementation.</p>
-<p>Two things this set of hypotheses cannot test should be stated
-plainly. First, no hypothesis identifies the full effect of the Metro,
-because there are no observations from before the project was announced.
-Second, H2 tests the shape of the price gradient, not an RDD hypothesis:
-the 500 m and 800 m rings are research conventions, not exogenous
-assignment thresholds. Only the 1,000 m threshold has legal meaning, and
-it is treated separately in Section <a href="#en-sec:ket_qua"
-data-reference-type="ref" data-reference="sec:ket_qua">4</a>.</p>
+<p>From the three mechanisms above, the paper tests six hypotheses. H1 predicts a positive conditional gap between listings near and far from a station within the same grid cell. H2 predicts that the gap declines monotonically with distance, with the 0–500 m ring higher than the 500–800 m ring. H3 predicts that the gap widens after the commercial operation date relative to the construction period. H4 predicts that the gap differs significantly across stations. H5 predicts a larger gap where land use is mixed. H6 predicts that the gradient is strongest around operating stations and weakens with the line’s stage of implementation.</p>
+<p>This set of hypotheses has limits, and two of them should be stated at the outset. First, no hypothesis identifies the full effect of the Metro, because there are no observations from before the project was announced. Second, H2 tests the shape of the price gradient, not an RDD hypothesis: the 500 m and 800 m rings are research conventions, not exogenous assignment thresholds. Only the 1,000 m threshold has legal meaning, and it is treated separately in Section <a href="#en-sec:ket_qua">4</a>.</p>
 <h1 id="en-sec:du_lieu">Data and Empirical Strategy</h1>
-<h2 id="en-data-sources-and-cleaning-procedure">Data sources and
-cleaning procedure</h2>
-<p>The main source is the public sale listings posted on GuLand. After
-correcting field errors, removing duplicates and dropping outliers based
-on the median absolute deviation, the main sample comprises 32,946
-listings in Ho Chi Minh City and 8,386 listings in Hanoi, covering three
-property types: houses, land and apartments. The Chợ Tốt sample of
-27,333 sale listings in Ho Chi Minh City is kept separate as a
-robustness source, because 78% of its listings share coordinates with at
-least five other listings; pooling the two sources would import location
-measurement error into the main sample. Both sources pass through the
-same processing chain: schema harmonisation, de-duplication by source
-and listing ID, quality flagging rather than deletion, trimming of the
-tails of unit prices and areas, and then assignment of distance to the
-station and other location variables. Prices are asking prices, not
-transaction prices, and every observation in the main sample falls after
-22 December 2024.</p>
-<p>Pre-operation data come from web-archive captures of Chợ Tốt (Nhà
-Tốt), Mogi and Batdongsan for 2019–2024. The date of a listing is the
-date the page was archived, not the original posting date. Most archived
-listings have no coordinates, so the treatment unit of the before–after
-design is the ward, and distance is measured from the ward centroid to
-the station. This measurement introduces error into the treatment
-variable; the consequence is limited by a wide threshold of 1,500 m and
-by sensitivity checks on the radius. The extended sample contains 6,787
-listings in 245 wards whose centroids lie within 10 km of a station; the
-pre-specified sample of 6,280 listings is kept as a robustness check,
-and the two samples are always reported side by side.</p>
-<p>Line 1 has 14 stations. The network-wide station table contains 521
-stations after de-duplication, divided into four status classes:
-operating, under construction, approved or in preparation, and planned.
-The coordinates of the last two classes are approximate digitisations
-with a median error of about 120 m, so every analysis that uses them
-informs orders of magnitude only. The stations of Hanoi’s Line 2A and
-Line 3 are taken from OpenStreetMap and have not been verified. The main
-distance is the straight line from the listing to the nearest station,
-floored at 25 m to avoid division by zero and measured in the metric
-coordinate system EPSG:32648. Distance to the station and distance to
-the centre have a correlation of 0.90, so the two variables cannot be
-fully separated in models with few location controls.</p>
-<p>The structure of the sample determines the identification design.
-Only 563 of 32,946 listings (1.7%) lie within 800 m of a station, mostly
-houses and land; apartments are almost absent, with 169 listings in the
-full sample and exactly 3 within 800 m. Hanoi has the opposite
-structure: 24% of listings lie within 800 m, owing to the dense station
-network in the inner city and a listing composition tilted towards
-townhouses. This contrast determines the comparison unit for the entire
-quantitative section: a regression that compares only listings within
-500 m with listings beyond 5 km would compare two areas that differ in
-nearly everything, not only in distance to the station. A 2 km grid-cell
-fixed effect is the only way to keep the comparison within the same
-neighbourhood. The price is the number of identifying observations: only
-a few hundred listings lie on the near side, so standard errors are wide
-and analyses split by property type or by station progressively lose
-power.</p>
-<h2 id="en-measuring-accessibility-on-the-street-network">Measuring
-accessibility on the street network</h2>
-<p>Straight-line distance ignores the street network: a listing 800 m
-from a station on the other side of a canal or an expressway is treated
-almost like one with a direct route. To address this, the study uses the
-Valhalla 3.9.1 router run locally on OpenStreetMap data dated 14
-November 2026, with 35 entrances to the 14 Line 1 stations; no
-coordinates are sent to an external service. Each listing receives
-walking time, walking distance, motorbike time, uncongested car time and
-road-based bus time. The hedonic model is re-estimated with each
-measure, keeping the controls and the sample unchanged, and the models
-are compared with the Akaike information criterion. The 10-minute
-walking catchment is built from the same routing data to compare with
-the 1,000 m circle, and the difference between the two areas is tested
-with an indicator for listings inside the circle but outside the walking
-catchment.</p>
-<p>The cost of reaching a station is not only walking time. In practice,
-the cost of reaching a station is not limited to walking time. In a
-two-wheeler-dependent city, most passengers access stations either by
-private motorbike or via app-based ride-hailing services. Structurally,
-ride-hailing fares for short trips feature a minimum base fare plus a
-distance-dependent surcharge. Within 2 km of a station, this base fare
-makes up the bulk of the out-of-pocket cost, leaving the monetary
-expense largely flat across short trips; simultaneously, motorbike
-travel time between 300 m and 1,300 m differs by only two to three
-minutes. The generalised cost of access—travel time valued monetarily
-plus out-of-pocket fare—thus has a shallow gradient over the motorbike
-catchment area. This mechanism provides an economic rationale for the
-flat price surface observed within 1.5 km, contrasting with the steep
-distance decay predicted by pure walking-based monocentric models.
-Nonetheless, this interpretation remains a conceptual hypothesis: the
-listing data do not record the actual access modes of buyers, and the
-Valhalla router captures motorbike travel time without incorporating a
-monetary cost function. Quantifying generalised access costs remains a
-subject for future research using travel-survey data.</p>
-<figure class="photo"><img src="assets/photo/ride_bike.jpg" alt="A motorbike ride-hailing trip with a Xanh SM driver (photographed in Hanoi, 2024). Access to stations by app-hailed motorbike is the access mode discussed in this section; the photo is illustrative and is not data." loading="lazy"><figcaption>Photo 1. A motorbike ride-hailing trip with a Xanh SM driver (photographed in Hanoi, 2024). Access to stations by app-hailed motorbike is the access mode discussed in this section; the photo is illustrative and is not data.<span class="src-note">Source: Newone, CC0, <a href="https://commons.wikimedia.org/wiki/File:NewOne_-_Xanh_SM_VinFast_Feliz_S_cyan_01.jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
-
-
-<figure class="photo"><img src="assets/photo/ride_car.jpg" alt="Electric cars of the Xanh SM ride-hailing fleet waiting at a depot (Vietnam). Illustrative only." loading="lazy"><figcaption>Photo 2. Electric cars of the Xanh SM ride-hailing fleet waiting at a depot (Vietnam). Illustrative only.<span class="src-note">Source: Newone, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Newone_-_GSM_Cyan_electric_SUV_VinFast_VF_e34_01.jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
+<p>This section moves from data to design: first the listing sources and how they were cleaned, then the measurement of access, the hedonic specification, the robustness and inference strategy, the before–after design, and finally the conversion of coefficients into land value. One thread runs through all of it. The structure of the sample, rather than the preferences of the researcher, drives most of the empirical choices.</p>
+<h2 id="en-data-sources-and-cleaning-procedure">Data sources and cleaning procedure</h2>
+<p>The main source is public sale listings on GuLand. After correcting field errors, removing duplicates and dropping outliers based on the median absolute deviation, the main sample comprises 32,946 listings in Ho Chi Minh City and 8,386 in Hanoi, covering houses, land and apartments. The Chợ Tốt sample of 27,333 sale listings in Ho Chi Minh City is kept apart as a robustness source, because 78% of its listings share coordinates with at least five other listings, and pooling the two sources would import location error into the main sample. Both sources pass through the same processing chain: schema harmonisation, de-duplication by source and listing ID, quality flagging rather than deletion, trimming of the tails of unit prices and areas, and assignment of distance to the station and other location variables. Two facts bear repeating: prices are asking prices, not transaction prices, and every observation in the main sample falls after 22 December 2024.</p>
+<p>For a view of the pre-operation market, the study uses web-archive captures of Chợ Tốt (Nhà Tốt), Mogi and Batdongsan for 2019–2024. The date of a listing is the date the page was archived, not the original posting date. Most archived listings have no coordinates, so the treatment unit of the before–after design is the ward, and distance is measured from the ward centroid to the station. This introduces error into the treatment variable. Its consequences are limited by a wide threshold of 1,500 m and by sensitivity checks on the radius. The extended sample contains 6,787 listings in 245 wards whose centroids lie within 10 km of a station. The pre-specified sample of 6,280 listings is kept as a robustness check, and the two samples are always reported side by side.</p>
+<p>On the station side, Line 1 has 14 stations. The network-wide station table contains 521 stations after de-duplication, in four status classes: operating, under construction, approved or in preparation, and planned. Coordinates for the last two classes are approximate digitisations with a median error of about 120 m, so any analysis that uses them speaks only to orders of magnitude. Stations of Hanoi’s Line 2A and Line 3 are taken from OpenStreetMap and have not been verified. The main distance is the straight line from the listing to the nearest station, measured in the metric coordinate system EPSG:32648 and floored at 25 m to avoid division by zero. Distance to the station and distance to the centre have a correlation of 0.90, so the two cannot be fully separated in models with few location controls.</p>
+<p>What matters most in the data is not the size of the sample but its structure, because the structure determines the identification design. Only 563 of 32,946 listings (1.7%) lie within 800 m of a station, mostly houses and land. Apartments are almost absent, with 169 listings in the full sample and exactly 3 within 800 m. Hanoi has the opposite structure: 24% of its listings lie within 800 m, thanks to the dense inner-city station network and a listing mix tilted towards townhouses. This contrast fixes the unit of comparison for the whole quantitative section. A regression that compares only listings within 500 m with listings beyond 5 km would compare two areas that differ in nearly everything, not just in distance to a station. A 2 km grid-cell fixed effect is the only way to keep the comparison within the same neighbourhood. The price is the number of identifying observations: only a few hundred listings lie on the near side, so standard errors are wide, and analyses split by property type or by station progressively lose power.</p>
+<h2 id="en-measuring-accessibility-on-the-street-network">Measuring accessibility on the street network</h2>
+<p>Straight-line distance has an obvious blind spot for anyone who has moved around Ho Chi Minh City: it ignores the street network. A listing 800 m from a station but across a canal or an expressway is treated almost like one with a direct route. To address this, the study uses the Valhalla 3.9.1 router, run locally on OpenStreetMap data dated 14 November 2026, with 35 entrances to the 14 Line 1 stations; no coordinates are sent to an external service. Each listing receives five measures: walking time, walking distance, motorbike time, uncongested car time and road-based bus time. The hedonic model is re-estimated with each measure, keeping controls and sample unchanged, and the models are compared with the Akaike information criterion. The 10-minute walking catchment is built from the same routing data and compared with the 1,000 m circle, and the difference between the two areas is tested with an indicator for listings inside the circle but outside the catchment.</p>
+<p>In practice, however, the cost of reaching a station is not limited to walking time. In a two-wheeler-dependent city, most passengers reach stations by private motorbike or by app-based ride-hailing. Ride-hailing fares for short trips consist of a minimum base fare plus a distance-dependent component. Within 2 km of a station the base fare makes up most of the out-of-pocket cost, so the money cost of a trip is almost flat across short distances. At the same time, motorbike travel time for 300 m and for 1,300 m differs by only two to three minutes. Taken together, the generalised cost of access (travel time valued in money plus the fare) has a shallow gradient within motorbike range. This mechanism could explain why the asking-price surface is flat within 1.5 km instead of falling steeply as a walking-only monocentric model would predict. It remains an interpretation rather than a measured result. The listing data do not record buyers’ actual access modes, and the Valhalla router captures motorbike travel time without a monetary cost function. Quantifying the generalised cost of access is a task for future research using travel-survey data.</p>
+<figure class="photo">
+<img src="assets/photo/ride_bike.jpg" alt="A motorbike ride-hailing trip with a Xanh SM driver (photographed in Hanoi, 2024). Access to stations by app-hailed motorbike is the access mode discussed in this section; the photo is illustrative and is not data." loading="lazy">
+<figcaption>
+Photo 1. A motorbike ride-hailing trip with a Xanh SM driver (photographed in Hanoi, 2024). Access to stations by app-hailed motorbike is the access mode discussed in this section; the photo is illustrative and is not data.<span class="src-note">Source: Newone, CC0, <a href="https://commons.wikimedia.org/wiki/File:NewOne_-_Xanh_SM_VinFast_Feliz_S_cyan_01.jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span>
+</figcaption>
+</figure>
+<figure class="photo">
+<img src="assets/photo/ride_car.jpg" alt="Electric cars of the Xanh SM ride-hailing fleet waiting at a depot (Vietnam). Illustrative only." loading="lazy">
+<figcaption>
+Photo 2. Electric cars of the Xanh SM ride-hailing fleet waiting at a depot (Vietnam). Illustrative only.<span class="src-note">Source: Newone, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Newone_-_GSM_Cyan_electric_SUV_VinFast_VF_e34_01.jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span>
+</figcaption>
+</figure>
 <h2 id="en-hedonic-specification">Hedonic specification</h2>
-<p>The main specification regresses the log asking price per square
-metre of listing <span class="math inline">\(i\)</span> in 2 km grid
-cell <span class="math inline">\(g\)</span> on four distance rings <span
-class="math inline">\(R_k\)</span>, namely <span
-class="math inline">\((0,500]\)</span>, <span
-class="math inline">\((500,800]\)</span>, <span
-class="math inline">\((800,1{,}200]\)</span> and <span
-class="math inline">\((1{,}200,2{,}000]\)</span> m, with listings
-farther than 2,000 m from a station as the reference group: <span
-class="math display">\[
-\ln P_{ig}=\alpha+\sum_{k=1}^{4}\beta_k\,\mathbf 1[d_i\in R_k]+\mathbf
-X_i&#39;\boldsymbol\gamma+\mu_g+\varepsilon_{ig},
-
-\]</span> where <span class="math inline">\(\mathbf
-X_i\)</span> includes log area, property type, legal status, street
-width, frontage and distance to the centre, and <span
-class="math inline">\(\mu_g\)</span> is the 2 km cell fixed effect.
-Standard errors are clustered at the 5 km cell level because prices are
-spatially autocorrelated and the treated unit is effectively only a few
-stations <span class="citation"
-data-cites="BertrandDufloMullainathan2004">(<a
-href="#en-ref-BertrandDufloMullainathan2004"
-role="doc-biblioref">Bertrand et al. 2004</a>)</span>. The coefficient
-<span class="math inline">\(\beta_k\)</span> is the difference in log
-price per square metre relative to listings more than 2,000 m from a
-station within the same cell, corresponding to a percentage difference
-of <span class="math inline">\(e^{\beta_k}-1\)</span>. H1 is tested
-through the sign <span class="math inline">\(\beta_k&gt;0\)</span>, and
-H2 through the Wald test <span
-class="math inline">\(\beta_1=\beta_2\)</span>.</p>
-<p>The continuous specification adds an elasticity parameter for
-comparison with other accessibility measures. Model M1d regresses log
-price on log distance in the sample within 5 km with the same fixed
-effects, pre-specified alongside the ring specification. Because there
-are only 13 clusters at the 5 km cell level, inference for M1d uses the
-wild cluster bootstrap in addition to CR1 standard errors. One reading
-condition applies to both specifications: the coefficient is not the
-value created by the Metro. Stations are placed where land is already
-more expensive within the cell, cell boundaries do not cut along
-corridors, and location variables finer than the cell are omitted, so a
-cross-sectional regression tends to overstate the premium around
-stations <span class="citation" data-cites="GibbonsMachin2005">(<a
-href="#en-ref-GibbonsMachin2005" role="doc-biblioref">Gibbons and Machin
-2005</a>)</span>.</p>
-<h2 id="en-robustness-checks-and-inference">Robustness checks and
-inference</h2>
-<p>The clustering level is a consequential choice, so robustness is read
-across several error structures. Besides 5 km cell clusters, the ring
-coefficients are recomputed with 2 km cell clusters and with Conley
-standard errors truncated at 1 and 2 km, which allow correlation among
-nearby listings without depending on cell boundaries. With four rings
-tested at once, the Romano–Wolf stepdown procedure corrects for multiple
-comparisons using 9,999 Webb score-bootstrap draws over 63 clusters at
-the 5 km cell level. The minimum detectable effect at the 5%
-significance level and 80% power is computed for each error structure,
-to separate the case of no evidence from the case of no effect.
-Robustness is further examined along three dimensions: sample and
-fixed-effect variants, data source, and model family, together with a
-180-point specification curve and a leave-one-station-out exercise.</p>
-<p>Matching answers a narrower question. The design takes 205 listings
-within 500 m as the treated group and 8,483 listings 1.5–5 km from a
-station as controls, matched exactly on property type and 5 km cell and
-then on the propensity score with a caliper of 0.2 standard deviations;
-a doubly robust AIPW estimator uses the same set of variables. A placebo
-test that shifts stations randomly by 2.5–4.5 km, repeated 200 times,
-yields the distribution of placebo ATTs, and sensitivity to omitted
-variables is summarised by the E-value and Rosenbaum bounds. Spatial
-dependence is tested with Moran’s <span class="math inline">\(I\)</span>
-on the OLS residuals and Lagrange multiplier tests, followed by SAR, SEM
-and SDM estimated by maximum likelihood with an 8-nearest-neighbour
-matrix, together with a decomposition into direct, indirect and total
-effects <span class="citation"
-data-cites="Elhorst2014 LeSagePace2009">(<a href="#en-ref-Elhorst2014"
-role="doc-biblioref">Elhorst 2014</a>; <a href="#en-ref-LeSagePace2009"
-role="doc-biblioref">LeSage and Pace 2009</a>)</span>. Random forests
-and gradient boosting use the same set of variables with five-fold
-cross-validation split by 2 km cell, and the contribution of distance to
-the station is read from SHAP values aggregated by ring <span
-class="citation" data-cites="Lundberg2017">(<a
-href="#en-ref-Lundberg2017" role="doc-biblioref">Lundberg and Lee
-2017</a>)</span>.</p>
-<h2
-id="en-beforeafter-design-and-discontinuity-at-legal-boundaries">Before–after
-design and discontinuity at legal boundaries</h2>
-<p>H3 requires pre-operation data, and such data are sufficient only at
-the ward level. The post period consists of current Chợ Tốt listings
-together with Mogi and Nhà Tốt pages archived in 2025–2026; the
-trial-run period of 29 August–21 December 2024 is excluded to separate
-the trial-run date from the commercial operation date. The model is
-<span class="math display">\[
-\ln P_{iwst}=\alpha_w+\gamma_{s,y(t)}+\mu_{k(i)}+\beta\,(Near_w\times
-Post_t)+\delta\ln A_i+\varepsilon_{iwst},
-
-\]</span> with ward fixed effects <span
-class="math inline">\(\alpha_w\)</span>, platform <span
-class="math inline">\(\times\)</span> year effects <span
-class="math inline">\(\gamma_{s,y}\)</span>, property-type effects <span
-class="math inline">\(\mu_k\)</span>, and <span
-class="math inline">\(Near_w=1\)</span> when the ward centroid lies
-within 1,500 m of a Line 1 station (33 wards). Standard errors are
-clustered by ward and checked with 999 permutation inference draws. Two
-accompanying diagnostics are an annual event study and a placebo test
-that places the post date from 2022 onwards. Because the pre-period
-already falls within the announcement and construction phases, <span
-class="math inline">\(\beta\)</span> measures the additional difference
-when the line operates relative to when it was still an expectation, not
-the total effect since the project was announced.</p>
-<p>SDID replaces the control group with a weighted combination,
-retaining 21 treated wards and 86 control wards beyond 2.5 km over three
-periods, with standard errors from 500 placebo assignments <span
-class="citation" data-cites="arkhangelsky2021synthetic">(<a
-href="#en-ref-arkhangelsky2021synthetic"
-role="doc-biblioref">Arkhangelsky et al. 2021</a>)</span>. With only two
-to three pre-intervention periods, the time weights add little
-information for adjusting trends; SDID is therefore a robustness check
-on DiD. The spatial discontinuity at 800 m and 1,000 m uses a
-bias-corrected estimator with optimal bandwidth and robust confidence
-intervals <span class="citation"
-data-cites="CalonicoCattaneoTitiunik2014">(<a
-href="#en-ref-CalonicoCattaneoTitiunik2014"
-role="doc-biblioref">Calonico et al. 2014</a>)</span>, together with a
-density test of the running variable and placebo cut-offs at 700 m and
-900 m. The 1,000 m boundary is the maximum extent of a TOD zone under
-Resolution 56/2026/NQ-HĐND, but Line 1 has no approved TOD boundary
-during the data period; the test here measures whether the market prices
-a conventional circle, not the value of approved TOD-zone status.</p>
-<h2 id="en-method-for-quantifying-land-value-and-revenue">Method for
-quantifying land value and revenue</h2>
-<p>Land value capture revenue equals the incremental land value
-multiplied by the share attributable to the infrastructure, the taxable
-base and the collection rate, minus costs. Asking-price data allow
-estimation of only the first layer, that is, the incremental value tied
-to the distance gradient. The calculation therefore sets the share
-attributable to the Metro equal to 1, treats the entire within-cell
-gradient as due to the station, and reads the result as an upper bound.
-Three sequential steps follow. Step one converts the hedonic coefficient
-into a premium for each listing, with the main scenario using the M1d
-coefficient and a counterfactual in which the same listing sits at the
-edge of the 1,000 m zone: <span class="math display">\[
-\pi_i=\max\bigl\{0,\ \exp[\beta\ln(d_i/1{,}000)]-1\bigr\}.
-
-\]</span> Step two multiplies the mean premium by net land
-price, zone area and the net-land ratio. The full-sample median asking
-price of 80 million VND per square metre is reduced by a 10%
-asking-price discount and a 30% share of structure value, giving a net
-land price of 50.4 million VND per square metre. Two zones are
-considered: the union of the 1,000 m rings around the 14 stations,
-covering 35.1 km<span class="math inline">\(^2\)</span>, which is the
-upper bound under the maximum set by Resolution 56/2026/NQ-HĐND, and the
-union of the 10-minute walking catchments, covering 13.4 km<span
-class="math inline">\(^2\)</span>. The net-land ratio of 50% represents
-the area remaining after roads, parks and public land, and is tested at
-30% and 70%. Step three multiplies the value by the collection rate of
-each instrument. Three instruments are compared: a floor-area-ratio
-bonus at a 25% rate, land-use-right auctions at a 70% rate, and a 1% TOD
-levy under an unissued draft. These rates are policy assumptions, and
-the revenue is neither net of administrative costs nor discounted over
-time.</p>
-<p>Because only the first layer has direct evidence, the results must be
-read across three tiers of uncertainty. The first is the standard error
-of the coefficient. The second is the share attributable to the Metro,
-which cannot be estimated from cross-sectional data and is set equal to
-1. The third is the collection rates, which are entirely a policy
-choice. The final figure therefore indicates the size of the
-opportunity, not a revenue projection.</p>
-<h1 id="en-sec:ket_qua">Empirical Results and Quantification of Land
-Value Capture Potential</h1>
-<h2 id="en-price-differentials-and-the-shape-of-the-price-curve">Price
-differentials and the shape of the price curve</h2>
-<p>Asking prices per square metre are systematically higher near
-stations, but the premium is much smaller than the raw difference and
-does not form an even gradient. Without location controls, all four
-rings are positive and the difference between the nearest ring and the
-group beyond 2 km reaches <span class="math inline">\(0.413\)</span>.
-Adding 2 km grid-cell fixed effects, the <span
-class="math inline">\(\le\)</span>500 m ring coefficient falls to <span
-class="math inline">\(0.162\)</span> (standard error <span
-class="math inline">\(0.037\)</span>; <span
-class="math inline">\(p&lt;0.001\)</span>), equivalent to asking prices
-per square metre that are <span class="math inline">\(17.6\%\)</span>
-higher than those of listings more than 2,000 m from a station within
-the same cell. The next three rings are <span
-class="math inline">\(0.118\)</span>, <span
-class="math inline">\(0.207\)</span> and <span
-class="math inline">\(0.092\)</span> (Table <a href="#en-tab:en_main"
-data-reference-type="ref" data-reference="tab:en_main">1</a>, column 2).
-About 60% of the raw difference is therefore a difference between areas,
-and only the remainder is tied to position within the neighbourhood.</p>
-<figure class="pf"><img src="assets/fig/web_gradient.png?v=1209" alt="Premium by distance bin, 2 km cell fixed effects, 95% confidence intervals. Hanoi stays near zero." loading="lazy"><figcaption><b>Figure 2.</b> Premium by distance bin, 2 km cell fixed effects, 95% confidence intervals. Hanoi stays near zero.</figcaption></figure>
-
+<p>Given this sample structure, the main specification regresses the log asking price per square metre of listing <span class="math inline">\(i\)</span> in 2 km grid cell <span class="math inline">\(g\)</span> on four distance rings <span class="math inline">\(R_k\)</span>, namely (0, 500], (500, 800], (800, 1,200] and (1,200, 2,000] m, with listings farther than 2,000 m from a station as the reference group:</p>
+<p><span class="math display">\[\ln P_{ig}=\alpha+\sum_{k=1}^{4}\beta_k\,\mathbf{1}[d_i\in R_k]+X_i&#39;\gamma+\mu_g+\varepsilon_{ig},\]</span></p>
+<p>where <span class="math inline">\(X_i\)</span> includes log area, property type, legal status, street width, frontage and distance to the centre, and <span class="math inline">\(\mu_g\)</span> is the 2 km cell fixed effect. Standard errors are clustered at the 5 km cell level, because prices are spatially autocorrelated and the treated unit is effectively only a handful of stations (<a href="#en-ref-BertrandDufloMullainathan2004">Bertrand et al. 2004</a>). The coefficient <span class="math inline">\(\beta_k\)</span> is the difference in log price per square metre relative to listings more than 2,000 m from a station in the same cell, corresponding to a percentage difference of <span class="math inline">\(e^{\beta_k}-1\)</span>. H1 is tested through the sign <span class="math inline">\(\beta_k&gt;0\)</span>, and H2 through the Wald test <span class="math inline">\(\beta_1=\beta_2\)</span>.</p>
+<p>Alongside the ring specification, a continuous specification provides an elasticity for comparison with other access measures. Model M1d regresses log price on log distance in the sample within 5 km with the same fixed effects, and was pre-specified together with the ring model. Because there are only 13 clusters at the 5 km cell level, inference for M1d uses the wild cluster bootstrap in addition to CR1 standard errors. Both specifications share one reading condition: the coefficient is not the value created by the Metro. Stations are placed where land is already more expensive within the cell, cell boundaries do not follow corridors, and location factors finer than the cell are omitted. A cross-sectional regression therefore tends to overstate the premium around stations (<a href="#en-ref-GibbonsMachin2005">Gibbons and Machin 2005</a>).</p>
+<h2 id="en-robustness-checks-and-inference">Robustness checks and inference</h2>
+<p>With few observations near stations and strong spatial correlation in errors, the clustering level is a choice with real consequences, so robustness is read across several error structures. Besides 5 km cell clusters, the ring coefficients are recomputed with 2 km cell clusters and with Conley standard errors truncated at 1 km and 2 km; the latter allow correlation among nearby listings without depending on cell boundaries. Because four rings are tested at once, the Romano–Wolf stepdown procedure corrects for multiple comparisons, using 9,999 Webb score-bootstrap draws over 63 clusters at the 5 km cell level. The minimum detectable effect at the 5% level and 80% power is computed for each error structure, to separate “no evidence” from “no effect”. Robustness is examined further along three dimensions (sample and fixed-effect variants, data source, and model family), together with a 180-point specification curve and a leave-one-station-out exercise.</p>
+<p>Matching answers a narrower question: compared with similar listings farther away, are listings near a station more expensive? The design takes 205 listings within 500 m as the treated group and 8,483 listings 1.5–5 km from a station as controls. Listings are matched exactly on property type and 5 km cell and then on the propensity score with a caliper of 0.2 standard deviations, and a doubly robust AIPW estimator uses the same variables. A placebo test that shifts stations randomly by 2.5–4.5 km, repeated 200 times, gives the distribution of placebo ATTs, and sensitivity to omitted variables is summarised by the E-value and Rosenbaum bounds. Spatial dependence is tested with Moran’s <span class="math inline">\(I\)</span> on the OLS residuals and with Lagrange multiplier tests. SAR, SEM and SDM are then estimated by maximum likelihood with an 8-nearest-neighbour matrix, with a decomposition into direct, indirect and total effects (<a href="#en-ref-Elhorst2014">Elhorst 2014</a>; <a href="#en-ref-LeSagePace2009">LeSage and Pace 2009</a>). Finally, random forests and gradient boosting use the same variables with five-fold cross-validation split by 2 km cell, and the contribution of distance to the station is read from SHAP values aggregated by ring (<a href="#en-ref-Lundberg2017">Lundberg and Lee 2017</a>).</p>
+<h2 id="en-beforeafter-design-and-discontinuity-at-legal-boundaries">Before–after design and discontinuity at legal boundaries</h2>
+<p>All the designs above rest on a single cross-section. H3, by contrast, requires pre-operation data, and such data are dense enough only at ward level. The post period consists of current Chợ Tốt listings together with Mogi and Nhà Tốt pages archived in 2025–2026. The trial-run period of 29 August–21 December 2024 is excluded, to separate trial operation from commercial operation. The model is</p>
+<p><span class="math display">\[\ln P_{iwst}=\alpha_w+\gamma_{s,y(t)}+\mu_{k(i)}+\beta\,(\mathrm{Near}_w\times\mathrm{Post}_t)+\delta\ln A_i+\varepsilon_{iwst},\]</span></p>
+<p>with ward fixed effects <span class="math inline">\(\alpha_w\)</span>, platform × year effects <span class="math inline">\(\gamma_{s,y}\)</span> and property-type effects <span class="math inline">\(\mu_k\)</span>; <span class="math inline">\(\mathrm{Near}_w=1\)</span> when the ward centroid lies within 1,500 m of a Line 1 station (33 wards). Standard errors are clustered by ward and checked with 999 permutation draws. Two diagnostics accompany the model: an annual event study and a placebo test that places the post date from 2022 onwards. One point is central to reading <span class="math inline">\(\beta\)</span>. The pre-period already falls within the announcement and construction phases, so <span class="math inline">\(\beta\)</span> measures the additional difference once the line operates relative to when it was still an expectation, not the total effect since the project was announced.</p>
+<p>SDID offers a different way to build the control group. It replaces the control group with a weighted combination, retaining 21 treated wards and 86 control wards beyond 2.5 km over three periods, with standard errors from 500 placebo assignments (<a href="#en-ref-arkhangelsky2021synthetic">Arkhangelsky et al. 2021</a>). With only two to three pre-intervention periods, the time weights carry little information for adjusting trends, so SDID serves as a robustness check on DiD. In the spatial dimension, the discontinuities at 800 m and 1,000 m are estimated with a bias-corrected estimator, optimal bandwidth and robust confidence intervals (<a href="#en-ref-CalonicoCattaneoTitiunik2014">Calonico et al. 2014</a>), together with a density test of the running variable and placebo cut-offs at 700 m and 900 m. The 1,000 m boundary is the maximum extent of a TOD zone under Resolution 56/2026/NQ-HĐND, but Line 1 had no approved TOD boundary during the data period. The test here therefore asks only whether the market prices a conventional circle, not what approved TOD-zone status is worth.</p>
+<h2 id="en-method-for-quantifying-land-value-and-revenue">Method for quantifying land value and revenue</h2>
+<p>The last step of the empirical strategy turns coefficients into money, and it is where most caution is needed. In principle, land value capture revenue equals the incremental land value multiplied by the share attributable to the infrastructure, the taxable base and the collection rate, minus costs. Asking-price data allow estimation of only the first layer, the incremental value tied to the distance gradient. The calculation therefore sets the share attributable to the Metro equal to 1, treats the entire within-cell gradient as due to the station, and reads the result as an upper bound.</p>
+<p>The calculation proceeds in three steps. Step one converts the hedonic coefficient into a premium for each listing. The main scenario uses the M1d coefficient, with a counterfactual in which the same listing sits at the edge of the 1,000 m zone:</p>
+<p><span class="math display">\[\pi_i=\max\{0,\ \exp[\beta\ln(d_i/1000)]-1\}.\]</span></p>
+<p>Step two multiplies the mean premium by net land price, zone area and the net-land ratio. The full-sample median asking price of 80 million VND per square metre is reduced by a 10% asking-price discount and a 30% structure share, giving a net land price of 50.4 million VND per square metre. Two zones are considered: the union of the 1,000 m rings around the 14 stations, covering 35.1 km², which is the upper bound under the maximum set by Resolution 56/2026/NQ-HĐND; and the union of the 10-minute walking catchments, covering 13.4 km². The net-land ratio of 50% represents the area left after roads, parks and public land, and is also tested at 30% and 70%. Step three multiplies the value by the collection rate of each instrument. Three instruments are compared: a floor-area-ratio bonus at a 25% rate, land-use-right auctions at a 70% rate, and a 1% TOD levy under an unissued draft. These rates are policy assumptions, and the revenue is neither net of administrative costs nor discounted over time.</p>
+<p>Because only the first layer has direct evidence, the results must be read across three tiers of uncertainty. The first is the standard error of the coefficient. The second is the share attributable to the Metro, which cannot be estimated from cross-sectional data and is set equal to 1. The third is the collection rates, which are entirely a policy choice. The final figure therefore indicates the size of the opportunity, not a revenue projection.</p>
+<h1 id="en-sec:ket_qua">Empirical Results and Quantification of Land Value Capture Potential</h1>
+<p>The results follow the three questions posed in the introduction. The first part examines the shape of the price curve and how robust it is. The next asks which assets and which stations absorb the premium. The third turns to the timing of capitalisation, and the last converts the estimates into land value and revenue.</p>
+<h2 id="en-price-differentials-and-the-shape-of-the-price-curve">Price differentials and the shape of the price curve</h2>
+<p>Asking prices per square metre are systematically higher near stations. The premium, however, is much smaller than the raw difference and does not form an even slope. Without location controls, all four rings are positive, and the difference between the nearest ring and the group beyond 2 km reaches 0.413. Once 2 km grid-cell fixed effects are added, the ≤500 m ring coefficient falls to 0.162 (standard error 0.037; p&lt;0.001), meaning asking prices per square metre are 17.6% higher than for listings more than 2,000 m from a station in the same cell. The next three rings have coefficients of 0.118, 0.207 and 0.092 (Table <a href="#en-tab:en_main">1</a>, column 2). In other words, about 60% of the raw difference is a difference between areas, and only the remainder is tied to position within a neighbourhood.</p>
+<figure class="pf">
+<img src="assets/fig/web_gradient.png?v=1209" alt="Premium by distance bin, 2 km cell fixed effects, 95% confidence intervals. Hanoi stays near zero." loading="lazy">
+<figcaption>
+<b>Figure 2.</b> Premium by distance bin, 2 km cell fixed effects, 95% confidence intervals. Hanoi stays near zero.
+</figcaption>
+</figure>
 <table id="en-tab:en_main">
-<caption>Asking-price differentials by distance ring</caption>
+<caption>
+Asking-price differentials by distance ring
+</caption>
 <tbody>
 <tr>
-<td style="text-align: left;"></td>
-<td colspan="4" style="text-align: center;">Ho Chi Minh City</td>
-<td colspan="4" style="text-align: center;">Hanoi</td>
+<td style="text-align: left;">
+</td>
+<td colspan="4" style="text-align: center;">
+Ho Chi Minh City
+</td>
+<td colspan="4" style="text-align: center;">
+Hanoi
+</td>
 </tr>
 <tr>
-<td style="text-align: left;">Sample</td>
-<td colspan="2" style="text-align: center;">Full sample</td>
-<td colspan="2" style="text-align: center;"><span
-class="math inline">\(\le\)</span>5 km</td>
-<td colspan="2" style="text-align: center;">Full sample</td>
-<td colspan="2" style="text-align: center;"><span
-class="math inline">\(\le\)</span>5 km</td>
+<td style="text-align: left;">
+Sample
+</td>
+<td colspan="2" style="text-align: center;">
+Full sample
+</td>
+<td colspan="2" style="text-align: center;">
+<span class="math inline">()</span>5 km
+</td>
+<td colspan="2" style="text-align: center;">
+Full sample
+</td>
+<td colspan="2" style="text-align: center;">
+<span class="math inline">()</span>5 km
+</td>
 </tr>
 <tr>
-<td style="text-align: left;"></td>
-<td style="text-align: center;">(1)</td>
-<td style="text-align: center;">(2)</td>
-<td style="text-align: center;">(3)</td>
-<td style="text-align: center;">(4)</td>
-<td style="text-align: center;">(5)</td>
-<td style="text-align: center;">(6)</td>
-<td style="text-align: center;">(7)</td>
-<td style="text-align: center;">(8)</td>
+<td style="text-align: left;">
+</td>
+<td style="text-align: center;">
+(1)
+</td>
+<td style="text-align: center;">
+(2)
+</td>
+<td style="text-align: center;">
+(3)
+</td>
+<td style="text-align: center;">
+(4)
+</td>
+<td style="text-align: center;">
+(5)
+</td>
+<td style="text-align: center;">
+(6)
+</td>
+<td style="text-align: center;">
+(7)
+</td>
+<td style="text-align: center;">
+(8)
+</td>
 </tr>
 <tr>
-<td style="text-align: left;">Within 500 m</td>
-<td style="text-align: center;">0.413<span
-class="math inline">\(^{***}\)</span></td>
-<td style="text-align: center;">0.162<span
-class="math inline">\(^{***}\)</span></td>
-<td style="text-align: center;">0.154<span
-class="math inline">\(^{***}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">0.271<span
-class="math inline">\(^{***}\)</span></td>
-<td style="text-align: center;">0.019</td>
-<td style="text-align: center;">0.020</td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">
+Within 500 m
+</td>
+<td style="text-align: center;">
+0.413<span
+class="math inline">(^{***})</span>
+</td>
+<td style="text-align: center;">
+0.162<span
+class="math inline">(^{***})</span>
+</td>
+<td style="text-align: center;">
+0.154<span
+class="math inline">(^{***})</span>
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+0.271<span
+class="math inline">(^{***})</span>
+</td>
+<td style="text-align: center;">
+0.019
+</td>
+<td style="text-align: center;">
+0.020
+</td>
+<td style="text-align: center;">
+</td>
 </tr>
 <tr>
-<td style="text-align: left;"></td>
-<td style="text-align: center;">(0.047)</td>
-<td style="text-align: center;">(0.037)</td>
-<td style="text-align: center;">(0.043)</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">(0.055)</td>
-<td style="text-align: center;">(0.038)</td>
-<td style="text-align: center;">(0.037)</td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">
+</td>
+<td style="text-align: center;">
+(0.047)
+</td>
+<td style="text-align: center;">
+(0.037)
+</td>
+<td style="text-align: center;">
+(0.043)
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+(0.055)
+</td>
+<td style="text-align: center;">
+(0.038)
+</td>
+<td style="text-align: center;">
+(0.037)
+</td>
+<td style="text-align: center;">
+</td>
 </tr>
 <tr>
-<td style="text-align: left;">500–800 m</td>
-<td style="text-align: center;">0.337<span
-class="math inline">\(^{***}\)</span></td>
-<td style="text-align: center;">0.118<span
-class="math inline">\(^{*}\)</span></td>
-<td style="text-align: center;">0.126<span
-class="math inline">\(^{**}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">0.244<span
-class="math inline">\(^{***}\)</span></td>
-<td style="text-align: center;">0.027</td>
-<td style="text-align: center;">0.026</td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">
+500–800 m
+</td>
+<td style="text-align: center;">
+0.337<span
+class="math inline">(^{***})</span>
+</td>
+<td style="text-align: center;">
+0.118<span
+class="math inline">(^{*})</span>
+</td>
+<td style="text-align: center;">
+0.126<span
+class="math inline">(^{**})</span>
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+0.244<span
+class="math inline">(^{***})</span>
+</td>
+<td style="text-align: center;">
+0.027
+</td>
+<td style="text-align: center;">
+0.026
+</td>
+<td style="text-align: center;">
+</td>
 </tr>
 <tr>
-<td style="text-align: left;"></td>
-<td style="text-align: center;">(0.060)</td>
-<td style="text-align: center;">(0.060)</td>
-<td style="text-align: center;">(0.051)</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">(0.068)</td>
-<td style="text-align: center;">(0.037)</td>
-<td style="text-align: center;">(0.037)</td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">
+</td>
+<td style="text-align: center;">
+(0.060)
+</td>
+<td style="text-align: center;">
+(0.060)
+</td>
+<td style="text-align: center;">
+(0.051)
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+(0.068)
+</td>
+<td style="text-align: center;">
+(0.037)
+</td>
+<td style="text-align: center;">
+(0.037)
+</td>
+<td style="text-align: center;">
+</td>
 </tr>
 <tr>
-<td style="text-align: left;">800–1,200 m</td>
-<td style="text-align: center;">0.371<span
-class="math inline">\(^{***}\)</span></td>
-<td style="text-align: center;">0.207<span
-class="math inline">\(^{***}\)</span></td>
-<td style="text-align: center;">0.209<span
-class="math inline">\(^{***}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">0.225<span
-class="math inline">\(^{***}\)</span></td>
-<td style="text-align: center;">0.028</td>
-<td style="text-align: center;">0.026</td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">
+800–1,200 m
+</td>
+<td style="text-align: center;">
+0.371<span
+class="math inline">(^{***})</span>
+</td>
+<td style="text-align: center;">
+0.207<span
+class="math inline">(^{***})</span>
+</td>
+<td style="text-align: center;">
+0.209<span
+class="math inline">(^{***})</span>
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+0.225<span
+class="math inline">(^{***})</span>
+</td>
+<td style="text-align: center;">
+0.028
+</td>
+<td style="text-align: center;">
+0.026
+</td>
+<td style="text-align: center;">
+</td>
 </tr>
 <tr>
-<td style="text-align: left;"></td>
-<td style="text-align: center;">(0.064)</td>
-<td style="text-align: center;">(0.051)</td>
-<td style="text-align: center;">(0.038)</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">(0.064)</td>
-<td style="text-align: center;">(0.028)</td>
-<td style="text-align: center;">(0.028)</td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">
+</td>
+<td style="text-align: center;">
+(0.064)
+</td>
+<td style="text-align: center;">
+(0.051)
+</td>
+<td style="text-align: center;">
+(0.038)
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+(0.064)
+</td>
+<td style="text-align: center;">
+(0.028)
+</td>
+<td style="text-align: center;">
+(0.028)
+</td>
+<td style="text-align: center;">
+</td>
 </tr>
 <tr>
-<td style="text-align: left;">1,200–2,000 m</td>
-<td style="text-align: center;">0.215<span
-class="math inline">\(^{***}\)</span></td>
-<td style="text-align: center;">0.092<span
-class="math inline">\(^{**}\)</span></td>
-<td style="text-align: center;">0.102<span
-class="math inline">\(^{***}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">0.180<span
-class="math inline">\(^{**}\)</span></td>
-<td style="text-align: center;">0.016</td>
-<td style="text-align: center;">0.015</td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">
+1,200–2,000 m
+</td>
+<td style="text-align: center;">
+0.215<span
+class="math inline">(^{***})</span>
+</td>
+<td style="text-align: center;">
+0.092<span
+class="math inline">(^{**})</span>
+</td>
+<td style="text-align: center;">
+0.102<span
+class="math inline">(^{***})</span>
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+0.180<span
+class="math inline">(^{**})</span>
+</td>
+<td style="text-align: center;">
+0.016
+</td>
+<td style="text-align: center;">
+0.015
+</td>
+<td style="text-align: center;">
+</td>
 </tr>
 <tr>
-<td style="text-align: left;"></td>
-<td style="text-align: center;">(0.045)</td>
-<td style="text-align: center;">(0.042)</td>
-<td style="text-align: center;">(0.032)</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">(0.081)</td>
-<td style="text-align: center;">(0.020)</td>
-<td style="text-align: center;">(0.021)</td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">
+</td>
+<td style="text-align: center;">
+(0.045)
+</td>
+<td style="text-align: center;">
+(0.042)
+</td>
+<td style="text-align: center;">
+(0.032)
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+(0.081)
+</td>
+<td style="text-align: center;">
+(0.020)
+</td>
+<td style="text-align: center;">
+(0.021)
+</td>
+<td style="text-align: center;">
+</td>
 </tr>
 <tr>
-<td style="text-align: left;">ln(distance to station)</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">-0.059<span
-class="math inline">\(^{*}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">-0.019</td>
+<td style="text-align: left;">
+ln(distance to station)
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+-0.059<span
+class="math inline">(^{*})</span>
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+-0.019
+</td>
 </tr>
 <tr>
-<td style="text-align: left;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">(0.031)</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">(0.017)</td>
+<td style="text-align: left;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+(0.031)
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+(0.017)
+</td>
 </tr>
 <tr>
-<td style="text-align: left;">H2: <span
-class="math inline">\(\beta_{500}-\beta_{800}\)</span> [p]</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">0.044 [0.49]</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">-0.007 [0.81]</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">
+H2: <span class="math inline">(<em>{500}-</em>{800})</span> [p]
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+0.044 [0.49]
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+-0.007 [0.81]
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
 </tr>
 <tr>
-<td style="text-align: left;">Observations</td>
-<td style="text-align: center;">32,946</td>
-<td style="text-align: center;">32,927</td>
-<td style="text-align: center;">10,106</td>
-<td style="text-align: center;">10,106</td>
-<td style="text-align: center;">8,386</td>
-<td style="text-align: center;">8,370</td>
-<td style="text-align: center;">6,710</td>
-<td style="text-align: center;">6,710</td>
+<td style="text-align: left;">
+Observations
+</td>
+<td style="text-align: center;">
+32,946
+</td>
+<td style="text-align: center;">
+32,927
+</td>
+<td style="text-align: center;">
+10,106
+</td>
+<td style="text-align: center;">
+10,106
+</td>
+<td style="text-align: center;">
+8,386
+</td>
+<td style="text-align: center;">
+8,370
+</td>
+<td style="text-align: center;">
+6,710
+</td>
+<td style="text-align: center;">
+6,710
+</td>
 </tr>
 <tr>
-<td style="text-align: left;">R<span
-class="math inline">\(^2\)</span></td>
-<td style="text-align: center;">0.782</td>
-<td style="text-align: center;">0.851</td>
-<td style="text-align: center;">0.559</td>
-<td style="text-align: center;">0.557</td>
-<td style="text-align: center;">0.484</td>
-<td style="text-align: center;">0.661</td>
-<td style="text-align: center;">0.542</td>
-<td style="text-align: center;">0.543</td>
+<td style="text-align: left;">
+R<span class="math inline">(^2)</span>
+</td>
+<td style="text-align: center;">
+0.782
+</td>
+<td style="text-align: center;">
+0.851
+</td>
+<td style="text-align: center;">
+0.559
+</td>
+<td style="text-align: center;">
+0.557
+</td>
+<td style="text-align: center;">
+0.484
+</td>
+<td style="text-align: center;">
+0.661
+</td>
+<td style="text-align: center;">
+0.542
+</td>
+<td style="text-align: center;">
+0.543
+</td>
 </tr>
 <tr>
-<td style="text-align: left;">Within R<span
-class="math inline">\(^2\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">0.304</td>
-<td style="text-align: center;">0.181</td>
-<td style="text-align: center;">0.177</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">0.403</td>
-<td style="text-align: center;">0.438</td>
-<td style="text-align: center;">0.439</td>
+<td style="text-align: left;">
+Within R<span class="math inline">(^2)</span>
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+0.304
+</td>
+<td style="text-align: center;">
+0.181
+</td>
+<td style="text-align: center;">
+0.177
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+0.403
+</td>
+<td style="text-align: center;">
+0.438
+</td>
+<td style="text-align: center;">
+0.439
+</td>
 </tr>
 <tr>
-<td style="text-align: left;"><em>Fixed effects</em></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">
+<em>Fixed effects</em>
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
 </tr>
 <tr>
-<td style="text-align: left;">2 km grid cell</td>
-<td style="text-align: center;">No</td>
-<td style="text-align: center;">Yes</td>
-<td style="text-align: center;">Yes</td>
-<td style="text-align: center;">Yes</td>
-<td style="text-align: center;">No</td>
-<td style="text-align: center;">Yes</td>
-<td style="text-align: center;">Yes</td>
-<td style="text-align: center;">Yes</td>
+<td style="text-align: left;">
+2 km grid cell
+</td>
+<td style="text-align: center;">
+No
+</td>
+<td style="text-align: center;">
+Yes
+</td>
+<td style="text-align: center;">
+Yes
+</td>
+<td style="text-align: center;">
+Yes
+</td>
+<td style="text-align: center;">
+No
+</td>
+<td style="text-align: center;">
+Yes
+</td>
+<td style="text-align: center;">
+Yes
+</td>
+<td style="text-align: center;">
+Yes
+</td>
 </tr>
 </tbody>
 </table>
-<p>Standard errors clustered at the 5 km grid-cell level in parentheses.
-Reference group: listings more than 2,000 m from the nearest station.
-Controls: ln area, property type, legal status, street width and
-frontage (median-imputed with missing-value indicators), an
-income-generating-property flag; the Ho Chi Minh City models
-additionally control for distance to the CBD. Columns (3)–(4) and
-(7)–(8) are restricted to listings within 5 km of a station.
-Coefficients are differences in log points (approximate percentage <span
-class="math inline">\(= e^{\beta}-1\)</span>). Descriptive estimates on
-asking prices after the line opened; not the causal effect of the
-metro.</p>
-<p>The shape of the coefficients matters more than the magnitude of the
-first. The 800–1,200 m ring has a larger coefficient than the ring
-adjacent to the station, and the H2 test gives a difference of <span
-class="math inline">\(0.044\)</span> between the first two rings with
-<span class="math inline">\(p=0.49\)</span>, so there is no evidence of
-decay within walking range. The continuous model M1d on the sample
-within 5 km gives a log-distance elasticity of <span
-class="math inline">\(-0.059\)</span> (standard error <span
-class="math inline">\(0.031\)</span>; <span
-class="math inline">\(p=0.218\)</span> by wild cluster bootstrap because
-there are only 13 clusters at the 5 km cell level). In 250 m bins, the
-coefficient fluctuates between <span
-class="math inline">\(0.135\)</span> and <span
-class="math inline">\(0.210\)</span> up to 1,500 m and only then falls
-to <span class="math inline">\(0.076\)</span> in the 1,500–2,000 m bin.
-The price curve is therefore flat within walking range and changes slope
-only at the edge of the corridor, as predicted by the polycentric model
-of a continuous upper envelope rather than concentric rings around the
-station. H2 is therefore not supported, and the ring coefficients cannot
-be read as a distance-decay function.</p>
-<figure class="photo"><img src="assets/photo/traffic.jpg" alt="Motorbike traffic in Ho Chi Minh City." loading="lazy"><figcaption>Photo 3. Motorbike traffic in Ho Chi Minh City.<span class="src-note">Source: M M from Switzerland, CC BY-SA 2.0, <a href="https://commons.wikimedia.org/wiki/File:Vietnam_(3998449040).jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
-
-<figure class="pf"><img src="assets/fig/fig_en_polycentric.png?v=1209" alt="Median asking price per m² (hexagons with at least 5 listings) and the five growth poles of the 100-year plan." loading="lazy"><figcaption><b>Figure 3.</b> Median asking price per m² (hexagons with at least 5 listings) and the five growth poles of the 100-year plan.</figcaption></figure>
-
-<p>Two competing explanations lead to the same flat price surface. If
-residents reach the station mainly by motorbike, distances of 300 m and
-1,300 m differ by only a few minutes of travel, and a flat price surface
-is reasonable. The second explanation is that stations are placed where
-land is already more expensive within the cell, and the cross-sectional
-design cannot separate the two possibilities. Both lead to the same
-reading: the coefficient of <span class="math inline">\(0.162\)</span>
-is a conditional difference within the sample, not the percentage effect
-of the Metro.</p>
-<p>Actual access geometry provides a cleaner check. When Euclidean
-distance is replaced by walking time to the 35 entrances of the 14
-stations on the OpenStreetMap street network, the elasticity of asking
-price with respect to walking minutes is <span
-class="math inline">\(-0.254\)</span> (95% confidence interval <span
-class="math inline">\([-0.303,\ -0.205]\)</span>), meaning asking prices
-are <span class="math inline">\(16.1\%\)</span> lower when walking time
-doubles, compared with <span class="math inline">\(10.0\%\)</span> when
-measured by straight line (<span
-class="math inline">\(\beta=-0.152\)</span>) and <span
-class="math inline">\(15.6\%\)</span> when measured in kilometres of
-path (<span class="math inline">\(\beta=-0.245\)</span>). Fit improves
-markedly, with AIC falling by 310 points relative to the Euclidean
-model. This indicates that straight-line distance bands under-measure
-real accessibility, in line with evidence from Singapore where using
-straight-line distance reduces the effect from <span
-class="math inline">\(10.6\%\)</span> to <span
-class="math inline">\(7.9\%\)</span> <span class="citation"
-data-cites="Diao2017">(<a href="#en-ref-Diao2017"
-role="doc-biblioref">Diao et al. 2017</a>)</span>.</p>
-<p>The geometric consequence is larger than the coefficient consequence.
-The 10-minute walking catchment from the station entrances covers only
-<span class="math inline">\(13.4\)</span> km<span
-class="math inline">\(^2\)</span>, about <span
-class="math inline">\(38\%\)</span> of the <span
-class="math inline">\(35.1\)</span> km<span
-class="math inline">\(^2\)</span> area of the 1,000 m circle. The
-difference is land that lies inside the circle but requires a detour
-around canals, expressways or fences to reach the station, and the
-market prices that land markedly lower: listings within 1,000 m but
-outside the walking catchment are priced <span
-class="math inline">\(0.290\)</span> log points lower than listings
-inside the catchment (95% confidence interval <span
-class="math inline">\([-0.449,\ -0.131]\)</span>), or <span
-class="math inline">\(-0.190\)</span> with <span
-class="math inline">\(p=0.0025\)</span> when the sample is restricted to
-2 km. A circular boundary therefore does not describe the area from
-which residents can actually reach the station.</p>
-
-<figure class="pf"><img src="assets/fig/fig_en_tod_zones.png?v=1209" alt="Land inside the 1,000 m limit by line status (upper bound; approved boundaries follow city blocks)." loading="lazy"><figcaption><b>Figure 4.</b> Land inside the 1,000 m limit by line status (upper bound; approved boundaries follow city blocks).</figcaption></figure>
-<h2 id="en-robustness-and-spatial-inference">Robustness and spatial
-inference</h2>
-<p>The positive sign of the differential survives almost every change of
-sample, source and clustering level, but the magnitude does not. On the
-independent Chợ Tốt source, after dropping shared coordinates, the <span
-class="math inline">\(\le\)</span>500 m ring coefficient is <span
-class="math inline">\(0.101\)</span> with <span
-class="math inline">\(p=0.023\)</span> on 5,681 listings, about half the
-GuLand level. Dropping placeholder listing IDs and income-generating
-properties gives <span class="math inline">\(0.160\)</span>; switching
-to 1 km cells gives <span class="math inline">\(0.147\)</span> with
-<span class="math inline">\(p=0.011\)</span>. Trimming 1% of prices in
-both tails reduces the coefficient to <span
-class="math inline">\(0.069\)</span> with <span
-class="math inline">\(p=0.31\)</span>, meaning most of the differential
-lies in high-priced listings. All 60 specifications of the <span
-class="math inline">\(\le\)</span>500 m ring are positive, with
-magnitude following the level of location control: <span
-class="math inline">\(0.36\)</span> to <span
-class="math inline">\(0.37\)</span> with no fixed effects or only 5 km
-cells, <span class="math inline">\(0.12\)</span> with 2 km cells and
-<span class="math inline">\(0.09\)</span> with 1 km cells. Dropping each
-station in turn, the coefficient lies between <span
-class="math inline">\(0.07\)</span> and <span
-class="math inline">\(0.22\)</span>, so no single station produces the
-result. A placebo test shifting stations 3 km north and south gives
-coefficients of <span class="math inline">\(-0.152\)</span> and <span
-class="math inline">\(-0.154\)</span>, and <span
-class="math inline">\(+0.011\)</span> to the east, while the true ring
-remains positive when entered jointly.</p>
-<p>The clustering level is the largest source of uncertainty. With
-Conley standard errors truncated at 1 km and 2 km, the coefficient of
-<span class="math inline">\(0.162\)</span> has standard errors of <span
-class="math inline">\(0.098\)</span> and <span
-class="math inline">\(0.097\)</span>, raising <span
-class="math inline">\(p\)</span> to about <span
-class="math inline">\(0.09\)</span>–<span
-class="math inline">\(0.10\)</span>; clustering by 2 km cell gives a
-similar result, whereas 5 km cell clusters give <span
-class="math inline">\(0.037\)</span>. When the four rings are corrected
-simultaneously by Romano–Wolf stepdown over 63 clusters at the 5 km cell
-level, all four rings remain significant with <span
-class="math inline">\(p\)</span> from below <span
-class="math inline">\(0.001\)</span> to <span
-class="math inline">\(0.024\)</span>, and the interaction with land
-keeps <span class="math inline">\(p\)</span> below <span
-class="math inline">\(0.02\)</span> in all four rings. Correction for
-multiple comparisons therefore does not remove the result; what removes
-it is the assumption about the range of spatial correlation. The minimum
-detectable effect shows the scale of the problem: with a standard error
-of <span class="math inline">\(0.037\)</span>, the sample can detect a
-difference of <span class="math inline">\(10.9\%\)</span> at the 5%
-significance level and 80% power; with a standard error of <span
-class="math inline">\(0.097\)</span>, that threshold is <span
-class="math inline">\(31.1\%\)</span>, far above the observed
-coefficient. In the second case, the data cannot distinguish a premium
-of about <span class="math inline">\(17.6\%\)</span> from no premium,
-and that is a limit of the sample, not evidence of a zero effect.</p>
-<p>Propensity-score matching poses the same question along a different
-path. Comparing 205 listings within 500 m with 8,483 listings 1.5–5 km
-from a station, the ATT is <span class="math inline">\(0.204\)</span>
-log points (standard error <span class="math inline">\(0.118\)</span>;
-<span class="math inline">\(p=0.087\)</span>), equivalent to <span
-class="math inline">\(22.6\%\)</span>; AIPW gives <span
-class="math inline">\(0.196\)</span> with <span
-class="math inline">\(p=0.026\)</span>; balance after matching reduces
-the largest standardised mean difference from <span
-class="math inline">\(0.433\)</span> to <span
-class="math inline">\(0.121\)</span>. The 10-minute walking catchment
-gives an ATT of <span class="math inline">\(0.276\)</span>, or <span
-class="math inline">\(31.8\%\)</span> with <span
-class="math inline">\(p=0.028\)</span>, higher than the 1,000 m zone
-(<span class="math inline">\(0.169\)</span>), consistent with the
-premium concentrating where walking access is good. Two checks pull the
-result back towards a between-area difference: forcing exact matching
-within 2 km cells shrinks the ATT to <span
-class="math inline">\(0.022\)</span> with <span
-class="math inline">\(p=0.901\)</span>, and the 2,000–2,500 m ring,
-outside the TOD zone, still yields <span
-class="math inline">\(0.186\)</span> with <span
-class="math inline">\(p=0.032\)</span>. The random station-shift placebo
-of 2.5–4.5 km, repeated 200 times, gives a mean placebo ATT of <span
-class="math inline">\(0.028\)</span> and only 8% of draws exceed the
-absolute value of the true ATT; an E-value of <span
-class="math inline">\(2.45\)</span> and Rosenbaum bounds show that an
-unobserved variable shifting the odds of treatment by about 1.5 would
-suffice to remove significance. Matching therefore confirms a difference
-relative to similar listings farther away, while also confirming that
-most of that difference is a corridor difference.</p>
-<p>Spatial dependence does not change the sign but changes how the
-coefficients are read. OLS residuals are spatially autocorrelated with
-Moran’s <span class="math inline">\(I=0.301\)</span>, and Lagrange
-multiplier tests show that the dependence lies mainly in the errors
-rather than in the lagged dependent variable (robust LM error 228 versus
-robust LM lag 91), that is, in omitted location factors. The total
-effect of the within-800 m indicator is <span
-class="math inline">\(0.200\)</span> in SAR and <span
-class="math inline">\(0.251\)</span> in SDM; SDM splits into a direct
-effect of <span class="math inline">\(-0.095\)</span> and an indirect
-effect of <span class="math inline">\(+0.346\)</span>, so only the total
-effect is interpretable, and the indirect effect has a wide confidence
-interval. Aggregated to 274 former administrative units, SDM with a
-Queen matrix gives a total effect of median log distance of <span
-class="math inline">\(-0.357\)</span> (95% confidence interval <span
-class="math inline">\([-0.460,\ -0.246]\)</span>) and the kNN-5 matrix
-gives <span class="math inline">\(-0.425\)</span>; the indirect part is
-insignificant in both. The administrative-unit gradient is larger than
-the listing-level gradient within 2 km cells because administrative
-units contain between-area differences, so the spatial results reinforce
-the conclusion that most of the gradient is a difference between areas.
-Machine learning gives a similar picture: random forests and gradient
-boosting fit out of sample better than the hedonic model (<span
-class="math inline">\(R^2=0.846\)</span> versus <span
-class="math inline">\(0.800\)</span>), so functional form is not the
-main weakness; with flexible location controls, the SHAP contribution of
-the <span class="math inline">\(\le\)</span>500 m ring is <span
-class="math inline">\(0.171\)</span>, close to the hedonic coefficient
-and flat across the first three rings.</p>
-<h2
-id="en-absorption-structure-property-type-stations-and-rents">Absorption
-structure: property type, stations and rents</h2>
-<p>The premium around stations concentrates in land, differs sharply
-across stations and also appears in the rental market. These are the
-three most statistically significant findings, and all three point to
-one mechanism: accessibility value is absorbed into the convertible land
-component, not into the built structure.</p>
-<p>Land within 500 m of a station has an asking price per square metre
-<span class="math inline">\(0.291\)</span> log points higher than land
-more than 2 km away in the same cell (about <span
-class="math inline">\(+33.8\%\)</span>; <span
-class="math inline">\(p&lt;0.001\)</span>), whereas houses in the same
-ring are only <span class="math inline">\(0.023\)</span> higher (<span
-class="math inline">\(+2.3\%\)</span>; <span
-class="math inline">\(p=0.72\)</span>); the only significant ring for
-houses is 800–1,200 m with <span class="math inline">\(0.134\)</span>.
-There are only 67 land listings within 500 m, so the confidence interval
-is wide, but the ordering of land before houses matches the theoretical
-prediction in Section <a href="#en-sec:khung" data-reference-type="ref"
-data-reference="sec:khung">2</a>: land is the residual of the price
-chain and receives the premium first, whereas in built houses the
-structure value does not vary with distance and so dilutes the premium
-<span class="citation" data-cites="Suzuki2015">(<a
-href="#en-ref-Suzuki2015" role="doc-biblioref">Suzuki et al.
-2015</a>)</span>. Apartments cannot be estimated separately because
-there are only 3 listings within 800 m.</p>
-<figure class="pf"><img src="assets/fig/web_stations.png?v=1209" alt="Premium within 800 m by nearest station (stations with at least 20 listings)." loading="lazy"><figcaption><b>Figure 5.</b> Premium within 800 m by nearest station (stations with at least 20 listings).</figcaption></figure>
-
-<p>Differences across stations are much larger than the line-wide
-average: the hypothesis that stations share the same coefficient is
-rejected with <span class="math inline">\(\chi^2=954\)</span> and <span
-class="math inline">\(p&lt;0.001\)</span>. Large positive coefficients
-appear at stations with convertible land in the east, including Thủ Đức
-<span class="math inline">\(+0.407\)</span> (66 listings), An Phú <span
-class="math inline">\(+0.357\)</span> (26 listings) and Thảo Điền <span
-class="math inline">\(+0.185\)</span> (<span
-class="math inline">\(p=0.074\)</span>), but coefficients are flat or
-negative in the saturated central core such as Bến Thành <span
-class="math inline">\(-0.108\)</span>, Văn Thánh <span
-class="math inline">\(-0.095\)</span>, Phước Long <span
-class="math inline">\(-0.172\)</span> and Bình Thái <span
-class="math inline">\(-0.181\)</span>; five stations with fewer than 20
-listings cannot be estimated. At inner-city stations, accessibility is
-already high, so the ring adjacent to the station is no more expensive
-than the rest of the cell; at converting peripheral stations, the
-station opens a new location within the area. A single collection rate
-therefore cannot be applied to the whole line, and station-level
-analyses should be read only as suggestive, since each station rests on
-a few dozen listings and is not corrected for multiple comparisons.</p>
-<figure class="pf"><img src="assets/fig/fig_en_map_station_premia.png?v=1209" alt="Station premia on the map (14 stations): green = positive (p < 0.10), red = negative, grey = not significant." loading="lazy"><figcaption><b>Figure 6.</b> Station premia on the map (14 stations): green = positive (p < 0.10), red = negative, grey = not significant.</figcaption></figure>
-
-<p>The rental market provides a check independent of sale prices,
-because tenants pay for the right to use in the short term, not for
-expected appreciation. Within 500 m, asking rents for apartments are
-<span class="math inline">\(13\%\)</span> higher (<span
-class="math inline">\(\beta=0.120\)</span>; <span
-class="math inline">\(p=0.041\)</span>) and for houses <span
-class="math inline">\(23\%\)</span> higher (<span
-class="math inline">\(\beta=0.208\)</span>; <span
-class="math inline">\(p=0.002\)</span>) than for properties beyond 2 km
-in the same cell; for apartments, the coefficient decays to <span
-class="math inline">\(0.019\)</span> in the 1,200–2,000 m ring, that is,
-there is a distance gradient, unlike in sale prices. The two samples
-differ in source and property type, so only shapes can be compared, but
-the same positive sign and the same order of magnitude as sale prices
-indicate that the differential is not solely a phenomenon of speculative
-expectations.</p>
-<p>The boundary test finds no price jump at the conventional radii. At
-the nominal 1,000 m boundary, the bias-corrected coefficient is <span
-class="math inline">\(-0.117\)</span> with a robust confidence interval
-of <span class="math inline">\([-0.332,\ 0.099]\)</span> and <span
-class="math inline">\(p=0.289\)</span> on 672 effective observations;
-the result is unchanged when dropping a 25 m band around the boundary or
-changing the polynomial, kernel or cluster level. At 800 m, the
-coefficient is <span class="math inline">\(-0.208\)</span> with <span
-class="math inline">\(p=0.032\)</span> but is not robust: placebo
-cut-offs at 700 m and 900 m give <span
-class="math inline">\(+0.369\)</span> and <span
-class="math inline">\(+0.512\)</span>, dropping a 100 m band reverses
-the sign, and each side has only 7 to 8 clusters at the 5 km cell level.
-This pattern shows that prices vary across areas at a scale of a few
-hundred metres, so a jump at any threshold can easily arise from listing
-composition. The safe conclusion is that the market does not yet price a
-circular boundary, consistent with the flat price surface within walking
-range. The 1,000 m boundary here is a straight line around the station
-centre, not an approved TOD boundary, so the result says nothing about
-the value of TOD-zone status.</p>
-<p>Two additional analyses frame the results above. The interaction
-between distance and the mixed land-use index is <span
-class="math inline">\(+0.020\)</span> with a standard error of <span
-class="math inline">\(0.046\)</span> and <span
-class="math inline">\(p=0.67\)</span> on 406 listings within 800 m, so
-there is no evidence of heterogeneity by the degree of
-multifunctionality around stations. The network-wide analysis by project
-stage gives a gradient of <span class="math inline">\(-0.153\)</span>
-around operating stations, <span class="math inline">\(-0.055\)</span>
-around stations under construction, <span
-class="math inline">\(-0.024\)</span> around approved stations and <span
-class="math inline">\(-0.017\)</span> around planned stations with 5 km
-cell fixed effects; with 2 km cell fixed effects the coefficients shrink
-to <span class="math inline">\(-0.063\)</span>, <span
-class="math inline">\(-0.035\)</span>, <span
-class="math inline">\(-0.016\)</span> and <span
-class="math inline">\(-0.005\)</span>, and the test of equal slopes
-gives <span class="math inline">\(p=0.19\)</span>. The ordering,
-declining with project progress, is consistent with progressively
-greater capitalisation, but dropping the control for distance to the
-centre makes the coefficients 2 to 2.5 times larger, meaning most of the
-gradient is the centre–periphery gradient that accompanies station
-location. Project stage is therefore not an exogenous treatment
-intensity, and only the operating-station portion has sufficiently
-robust evidence.</p>
+<p>
+Standard errors clustered at the 5 km grid-cell level in parentheses. Reference group: listings more than 2,000 m from the nearest station. Controls: ln area, property type, legal status, street width and frontage (median-imputed with missing-value indicators), an income-generating-property flag; the Ho Chi Minh City models additionally control for distance to the CBD. Columns (3)–(4) and (7)–(8) are restricted to listings within 5 km of a station. Coefficients are differences in log points (approximate percentage <span class="math inline">(= e^{}-1)</span>). Descriptive estimates on asking prices after the line opened; not the causal effect of the metro.
+</p>
+<p>What stands out in Table 1 is not the size of the first coefficient but the shape of the whole set. The 800–1,200 m ring has a larger coefficient than the ring next to the station. The H2 test gives a difference of 0.044 between the first two rings with p=0.49, so there is no evidence of decay within walking range. The continuous model M1d on the sample within 5 km gives a log-distance elasticity of −0.059 (standard error 0.031; p=0.218 by wild cluster bootstrap, since there are only 13 clusters at the 5 km cell level). In 250 m bins, the coefficient moves between 0.135 and 0.210 all the way to 1,500 m and only then falls to 0.076 in the 1,500–2,000 m bin. The price curve is therefore flat within walking range and changes slope only at the edge of the corridor. This is what the polycentric model predicts: a continuous upper envelope, not concentric rings around the station. It is also why H2 is not supported and why the ring coefficients cannot be read as a distance-decay function.</p>
+<figure class="photo">
+<img src="assets/photo/traffic.jpg" alt="Motorbike traffic in Ho Chi Minh City." loading="lazy">
+<figcaption>
+Photo 3. Motorbike traffic in Ho Chi Minh City.<span class="src-note">Source: M M from Switzerland, CC BY-SA 2.0, <a href="https://commons.wikimedia.org/wiki/File:Vietnam_(3998449040).jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span>
+</figcaption>
+</figure>
+<figure class="pf">
+<img src="assets/fig/fig_en_polycentric.png?v=1209" alt="Median asking price per m² (hexagons with at least 5 listings) and the five growth poles of the 100-year plan." loading="lazy">
+<figcaption>
+<b>Figure 3.</b> Median asking price per m² (hexagons with at least 5 listings) and the five growth poles of the 100-year plan.
+</figcaption>
+</figure>
+<p>Why is the surface flat? Two competing explanations are available. The first is behavioural: if residents reach the station mainly by motorbike, 300 m and 1,300 m differ by only a few minutes, and a flat price surface makes sense. The second is locational: stations were placed where land was already more expensive within the cell. The cross-sectional design cannot separate the two. Both, however, lead to the same reading: the coefficient of 0.162 is a conditional difference within the sample, not the percentage effect of the Metro.</p>
+<p>Actual access geometry allows a cleaner check. When Euclidean distance is replaced by walking time to the 35 entrances of the 14 stations on the OpenStreetMap network, the elasticity of asking price with respect to walking minutes is −0.254 (95% confidence interval [−0.303, −0.205]). Asking prices are thus 16.1% lower when walking time doubles, compared with 10.0% when distance is measured as a straight line (β=−0.152) and 15.6% when measured in kilometres of path (β=−0.245). Fit improves markedly, with AIC falling by 310 points relative to the Euclidean model. Straight-line distance therefore misstates real accessibility, and the direction of the error matches evidence from Singapore, where using straight-line distance reduces the estimated effect from 10.6% to 7.9% (<a href="#en-ref-Diao2017">Diao et al. 2017</a>).</p>
+<p>The geometric consequence is larger than the consequence for the coefficient. The 10-minute walking catchment from station entrances covers only 13.4 km², about 38% of the 35.1 km² of the 1,000 m circle. The difference is land that lies inside the circle but requires a detour around canals, expressways or fences to reach the station, and the market prices that land markedly lower. Listings within 1,000 m but outside the walking catchment are priced 0.290 log points lower than listings inside it (95% confidence interval [−0.449, −0.131]), or 0.190 lower with p=0.0025 when the sample is restricted to 2 km. A circular boundary therefore does not describe the area from which residents can actually reach the station.</p>
+<figure class="pf">
+<img src="assets/fig/fig_en_tod_zones.png?v=1209" alt="Land inside the 1,000 m limit by line status (upper bound; approved boundaries follow city blocks)." loading="lazy">
+<figcaption>
+<b>Figure 4.</b> Land inside the 1,000 m limit by line status (upper bound; approved boundaries follow city blocks).
+</figcaption>
+</figure>
+<h2 id="en-robustness-and-spatial-inference">Robustness and spatial inference</h2>
+<p>The natural next question is how durable these patterns are. The short answer is that the positive sign holds across almost every change of sample, source and clustering level, but the magnitude does not. On the independent Chợ Tốt source, after dropping shared coordinates, the ≤500 m ring coefficient is 0.101 with p=0.023 on 5,681 listings, about half the GuLand level. Dropping placeholder listing IDs and income-generating properties gives 0.160, and switching to 1 km cells gives 0.147 with p=0.011. Trimming 1% of prices in both tails reduces the coefficient to 0.069 with p=0.31, so most of the differential lies in high-priced listings. All 60 specifications of the ≤500 m ring are positive, with magnitude tracking the degree of location control: 0.36 to 0.37 with no fixed effects or only 5 km cells, 0.12 with 2 km cells and 0.09 with 1 km cells. Dropping each station in turn leaves the coefficient between 0.07 and 0.22, so no single station drives the result. A placebo test shifting stations 3 km north and south gives coefficients of −0.152 and −0.154, and +0.011 to the east, while the true ring stays positive when entered jointly.</p>
+<p>The largest source of uncertainty is the clustering level. With Conley standard errors truncated at 1 km and 2 km, the coefficient of 0.162 has standard errors of 0.098 and 0.097, which raises p to about 0.09–0.10. Clustering by 2 km cell gives a similar result, whereas 5 km cell clusters give a standard error of 0.037. When the four rings are corrected jointly by Romano–Wolf stepdown over 63 clusters at the 5 km cell level, all four remain significant with p from below 0.001 to 0.024, and the interaction with land keeps p below 0.02 in all four rings. Correction for multiple comparisons therefore does not remove the result. What removes it is the assumption about how far spatial correlation reaches. The minimum detectable effect shows the scale of the problem. With a standard error of 0.037, the sample can detect a difference of 10.9% at the 5% level with 80% power. With a standard error of 0.097, that threshold rises to 31.1%, far above the observed coefficient. In the second case the data cannot tell a premium of about 17.6% from no premium at all. That is a limit of the sample, not evidence of a zero effect.</p>
+<p>Propensity-score matching approaches the same question by a different route. Comparing 205 listings within 500 m with 8,483 listings 1.5–5 km from a station, the ATT is 0.204 log points (standard error 0.118; p=0.087), equivalent to 22.6%. AIPW gives 0.196 with p=0.026. Matching reduces the largest standardised mean difference from 0.433 to 0.121. The 10-minute walking catchment gives an ATT of 0.276, or 31.8% with p=0.028, higher than the 1,000 m zone (0.169), consistent with the premium concentrating where walking access is good. Two checks, however, pull the result back towards a between-area difference. Forcing exact matching within 2 km cells shrinks the ATT to 0.022 with p=0.901. The 2,000–2,500 m ring, outside the TOD zone, still yields 0.186 with p=0.032. The random station-shift placebo of 2.5–4.5 km, repeated 200 times, gives a mean placebo ATT of 0.028, and only 8% of draws exceed the absolute value of the true ATT. An E-value of 2.45 and Rosenbaum bounds show that an unobserved variable shifting the odds of treatment by about 1.5 would be enough to remove significance. Matching thus confirms a difference relative to similar listings farther away, and confirms at the same time that most of that difference is a corridor difference.</p>
+<p>The spatial models leave the sign unchanged but change how the coefficients should be read. OLS residuals are spatially autocorrelated, with Moran’s <span class="math inline">\(I\)</span>=0.301. Lagrange multiplier tests show that the dependence lies mainly in the errors rather than in the lagged dependent variable (robust LM error 228 versus robust LM lag 91), that is, in omitted location factors. The total effect of the within-800 m indicator is 0.200 in SAR and 0.251 in SDM. SDM splits this into a direct effect of −0.095 and an indirect effect of +0.346, so only the total effect is interpretable, and the indirect effect has a wide confidence interval. Aggregated to 274 former administrative units, SDM with a Queen matrix gives a total effect of median log distance of −0.357 (95% confidence interval [−0.460, −0.246]), and the kNN-5 matrix gives −0.425; the indirect part is insignificant in both. The administrative-unit gradient is larger than the listing-level gradient within 2 km cells because administrative units also contain between-area differences. The spatial results therefore reinforce the conclusion that most of the gradient is a difference between areas. Machine learning paints a similar picture. Random forests and gradient boosting fit out of sample better than the hedonic model (<span class="math inline">\(R^2\)</span>=0.846 versus 0.800), so functional form is not the main weakness. With flexible location controls, the SHAP contribution of the ≤500 m ring is 0.171, close to the hedonic coefficient and flat across the first three rings.</p>
+<h2 id="en-absorption-structure-property-type-stations-and-rents">Absorption structure: property type, stations and rents</h2>
+<p>Having established that a premium exists and that it is flat, the next question is who holds it. There are three findings, and they are also the most statistically significant in the paper: the premium around stations concentrates in land, differs sharply across stations, and also appears in the rental market. All three point to one mechanism: accessibility value is absorbed into the convertible land component, not into the built structure.</p>
+<p>Start with property type. Land within 500 m of a station has an asking price per square metre 0.291 log points higher than land more than 2 km away in the same cell (about +33.8%; p&lt;0.001). Houses in the same ring are only 0.023 higher (+2.3%; p=0.72), and the only significant ring for houses is 800–1,200 m with 0.134. There are only 67 land listings within 500 m, so the confidence interval is wide. Even so, the ordering of land before houses matches the theoretical prediction in Section <a href="#en-sec:khung">2</a>. Land is the residual of the price chain and receives the premium first, whereas in built houses the structure value does not vary with distance and so dilutes the premium (<a href="#en-ref-Suzuki2015">Suzuki et al. 2015</a>). Apartments cannot be estimated separately because there are only 3 within 800 m.</p>
+<figure class="pf">
+<img src="assets/fig/web_stations.png?v=1209" alt="Premium within 800 m by nearest station (stations with at least 20 listings)." loading="lazy">
+<figcaption>
+<b>Figure 5.</b> Premium within 800 m by nearest station (stations with at least 20 listings).
+</figcaption>
+</figure>
+<p>Differences across stations are much larger than the line-wide average. The hypothesis that all stations share the same coefficient is rejected with χ²=954 and p&lt;0.001. Large positive coefficients appear at eastern stations with convertible land: Thủ Đức +0.407 (66 listings), An Phú +0.357 (26 listings) and Thảo Điền +0.185 (p=0.074). Coefficients are flat or negative in the saturated central core, as at Bến Thành −0.108, Văn Thánh −0.095, Phước Long −0.172 and Bình Thái −0.181. Five stations with fewer than 20 listings cannot be estimated. The story behind these numbers is intuitive. At inner-city stations, accessibility was already high, so the ring next to the station is no more expensive than the rest of the cell. At converting peripheral stations, the station opens a new location within the area. This is why a single collection rate cannot be applied to the whole line. It is also why station-level estimates should be read only as suggestive: each rests on a few dozen listings and is not corrected for multiple comparisons.</p>
+<figure class="pf">
+<img src="assets/fig/fig_en_map_station_premia.png?v=1209" alt="Station premia on the map (14 stations): green = positive (p < 0.10), red = negative, grey = not significant." loading="lazy">
+<figcaption>
+<b>Figure 6.</b> Station premia on the map (14 stations): green = positive (p &lt; 0.10), red = negative, grey = not significant.
+</figcaption>
+</figure>
+<p>The rental market provides a check independent of sale prices, because tenants pay for short-term use, not for expected appreciation. Within 500 m, asking rents are 13% higher for apartments (β=0.120; p=0.041) and 23% higher for houses (β=0.208; p=0.002) than for properties beyond 2 km in the same cell. For apartments, the coefficient decays to 0.019 in the 1,200–2,000 m ring, so rents show a distance gradient that sale prices do not. The two samples differ in source and property type, so only their shapes can be compared. But a rent premium with the same positive sign and the same order of magnitude as the sale-price premium indicates that the differential is not merely a product of speculative expectations.</p>
+<p>Legal boundaries offer another angle, and here the result is that there is no price jump at the conventional radii. At the nominal 1,000 m boundary, the bias-corrected coefficient is −0.117 with a robust confidence interval of [−0.332, 0.099] and p=0.289 on 672 effective observations. The result holds when a 25 m band around the boundary is dropped and when the polynomial, kernel or cluster level is changed. At 800 m, the coefficient is −0.208 with p=0.032 but is not robust: placebo cut-offs at 700 m and 900 m give +0.369 and +0.512, dropping a 100 m band reverses the sign, and each side has only 7 to 8 clusters at the 5 km cell level. This pattern shows that prices vary across areas at a scale of a few hundred metres, so a jump at any threshold can easily arise from listing composition alone. The safe conclusion is that the market does not yet price a circular boundary, consistent with a flat price surface within walking range. It is worth repeating that the 1,000 m boundary here is a straight-line circle around the station centre, not an approved TOD boundary, so the result says nothing about the value of TOD-zone status.</p>
+<p>Two further analyses frame these results. First, the interaction between distance and the mixed land-use index is +0.020 with a standard error of 0.046 and p=0.67 on 406 listings within 800 m, so there is no evidence of heterogeneity by the degree of multifunctionality around stations. Second, the network-wide analysis by project stage gives a gradient of −0.153 around operating stations, −0.055 around stations under construction, −0.024 around approved stations and −0.017 around planned stations, with 5 km cell fixed effects. With 2 km cell fixed effects the coefficients shrink to −0.063, −0.035, −0.016 and −0.005, and the test of equal slopes gives p=0.19. The ordering, declining with project progress, is consistent with capitalisation that builds up over time. But dropping the control for distance to the centre makes the coefficients 2 to 2.5 times larger, so most of the gradient is the centre–periphery gradient that accompanies station location. Project stage is therefore not an exogenous treatment intensity, and only the operating-station estimates rest on sufficiently robust evidence.</p>
 <h2 id="en-timing-of-capitalisation">Timing of capitalisation</h2>
-<p>The price differential between wards near and far from stations
-existed before the line began operating and did not increase after 22
-December 2024. In the extended sample of 6,787 listings and 245 wards,
-the <span class="math inline">\(Near\times Post\)</span> coefficient is
-<span class="math inline">\(-0.065\)</span> (ward-clustered standard
-error <span class="math inline">\(0.063\)</span>; 95% confidence
-interval <span class="math inline">\([-0.188,\ 0.058]\)</span>;
-permutation <span class="math inline">\(p=0.352\)</span>). The
-pre-specified sample of 6,280 listings gives <span
-class="math inline">\(-0.081\)</span> (standard error <span
-class="math inline">\(0.082\)</span>; <span
-class="math inline">\(p=0.344\)</span>), with the same sign and order of
-magnitude, so the conclusion does not depend on extending the sample
-after seeing the estimates. The point estimate is negative, but the
-confidence interval contains both a decline and a moderate increase, so
-this test lacks the power to assert that the difference is zero; it
-shows only that there is no measurable increase after operation.</p>
-<p>The event study explains why the coefficient is zero while weakening
-a causal reading. The differentials of 2019–2022 were already at the
-post-operation level, meaning most of the difference formed during the
-announcement and construction phase. The joint test of the pre-operation
-coefficients gives <span class="math inline">\(p=0.200\)</span>, but
-when ward <span class="math inline">\(\times\)</span> platform fixed
-effects are added, <span class="math inline">\(p\)</span> falls to <span
-class="math inline">\(0.0056\)</span>, so the parallel-trends assumption
-is not assured. Each year has few listings near stations in the
-pre-period, and there is no pre-period before the line was announced, so
-trends before the expectation phase cannot be checked. SDID has the same
-sign as DiD: <span class="math inline">\(-0.043\)</span> with a placebo
-standard error of <span class="math inline">\(0.106\)</span> on the
-extended sample and <span class="math inline">\(-0.120\)</span> with a
-standard error of <span class="math inline">\(0.085\)</span> on the
-pre-specified sample; with only two to three pre-periods, the time
-weights add little information for adjusting trends. The two ways of
-constructing the control group therefore both find no additional
-operating effect.</p>
-<figure class="pf"><img src="assets/fig/web_did.png?v=1209" alt="Ward-level event study with 2019–2024 Wayback listings (reference 2023)." loading="lazy"><figcaption><b>Figure 7.</b> Ward-level event study with 2019–2024 Wayback listings (reference 2023).</figcaption></figure>
-
-<p>Reading this result requires distinguishing two statements. The
-first, that there is no measurable increase after operation, is
-supported by DiD, the event study and SDID. The second, that the Metro
-has no effect, is not supported: the design measures only the increment
-over the expectation already present, and for a line capitalised over
-years of construction, prices not jumping further when trains run is
-consistent with the theory of expectation effects. The data here cannot
-separate value formed during the announcement phase from that due to the
-station’s inherent location, so the correct conclusion is that
-capitalisation occurred before the operation date, not that
-capitalisation does not exist.</p>
-<figure class="photo"><img src="assets/photo/hanoi.jpg" alt="Hanoi Metro Line 2A train at a station." loading="lazy"><figcaption>Photo 4. Hanoi Metro Line 2A train at a station.<span class="src-note">Source: Louis Anderson, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Hanoi_Metro_train_entering_Vanh_Dai_3_station.jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
-
-<p>Hanoi provides a useful comparison because Line 2A has operated since
-late 2018, so if capitalisation exists, most of it had occurred before
-the 2025 data-collection cross-section. Without location controls, all
-four rings are positive (<span class="math inline">\(0.271\)</span> to
-<span class="math inline">\(0.180\)</span>) and decline steadily with
-distance; within the same 2 km cell, the coefficients fall to about
-<span class="math inline">\(0.02\)</span> and the six distance bins are
-jointly indistinguishable from zero with <span
-class="math inline">\(p=0.94\)</span>. With the pre-specified
-specification, the elasticity is <span
-class="math inline">\(-0.048\)</span> (<span
-class="math inline">\(p=0.002\)</span>) in Hanoi versus <span
-class="math inline">\(-0.153\)</span> in Ho Chi Minh City, corresponding
-to asking prices <span class="math inline">\(3.2\%\)</span> and <span
-class="math inline">\(10.1\%\)</span> lower as distance rises from 500 m
-to 1,000 m. The difference between the two cities is <span
-class="math inline">\(-0.106\)</span> with <span
-class="math inline">\(p=0.0006\)</span> using 5 km cell fixed effects,
-but narrows and loses significance in local comparison: <span
-class="math inline">\(-0.053\)</span> with <span
-class="math inline">\(p=0.142\)</span> at 2 km cells and <span
-class="math inline">\(-0.047\)</span> with <span
-class="math inline">\(p=0.197\)</span> in M1d. Three independent designs
-together show that the Hanoi gradient is small, disappears when compared
-within 1–2 km cells and is indistinguishable from placebo stations,
-while the Ho Chi Minh City gradient is larger but also shrinks
-substantially under local comparison. The difference between the two
-cities therefore lies at the area level, not in the local differential
-around stations. Four competing explanations cannot be separated: line
-age, unverified station coordinates, listing composition and the absence
-of a pre-period. The implication is caution about extrapolation; a large
-gradient on Line 1 is not sufficient to infer that an older, denser
-network passing through already expensive areas would yield a similar
-premium.</p>
-<h2
-id="en-quantifying-incremental-land-value-and-capture-potential">Quantifying
-incremental land value and capture potential</h2>
-<p>Assuming the entire within-cell gradient is due to the station, the
-premium around Line 1 translates into incremental land value of about
-27.4 trillion VND within the 1,000 m zone, equivalent to <span
-class="math inline">\(62.6\%\)</span> of the total investment of 43,757
-billion VND. The main scenario uses the M1d coefficient of <span
-class="math inline">\(-0.059\)</span> with a 95% confidence interval of
-<span class="math inline">\([-0.127,\ 0.009]\)</span>, a counterfactual
-at the edge of the 1,000 m zone, 50% net land, a 10% asking-price
-discount and a 30% structure share. The mean premium is <span
-class="math inline">\(3.1\%\)</span> in the union of 1,000 m rings and
-<span class="math inline">\(6.1\%\)</span> in the 10-minute walking
-catchment, giving values of 15.6 and 30.7 billion VND per hectare of net
-land. The walking catchment is 2.6 times smaller in area (1,344 ha
-versus 3,509 ha) but its total value is only about a quarter lower (20.6
-trillion VND, <span class="math inline">\(47.1\%\)</span> of total
-investment), because value density per hectare is nearly double. This is
-a direct consequence of access geometry: the premium concentrates on the
-land that is genuinely walkable to the station.</p>
-<p>Asset value is not revenue, and the gap between the two is the most
-important policy point of the calculation. Under the M1d scenario, a
-floor-area-ratio bonus at a 25% collection rate yields 6.9 trillion VND
-in the 1,000 m zone (<span class="math inline">\(15.8\%\)</span> of
-total investment) and 5.2 trillion VND in the walking catchment;
-land-use-right auctions at a 70% rate yield 19.2 and 14.4 trillion VND
-(<span class="math inline">\(43.9\%\)</span> and <span
-class="math inline">\(32.9\%\)</span>). The 1% levy under the draft
-yields only 0.27 and 0.21 trillion VND, under 1% of total investment.
-Only instruments tied to development rights generate substantial
-revenue, consistent with the premium residing in land. The uncertainty
-of the calculation is larger than the point figures: with the Webb wild
-cluster bootstrap confidence interval of the coefficient (<span
-class="math inline">\([-0.188,\ 0.046]\)</span>; only 13 clusters), the
-value of the 1,000 m zone ranges from 0 to about 94 trillion VND and
-that of the walking catchment up to 73 trillion VND, an upper bound
-twice the total investment. The data therefore do not rule out either
-end, no incremental land value or a value exceeding total
-investment.</p>
-<p>The calculation pools three different layers, and only the first has
-direct evidence. The first layer is the observed differential. The
-second is the share attributable to the Metro, and because the scenario
-sets this value to 1, the figure is only an upper bound; the
-differential existed before operation and stations are placed where land
-is already expensive, so the true share may be much lower but cannot be
-estimated from cross-sectional data. The third layer is net revenue,
-which depends on collection rates that are policy assumptions. The range
-of 0 to 61.2 reflects only the clustered standard error of the
-coefficient, not model-choice uncertainty: two additional scenarios,
-using walking time and using 5 km cell fixed effects, give 57 to 97
-trillion VND, 2.7 to 4.7 times the main scenario, but are not used as
-the headline number because they were added after seeing the results,
-because the 5 km cell coefficient still contains between-area
-differences, and because the result changes with the counterfactual
-reference point.</p>
-<p>The comparison with Hanoi shows that the premium rate is the
-comparable quantity. With the same formula, an M1d coefficient of <span
-class="math inline">\(-0.012\)</span> (Webb interval <span
-class="math inline">\([-0.051,\ 0.038]\)</span>), a union of 1,000 m
-rings around 22 stations covering 46.8 km<span
-class="math inline">\(^2\)</span> and a median asking price of 262
-million VND per square metre, the mean premium is only <span
-class="math inline">\(0.8\%\)</span> versus <span
-class="math inline">\(3.1\%\)</span> in Ho Chi Minh City. Hanoi’s
-absolute value is 31.7 trillion VND with a Webb range of 0 to 140.7
-trillion VND, of the same order as Ho Chi Minh City not because the
-premium is large but because base prices are more than three times
-higher and the zone is larger. The confidence interval contains 0, so
-this value is indistinguishable from no incremental land value and is
-not used to infer revenue. What is worth retaining from the whole
-calculation is the order of magnitude and direction: if the entire
-descriptive gradient is attributed to the Metro, the incremental land
-value in the 1,000 m zone is of the same order as half the total
-investment in Line 1, but that value sits in the hands of landowners,
-and only instruments that touch development rights can transfer a
-portion to the budget.</p>
+<p>The third question, when the premium formed, receives the clearest answer the data can give: the price difference between wards near and far from stations existed before the line opened and did not grow after 22 December 2024. In the extended sample of 6,787 listings and 245 wards, the Near×Post coefficient is −0.065 (ward-clustered standard error 0.063; 95% confidence interval [−0.188, 0.058]; permutation p=0.352). The pre-specified sample of 6,280 listings gives −0.081 (standard error 0.082; p=0.344), with the same sign and order of magnitude, so the conclusion does not depend on extending the sample after seeing the estimates. The point estimate is negative, but the confidence interval contains both a decline and a moderate increase. The test therefore lacks the power to show that the difference is zero; it shows only that there is no measurable increase after operation.</p>
+<p>The event study explains why the coefficient is zero, but it also weakens a causal reading. Differentials in 2019–2022 were already at their post-operation level, so most of the difference formed during the announcement and construction phase. The joint test of the pre-operation coefficients gives p=0.200. When ward × platform fixed effects are added, p falls to 0.0056, so parallel trends cannot be assumed. Each year has few pre-period listings near stations, and there is no period before the line was announced, so trends before the expectation phase cannot be checked. SDID has the same sign as DiD: −0.043 with a placebo standard error of 0.106 on the extended sample, and −0.120 with a standard error of 0.085 on the pre-specified sample. With only two to three pre-periods, the time weights carry little information for adjusting trends. Even so, both ways of building the control group find no additional operating effect.</p>
+<figure class="pf">
+<img src="assets/fig/web_did.png?v=1209" alt="Ward-level event study with 2019–2024 Wayback listings (reference 2023)." loading="lazy">
+<figcaption>
+<b>Figure 7.</b> Ward-level event study with 2019–2024 Wayback listings (reference 2023).
+</figcaption>
+</figure>
+<p>Reading this result requires keeping two statements apart. The first, “there is no measurable increase after operation”, is supported by DiD, the event study and SDID. The second, “the Metro has no effect”, is not supported. The design measures only the increment over expectations already priced in. For a line capitalised over years of construction, prices that do not jump further when trains start running are consistent with the theory of expectation effects. The data cannot separate value formed during the announcement phase from value due to the station’s inherent location. The correct conclusion is therefore that capitalisation happened before the operation date, not that it did not happen.</p>
+<figure class="photo">
+<img src="assets/photo/hanoi.jpg" alt="Hanoi Metro Line 2A train at a station." loading="lazy">
+<figcaption>
+Photo 4. Hanoi Metro Line 2A train at a station.<span class="src-note">Source: Louis Anderson, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Hanoi_Metro_train_entering_Vanh_Dai_3_station.jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span>
+</figcaption>
+</figure>
+<p>Hanoi is the natural comparison for the timing question. Line 2A has operated since late 2018, so if capitalisation occurred, most of it would have happened before the 2025 cross-section. Without location controls, all four rings are positive (from 0.271 to 0.180) and decline steadily with distance. Within the same 2 km cell, the coefficients fall to about 0.02, and the six distance bins are jointly indistinguishable from zero with p=0.94. Under the pre-specified specification, the elasticity is −0.048 (p=0.002) in Hanoi versus −0.153 in Ho Chi Minh City, corresponding to asking prices 3.2% and 10.1% lower as distance rises from 500 m to 1,000 m. The difference between the two cities is −0.106 with p=0.0006 using 5 km cell fixed effects, but it narrows and loses significance under local comparison: −0.053 with p=0.142 at 2 km cells and −0.047 with p=0.197 in M1d. Three independent designs show that the Hanoi gradient is small, disappears within 1–2 km cells and is indistinguishable from placebo stations. The Ho Chi Minh City gradient is larger, but it too shrinks substantially under local comparison. The difference between the two cities therefore lies at the area level, not in the local premium around stations. Four competing explanations cannot be separated: line age, unverified station coordinates, listing composition and the lack of a pre-period. The lesson is caution about extrapolation. A large gradient on Line 1 is not enough to infer that an older, denser network running through already expensive areas would show a similar premium.</p>
+<h2 id="en-quantifying-incremental-land-value-and-capture-potential">Quantifying incremental land value and capture potential</h2>
+<p>This brings us to the question that matters most to policymakers: how much money do these patterns represent? Assuming the entire within-cell gradient is due to the station, the premium around Line 1 translates into incremental land value of about 27.4 trillion VND within the 1,000 m zone, equivalent to 62.6% of the total investment of 43,757 billion VND. The main scenario uses the M1d coefficient of −0.059 with a 95% confidence interval of [−0.127, 0.009], a counterfactual at the edge of the 1,000 m zone, 50% net land, a 10% asking-price discount and a 30% structure share. The mean premium is 3.1% in the union of 1,000 m rings and 6.1% in the 10-minute walking catchment, giving values of 15.6 and 30.7 billion VND per hectare of net land. The walking catchment is 2.6 times smaller in area (1,344 ha versus 3,509 ha), but its total value is only about a quarter lower (20.6 trillion VND, 47.1% of total investment), because value per hectare is nearly double. This follows directly from access geometry: the premium concentrates on land from which the station can genuinely be reached on foot.</p>
+<p>Asset value is not revenue, however, and the gap between the two is the most important policy point of the calculation. Under the M1d scenario, a floor-area-ratio bonus at a 25% collection rate yields 6.9 trillion VND in the 1,000 m zone (15.8% of total investment) and 5.2 trillion VND in the walking catchment. Land-use-right auctions at a 70% rate yield 19.2 and 14.4 trillion VND (43.9% and 32.9%). The 1% levy under the draft yields only 0.27 and 0.21 trillion VND, under 1% of total investment. Only instruments tied to development rights generate substantial revenue, which is consistent with the premium residing in land. The uncertainty of the calculation is also larger than the point figures suggest. Using the Webb wild cluster bootstrap confidence interval of the coefficient ([−0.188, 0.046]; only 13 clusters), the value of the 1,000 m zone ranges from 0 to about 94 trillion VND and that of the walking catchment up to 73 trillion VND, an upper bound twice the total investment. The data therefore rule out neither extreme: no incremental land value at all, or a value exceeding the total investment.</p>
+<p>The calculation stacks three different layers, and only the first has direct evidence. The first layer is the observed differential. The second is the share attributable to the Metro. Because the scenario sets this share to 1, the figure is only an upper bound. The differential existed before operation and stations sit where land was already expensive, so the true share may be much lower, but it cannot be estimated from cross-sectional data. The third layer is net revenue, which depends on collection rates that are policy assumptions. The range of 0 to 61.2 trillion VND, like the wider Webb range, reflects only sampling error in the coefficient, not uncertainty from model choice. Two additional scenarios, one using walking time and one using 5 km cell fixed effects, give 57 to 97 trillion VND, 2.7 to 4.7 times the main scenario. They are not used as the headline figure for three reasons: they were added after seeing the results, the 5 km cell coefficient still contains between-area differences, and the result shifts with the counterfactual reference point.</p>
+<p>The comparison with Hanoi shows that the premium rate, not the absolute value, is the comparable quantity. Applying the same formula with an M1d coefficient of −0.012 (Webb interval [−0.051, 0.038]), a union of 1,000 m rings around 22 stations covering 46.8 km² and a median asking price of 262 million VND per square metre, the mean premium in Hanoi is only 0.8% against 3.1% in Ho Chi Minh City. Hanoi’s absolute value is 31.7 trillion VND, with a Webb range of 0 to 140.7 trillion VND. That figure is of the same order as Ho Chi Minh City’s, not because the premium is large but because base prices are more than three times higher and the zone is larger. The confidence interval contains 0, so this value is indistinguishable from no incremental land value and is not used to infer revenue.</p>
+<p>What is worth keeping from the whole calculation is its order of magnitude and direction. If the entire descriptive gradient is attributed to the Metro, the incremental land value in the 1,000 m zone is of the same order as half the total investment in Line 1. That value, however, sits in the hands of landowners, and only instruments that reach development rights can bring part of it back to the budget.</p>
 <h2 id="en-summary-by-hypothesis">Summary by hypothesis</h2>
-<p>The overall picture is consistent across designs: a positive,
-small-to-moderate differential, about <span
-class="math inline">\(0.10\)</span> to <span
-class="math inline">\(0.21\)</span> log points within 1.5 km, replicated
-in the Chợ Tốt source, in matching, in the spatial models and in SHAP
-values; no decay within walking range; present from 2019–2022 and not
-increasing after operation; sensitive to the price tail; concentrated in
-land and in the eastern stations; and absent in Hanoi when compared
-within the same cell. H1 is supported in a descriptive sense. H2 is not
-supported. H3 is not supported. H4 is supported in a descriptive sense.
-H5 has no evidence yet. H6 is supported only at operating stations; the
-expectation part is not sufficiently robust.</p>
-<figure class="pf"><img src="assets/fig/fig_en_evidence_summary.png?v=1209" alt="All estimates side by side: cross-sectional premium (A) and change after opening (B)." loading="lazy"><figcaption><b>Figure 8.</b> All estimates side by side: cross-sectional premium (A) and change after opening (B).</figcaption></figure>
-
-<p>Two layers of evidence must be separated when reading the summary
-table. The descriptive differential in the post-operation cross-section
-is durable in sign and sensitive in magnitude. The change over time in
-the differential between wards near and far from stations shows no
-increase but is not strong enough to assert zero. The differential in Ho
-Chi Minh City lies within the range recorded by international reviews,
-where effects are usually positive but vary widely by city, property
-type and timing <span class="citation"
-data-cites="Rennert2022 Mohammad2013">(<a href="#en-ref-Rennert2022"
-role="doc-biblioref">Rennert 2022</a>; <a href="#en-ref-Mohammad2013"
-role="doc-biblioref">Mohammad et al. 2013</a>)</span>; in Singapore,
-China, Bangkok and Bekasi the effects are also small or concentrated at
-a few stations <span class="citation"
-data-cites="Diao2017 ShiFu2022 Vichiensan2023 Anggara2026">(<a
-href="#en-ref-Diao2017" role="doc-biblioref">Diao et al. 2017</a>; <a
-href="#en-ref-ShiFu2022" role="doc-biblioref">Shi and Fu 2022</a>; <a
-href="#en-ref-Vichiensan2023" role="doc-biblioref">Vichiensan et al.
-2023</a>; <a href="#en-ref-Anggara2026" role="doc-biblioref">Anggara
-2026</a>)</span>. Those studies use transaction prices or have a
-pre-opening period, so their magnitudes are not directly comparable with
-the asking prices here.</p>
-<figure class="pf"><img src="assets/fig/web_prior.png?v=1209" alt="Premia near stations: published studies and this study." loading="lazy"><figcaption><b>Figure 9.</b> Premia near stations: published studies and this study.</figcaption></figure>
-
+<p>Placed side by side, the designs tell a consistent story. The differential is positive and small to moderate, about 0.10 to 0.21 log points within 1.5 km, and it recurs in the Chợ Tốt source, in matching, in the spatial models and in SHAP values. It does not decay within walking range, was already present in 2019–2022 and did not grow after operation. It is sensitive to the price tail, concentrated in land and in the eastern stations, and absent in Hanoi when compared within the same cell. Against the hypotheses: H1 is supported in a descriptive sense. H2 is not supported. H3 is not supported. H4 is supported in a descriptive sense. H5 has no evidence yet. H6 is supported only for operating stations; the expectation component is not sufficiently robust.</p>
+<figure class="pf">
+<img src="assets/fig/fig_en_evidence_summary.png?v=1209" alt="All estimates side by side: cross-sectional premium (A) and change after opening (B)." loading="lazy">
+<figcaption>
+<b>Figure 8.</b> All estimates side by side: cross-sectional premium (A) and change after opening (B).
+</figcaption>
+</figure>
+<p>Two layers of evidence must be kept apart when reading this summary. The descriptive differential in the post-operation cross-section is durable in sign but sensitive in magnitude. The change over time in the differential between wards near and far from stations shows no increase, but the test is not strong enough to establish a zero. Set against the literature, the Ho Chi Minh City differential lies within the range recorded by international reviews, where effects are usually positive but vary widely by city, property type and timing (<a href="#en-ref-Rennert2022">Rennert 2022</a>; <a href="#en-ref-Mohammad2013">Mohammad et al. 2013</a>). In Singapore, China, Bangkok and Bekasi, effects are also small or concentrated at a few stations (<a href="#en-ref-Diao2017">Diao et al. 2017</a>; <a href="#en-ref-ShiFu2022">Shi and Fu 2022</a>; <a href="#en-ref-Vichiensan2023">Vichiensan et al. 2023</a>; <a href="#en-ref-Anggara2026">Anggara 2026</a>). Those studies use transaction prices or have a pre-opening period, so their magnitudes cannot be compared directly with the asking prices here.</p>
+<figure class="pf">
+<img src="assets/fig/web_prior.png?v=1209" alt="Premia near stations: published studies and this study." loading="lazy">
+<figcaption>
+<b>Figure 9.</b> Premia near stations: published studies and this study.
+</figcaption>
+</figure>
 <h1 id="en-sec:thao_luan">Policy discussion and conclusion</h1>
-<figure class="photo"><img src="assets/photo/skyline.jpg" alt="Ho Chi Minh City skyline at blue hour." loading="lazy"><figcaption>Photo 5. Ho Chi Minh City skyline at blue hour.<span class="src-note">Source: Radek Kucharski, CC BY 2.0, <a href="https://commons.wikimedia.org/wiki/File:Saigon_at_Blue_Hour.jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span></figcaption></figure>
-
-<h2 id="en-reading-the-four-patterns-through-the-mechanism">Reading the
-four patterns through the mechanism</h2>
-<p>The four patterns in Section <a href="#en-sec:ket_qua"
-data-reference-type="ref" data-reference="sec:ket_qua">4</a> are not
-four separate results but four faces of one mechanism. The slope of the
-premium in distance equals the slope of the cost of reaching the
-station, so a gradient that is flat over 1.5 km means that this cost is
-nearly constant within that range. This is hard to reconcile with
-pedestrians, whose access cost rises roughly linearly with distance, and
-easier to reconcile with motorcycles and ride-hailing. The data do not
-measure access mode, so this is a hypothesis, but indirect evidence is
-that listings within 1,000 m but outside the walking catchment are
-priced <span class="math inline">\(0.290\)</span> log points lower. If
-the market did not price the station, that gap should not appear. What
-is flat is the cost of motorised access, not the value of access.</p>
-<p>The second pattern, a premium concentrated in land, matches the
-implication <span class="math inline">\(1/a&gt;1\)</span> of the
-closed-form model. Land rent is the residual of the house price after
-construction costs, so an access shock enters land first and more
-strongly. The value attached to the Metro is therefore mainly unused
-development rights, not the value of the houses that now stand there.
-The policy implication follows directly: an instrument that taxes
-existing house prices will miss most of the intended base, and an
-instrument that targets new development rights reaches that value.</p>
-<p>The third pattern, heterogeneity across stations, reflects position
-on the polycentric bid-rent envelope. In the central core, accessibility
-is already high and land is largely developed, so a new station barely
-shifts the price surface. Along the eastern corridor, the line
-connecting the core to the innovation pole and still holding convertible
-land, large positive premia appear. This reading is consistent with
-evidence on the role of convertible land in capitalising infrastructure
-<span class="citation" data-cites="Medda2012 Suzuki2015">(<a
-href="#en-ref-Medda2012" role="doc-biblioref">Medda 2012</a>; <a
-href="#en-ref-Suzuki2015" role="doc-biblioref">Suzuki et al.
-2015</a>)</span>.</p>
-<p>The fourth pattern, a premium that predates operation, is consistent
-with capitalised expectations <span class="citation"
-data-cites="Diao2017 KeelerStephens2023">(<a href="#en-ref-Diao2017"
-role="doc-biblioref">Diao et al. 2017</a>; <a
-href="#en-ref-KeelerStephens2023" role="doc-biblioref">Keeler and
-Stephens 2023</a>)</span> but equally with pre-existing locational
-advantage, and cross-sectional data cannot separate the two. If the
-expectations reading is correct, the timing implication is clear: the
-capture instrument must be fixed before or together with the investment
-decision, because once trains run most of the value is already in
-landowners’ hands.</p>
-<h2 id="en-four-implications-for-tod-design-and-land-value-capture">Four
-implications for TOD design and land value capture</h2>
-<p>The first implication concerns boundary geometry. The 1,000 m maximum
-boundary in Resolution 56/2026/NQ-HĐND is closer to the measured zone of
-influence than the 500 m and 800 m norms, but the issue is not the
-radius. The premium in the 1,000–1,500 m ring is <span
-class="math inline">\(0.163\)</span>, similar to the inner rings, so the
-1,000 m line cuts across a flat price surface rather than a kink. The
-1,000 m zone around the 14 stations covers 35.1 km<span
-class="math inline">\(^2\)</span>, and the outer 1,000–1,500 m ring adds
-about 25 km<span class="math inline">\(^2\)</span>, so nearly 40% of the
-area with the same premium lies outside the area subject to capture.
-This is a horizontal-equity problem and also a legal risk when two
-adjacent parcels bear very different obligations. Hanoi has partly
-addressed this by dividing TOD zones into core, main and extended tiers
-<span class="citation" data-cites="HDNDHN71_2025">(<a
-href="#en-ref-HDNDHN71_2025" role="doc-biblioref">Hội đồng nhân dân
-Thành phố Hà Nội 2025</a>)</span>. What is still missing is to attach a
-declining contribution rate to each tier, so that the obligation does
-not drop from its maximum to zero at a single line.</p>
-<p>The second implication concerns how the boundary is measured. The
-10-minute walking catchment covers 13.4 km<span
-class="math inline">\(^2\)</span>, equal to <span
-class="math inline">\(38\%\)</span> of the 1,000 m circle, and the
-premium has a clearly negative market price outside it. Resolution
-56/2026/NQ-HĐND does not say whether 1,000 m is measured as the crow
-flies or along the road network. Drawing the boundary on the walking
-network is worth considering, because it both matches the measured
-premium and excludes parcels whose residents must detour around a canal
-or an expressway to reach the station. The technical cost is modest:
-OpenStreetMap data and a local routing engine suffice to build
-isochrones for each station entrance, as measured in this paper.</p>
-<p>The third implication concerns the capture base. Because the premium
-sits in land, instruments should capture at the point of conversion: a
-surcharge on the increment, auctions of development rights, and land
-readjustment. This is precisely the direction of Resolution
-188/2025/QH15 and the 2024 Land Law. The calculation in Section <a
-href="#en-sec:ket_qua" data-reference-type="ref"
-data-reference="sec:ket_qua">4</a> shows that the gap between
-instruments is an order of magnitude, not a few percentage points:
-auctions at a 70% rate yield VND 19.2 trillion, floor-area-ratio bonuses
-at a 25% rate yield VND 6.9 trillion, while a 1% levy yields only VND
-0.27 trillion. A density cap works in the opposite direction, because it
-blocks the channel from land rent to floor area and destroys the very
-value that could be captured. The up-to-1.5-fold increase in the maximum
-floor-area ratio in Resolution 56/2026 is therefore both an incentive
-and a condition for the capture mechanism to have a base.</p>
-<p>The fourth implication concerns timing and distribution. If value is
-capitalised from the time the line is approved and under construction,
-TOD zones approved after the opening date can capture only what remains.
-This is a conditional proposal, untested for Line 1; it rests on two
-observations: ward-level premia already existed in 2019–2022, and the
-gradient around not-yet-operating stations is smaller than around
-operating stations but no longer differs once compared locally. With a
-10-line network planned through 2045 <span class="citation"
-data-cites="HDND2024QuyHoach">(<a href="#en-ref-HDND2024QuyHoach"
-role="doc-biblioref">Văn Minh 2024</a>)</span>, TOD boundaries,
-floor-area-ratio rules and contribution mechanisms should be fixed
-before or together with the investment decision. On distribution, asking
-rents within 500 m are about <span class="math inline">\(13\%\)</span>
-higher for apartments and <span class="math inline">\(23\%\)</span>
-higher for houses. If the sale-price premium accrues to landowners, the
-rent premium is the cost tenants pay for the same access. TOD without
-housing conditions can therefore shift the benefits of the Metro from
-commuters to landowners <span class="citation"
-data-cites="Renne2016 Dong2017">(<a href="#en-ref-Renne2016"
-role="doc-biblioref">Renne et al. 2016</a>; <a href="#en-ref-Dong2017"
-role="doc-biblioref">Dong 2017</a>)</span>. Density bonuses should be
-tied to a share of affordable housing <span class="citation"
-data-cites="Fainstein2010 Poerbo2020">(<a href="#en-ref-Fainstein2010"
-role="doc-biblioref">Fainstein 2010</a>; <a href="#en-ref-Poerbo2020"
-role="doc-biblioref">Poerbo 2020</a>)</span>, and attached at the level
-of individual project permits, because within 1,000 m of the 14 stations
-there are 80 primary-market projects belonging to more than 200
-developer groups.</p>
-<h2
-id="en-revenue-expectations-must-be-proportionate-to-the-scale-of-capitalisation">Revenue
-expectations must be proportionate to the scale of capitalisation</h2>
-<p>The share of investment cost recovered equals <span
-class="math inline">\(\theta\tau\kappa\)</span>, where <span
-class="math inline">\(\theta\)</span> is the price premium within the
-zone of influence, <span class="math inline">\(\tau\)</span> is the
-share of the increment captured, and <span
-class="math inline">\(\kappa\)</span> is the ratio of the capturable
-value base to total investment. The seven-line plan assigns 19.4% of
-capital to TOD revenue <span class="citation"
-data-cites="NguyenThanhThu2026Metro4">(<a
-href="#en-ref-NguyenThanhThu2026Metro4" role="doc-biblioref">Nguyễn Xuân
-Thành and Nguyễn Xuân Thu 2026</a>)</span>. With <span
-class="math inline">\(\tau=30\%\)</span>, that target requires <span
-class="math inline">\(\kappa\approx3.7\)</span> if the assumed premium
-is <span class="math inline">\(17.6\%\)</span>, or <span
-class="math inline">\(\kappa\approx9.1\)</span> if the premium is <span
-class="math inline">\(7.1\%\)</span>, the level remaining after trimming
-the price tails. In short, the capturable land value must be four to
-nine times total investment. The cadastre currently has no data with
-which to verify that figure. International experience suggests that
-land-based revenue usually supplements rather than replaces primary
-funding <span class="citation"
-data-cites="YoshinoPagliccia2026 AlbalateBel_HSRSpain">(<a
-href="#en-ref-YoshinoPagliccia2026" role="doc-biblioref">Yoshino et al.
-2026</a>; <a href="#en-ref-AlbalateBel_HSRSpain"
-role="doc-biblioref">Asian Development Bank et al. 2024</a>)</span>. In
-the other direction, the 2025 Railway Law allows up to 100% of TOD land
-revenue to be retained <span class="citation"
-data-cites="TCXD2025TOD">(<a href="#en-ref-TCXD2025TOD"
-role="doc-biblioref">Tạp chí Xây dựng 2025</a>)</span>, a strong
-incentive to set high targets. For this reason, targets should be
-anchored to the measured scale of capitalisation rather than to funding
-needs, and recurrent revenues should be preferred because they are more
-durable than one-off auction proceeds <span class="citation"
-data-cites="Huynh2012">(<a href="#en-ref-Huynh2012"
-role="doc-biblioref">Huynh 2012</a>)</span>.</p>
+<figure class="photo">
+<img src="assets/photo/skyline.jpg" alt="Ho Chi Minh City skyline at blue hour." loading="lazy">
+<figcaption>
+Photo 5. Ho Chi Minh City skyline at blue hour.<span class="src-note">Source: Radek Kucharski, CC BY 2.0, <a href="https://commons.wikimedia.org/wiki/File:Saigon_at_Blue_Hour.jpg" target="_blank" rel="noopener">via Wikimedia Commons</a>.</span>
+</figcaption>
+</figure>
+<p>The results answer where the value sits and when it appears. This section turns to the question a city government actually has to answer: given what is now known, how should the boundary, the capture base and the timing of capture be designed? Before drawing implications, it helps to reread the results through the mechanism, because a policy implication is only as credible as the mechanism behind it.</p>
+<h2 id="en-reading-the-four-patterns-through-the-mechanism">Reading the four patterns through the mechanism</h2>
+<p>The four patterns in Section <a href="#en-sec:ket_qua">4</a> are not four separate results but four faces of one mechanism. The first is the flat gradient. The slope of the premium over distance equals the slope of the cost of reaching the station, so a gradient that stays flat over 1.5 km means that this cost hardly changes within that range. That is hard to reconcile with pedestrians, whose access cost rises roughly in proportion to distance, and much easier to reconcile with motorbikes and ride-hailing. The data do not record access mode, so this remains a hypothesis. The indirect evidence is that listings within 1,000 m but outside the walking catchment are priced 0.290 log points lower. If the market did not price the station, that gap would have no reason to appear. What is flat is the cost of motorised access, not the value of access.</p>
+<p>The second pattern, a premium concentrated in land, matches the implication <span class="math inline">\(1/a&gt;1\)</span> of the closed-form model. Land rent is what remains of the house price after construction costs, so an access shock reaches land first and more strongly. The value attached to the Metro is therefore mainly unused development rights, not the value of the houses that stand there today. The policy implication follows directly. An instrument that taxes existing house prices will miss most of the intended base; only an instrument that targets new development rights reaches that value.</p>
+<p>The third pattern, heterogeneity across stations, reflects where each station sits on the polycentric envelope. In the central core, accessibility was already high and land is largely built out, so a new station barely shifts the price surface. Along the eastern corridor, the line links the core to the innovation pole and passes through areas that still hold convertible land, and this is exactly where large positive premia appear. This reading is consistent with evidence on the role of convertible land in the capitalisation of infrastructure (<a href="#en-ref-Medda2012">Medda 2012</a>; <a href="#en-ref-Suzuki2015">Suzuki et al. 2015</a>).</p>
+<p>The fourth pattern, a premium that predates operation, is consistent with capitalised expectations (<a href="#en-ref-Diao2017">Diao et al. 2017</a>; <a href="#en-ref-KeelerStephens2023">Keeler and Stephens 2023</a>). It is equally consistent with a pre-existing locational advantage, and cross-sectional data cannot separate the two. If the expectations reading is correct, the implication for timing is clear: the capture instrument must be fixed before or together with the investment decision, because once trains are running most of the value is already in landowners’ hands.</p>
+<h2 id="en-four-implications-for-tod-design-and-land-value-capture">Four implications for TOD design and land value capture</h2>
+<p>The four patterns lead to four implications, concerning in turn the geometry of the boundary, how it is measured, the capture base, and timing and distribution.</p>
+<p>The first implication concerns boundary geometry. The 1,000 m maximum boundary in Resolution 56/2026/NQ-HĐND is closer to the measured zone of influence than the 500 m and 800 m norms, but the real issue is not the radius. The premium in the 1,000–1,500 m ring is 0.163, similar to the inner rings, so the 1,000 m line cuts across a flat price surface rather than along a kink. The 1,000 m zone around the 14 stations covers 35.1 km², and the 1,000–1,500 m ring outside it adds about 25 km². Nearly 40% of the area carrying the same premium therefore lies outside the area subject to capture. This is a horizontal-equity problem, and also a legal risk when two adjacent parcels face very different obligations. Hanoi has partly addressed it by dividing TOD zones into core, main and extended tiers (<a href="#en-ref-HDNDHN71_2025">Hội đồng nhân dân Thành phố Hà Nội 2025</a>). What is still missing is a declining contribution rate attached to each tier, so that the obligation does not drop from its maximum to zero at a single line.</p>
+<p>The second implication concerns how the boundary is measured. The 10-minute walking catchment covers 13.4 km², equal to 38% of the 1,000 m circle, and the land between the two carries a clearly lower market price. Resolution 56/2026/NQ-HĐND does not say whether 1,000 m is measured as the crow flies or along the road network. Drawing the boundary on the walking network deserves consideration. It matches the measured premium, and it excludes parcels whose residents must detour around a canal or an expressway to reach the station. The technical cost is modest: OpenStreetMap data and a local routing engine are enough to build isochrones for each station entrance, as this paper does.</p>
+<p>The third implication concerns the capture base. Because the premium sits in land, instruments should act at the point of conversion, through charges on additional floor area, auctions of development rights or land readjustment. This is precisely the direction of Resolution 188/2025/QH15 and the 2024 Land Law. The calculation in Section <a href="#en-sec:ket_qua">4</a> shows that the gap between instruments is an order of magnitude, not a few percentage points. Auctions at a 70% rate yield VND 19.2 trillion, floor-area-ratio bonuses at a 25% rate yield VND 6.9 trillion, and a 1% levy yields only VND 0.27 trillion. A density cap, by contrast, works against capture, because it blocks the channel from land rent to floor area and destroys the very value that could be captured. The increase of up to 1.5 times in the maximum floor-area ratio under Resolution 56/2026 is therefore both an incentive and a condition for the capture mechanism to have a base.</p>
+<p>The fourth implication concerns timing and distribution. If value is capitalised from the time a line is approved and built, TOD zones approved after the opening date can capture only what remains. This is a conditional proposal, not yet tested for Line 1. It rests on two observations: ward-level premia already existed in 2019–2022, and the gradient around not-yet-operating stations is smaller than around operating stations but no longer differs once compared locally. With a 10-line network planned through 2045 (<a href="#en-ref-HDND2024QuyHoach">Văn Minh 2024</a>), TOD boundaries, floor-area-ratio rules and contribution mechanisms should be fixed before or together with the investment decision. On distribution, asking rents within 500 m are about 13% higher for apartments and 23% higher for houses. If the sale-price premium accrues to landowners, the rent premium is what tenants pay for the same access. TOD without housing conditions can therefore shift the benefits of the Metro from commuters to landowners (<a href="#en-ref-Renne2016">Renne et al. 2016</a>; <a href="#en-ref-Dong2017">Dong 2017</a>). Density bonuses should be tied to a share of affordable housing (<a href="#en-ref-Fainstein2010">Fainstein 2010</a>; <a href="#en-ref-Poerbo2020">Poerbo 2020</a>), and attached at the level of individual project permits, because within 1,000 m of the 14 stations there are 80 primary-market projects belonging to more than 200 developer groups.</p>
+<h2 id="en-revenue-expectations-must-be-proportionate-to-the-scale-of-capitalisation">Revenue expectations must be proportionate to the scale of capitalisation</h2>
+<p>The implications above concern how to capture. The remaining question is how much to expect. The share of investment cost that can be recovered equals <span class="math inline">\(\theta\tau\kappa\)</span>, where <span class="math inline">\(\theta\)</span> is the price premium within the zone of influence, <span class="math inline">\(\tau\)</span> is the share of the increment captured, and <span class="math inline">\(\kappa\)</span> is the ratio of the capturable value base to total investment. The seven-line plan assigns 19.4% of capital to TOD revenue (<a href="#en-ref-NguyenThanhThu2026Metro4">Nguyễn Xuân Thành and Nguyễn Xuân Thu 2026</a>). With <span class="math inline">\(\tau=30\%\)</span>, that target requires <span class="math inline">\(\kappa\approx 3.7\)</span> if the assumed premium is 17.6%, or <span class="math inline">\(\kappa\approx 9.1\)</span> if the premium is 7.1%, the level that remains after trimming the price tails. Put simply, the capturable land value would have to be four to nine times total investment. Cadastral data to verify that do not yet exist.</p>
+<p>International experience suggests that land-based revenue usually supplements rather than replaces primary funding (<a href="#en-ref-YoshinoPagliccia2026">Yoshino et al. 2026</a>; <a href="#en-ref-AlbalateBel_HSRSpain">Asian Development Bank et al. 2024</a>). Meanwhile, the 2025 Railway Law allows localities to retain up to 100% of TOD land revenue (<a href="#en-ref-TCXD2025TOD">Tạp chí Xây dựng 2025</a>), which creates a strong incentive to set high targets. For this reason, revenue targets should be anchored to the measured scale of capitalisation rather than to funding needs. Recurrent revenues should also be preferred, because they are more durable than one-off auction proceeds (<a href="#en-ref-Huynh2012">Huynh 2012</a>).</p>
 <h2 id="en-limitations">Limitations</h2>
-<p>The largest limitation lies in the design, not in the precision of
-the coefficients. Most results are asking-price differentials in a
-single post-opening cross-section, so they cannot separate the value
-created by the Metro from the siting of stations where land was already
-valuable. This is the most serious limitation for any causal reading,
-and no test in the available data remedies it. The only design with a
-time dimension, the ward-level DiD, does not overcome it either: the
-pre-period already falls within the announcement and construction
-phases, pre-trends are not flat once ward <span
-class="math inline">\(\times\)</span> platform fixed effects are added,
-and each year has only a few dozen listings in wards near stations.</p>
-<p>The second group of limitations affects the reliability of the
-figures more than the direction of the conclusions. Prices are asking
-prices, not transaction prices, so every coefficient is subject to
-bargaining bias. The sample has only 563 listings within 800 m and
-almost no apartments, so analysis by station and by property type has
-wide errors. The ring coefficients are sensitive to price tails and to
-the clustering level, and the confidence interval of the continuous
-coefficient, with 13 clusters of 5 km cells, contains 0. Station
-coordinates outside Line 1 have not been verified. The capture
-calculation sets the share attributable to the Metro at 1 and relies on
-parameters without sources, namely the asking-price discount, the
-structure share, the net land ratio and the capture rate; it therefore
-indicates the size of the opportunity but is not sufficient to prepare a
-revenue budget.</p>
-<h2 id="en-future-research-and-conclusion">Future research and
-conclusion</h2>
-<p>Four directions follow directly from these limitations. First, once
-the Line 1 TOD boundary is approved, a difference-in-discontinuities
-design at 1,000 m on repeated prices of the same listings around the
-approval date will estimate the value of TOD legal status, precisely the
-quantity the capture mechanism needs. Second, transaction prices with
-coordinates and pre-opening data for Line 2, currently under
-construction, allow event studies around the announcement,
-groundbreaking and opening dates, in place of a pre-period already
-contaminated by expectations as on Line 1. Third, verifying station
-coordinates and planning layers from official sources, together with
-dated listings for Hanoi, will allow DiD to be run in both cities under
-the same specification. Fourth, measuring access mode to the station
-directly and using travel times that account for congestion will test
-the hypothesis that the flat gradient reflects motorised access rather
-than the market not pricing the station.</p>
-<p>The conclusion of the paper can be put in three sentences. Asking
-prices around Metro Line 1 are conditionally higher near stations, but
-the premium is flat within the corridor, concentrated in land,
-heterogeneous across stations, and already formed before the opening
-date. These three features point to one mechanism: access value is
-absorbed into the development rights of convertible land along the
-corridor, and the market has priced infrastructure expectations since
-the construction phase. The policy implication is that TOD boundaries
-should follow the walking network, be differentiated by station group,
-capture value through development rights, and be fixed before the
-investment decision, together with affordable-housing conditions to
-protect tenants. The strength of the evidence allows statements about
-where and when value appears, but not about the share of value created
-by the rail line alone.</p>
+<p>The largest limitation of the study lies in its design, not in the precision of its coefficients. Most results are asking-price differentials in a single post-opening cross-section, so they cannot separate the value created by the Metro from the siting of stations where land was already valuable. This is the most serious limitation for any causal reading, and no test available in the data can remedy it. The only design with a time dimension, the ward-level DiD, does not overcome it either. Its pre-period already falls within the announcement and construction phases, pre-trends are not flat once ward × platform fixed effects are added, and each year has only a few dozen listings in wards near stations.</p>
+<p>The second group of limitations affects the reliability of the figures more than the direction of the conclusions. Prices are asking prices, not transaction prices, so every coefficient carries bargaining bias. The sample has only 563 listings within 800 m and almost no apartments, so analyses by station and by property type have wide errors. Ring coefficients are sensitive to price tails and to the clustering level, and the confidence interval of the continuous coefficient, with 13 clusters of 5 km cells, contains zero. Station coordinates outside Line 1 have not been verified. The capture calculation sets the share attributable to the Metro at 1 and relies on unsourced parameters, namely the asking-price discount, the structure share, the net-land ratio and the collection rates. It therefore shows the size of the opportunity, but it is not sufficient to prepare a revenue budget.</p>
+<h2 id="en-future-research-and-conclusion">Future research and conclusion</h2>
+<p>Four directions for future research address these limitations directly. First, once the Line 1 TOD boundary is approved, a difference-in-discontinuities design at 1,000 m, using repeated prices of the same listings around the approval date, will estimate the value of TOD legal status, precisely the quantity a capture mechanism needs. Second, geocoded transaction prices and pre-opening data for Line 2, now under construction, will allow event studies around announcement, groundbreaking and opening, in place of a pre-period already contaminated by expectations as on Line 1. Third, verifying station coordinates and planning layers from official sources, together with dated listings for Hanoi, will allow DiD to be run in both cities under the same specification. Fourth, measuring access mode to stations directly and using congestion-aware travel times will test the hypothesis that the flat gradient reflects motorised access rather than a market that does not price the station.</p>
+<p>The conclusion of the paper comes down to three points. On evidence: asking prices around Metro Line 1 are conditionally higher near stations, but the premium is flat within the corridor, concentrated in land, heterogeneous across stations and already formed before the opening date. On mechanism: these features point to access value being absorbed into the development rights of convertible land along the corridor, with the market pricing infrastructure expectations from the construction phase. On policy: TOD boundaries should follow the walking network, be differentiated by station group, capture value through development rights and be fixed before the investment decision, with affordable-housing conditions to protect tenants. The evidence available allows statements about where and when value appears, but not yet about how much of it the rail line alone created.</p>
+
 <h1 id="en-appendix-four-key-robustness-tables">Appendix: four key
 robustness tables</h1>
 <p>The four tables below contain the tests cited in the main text.
