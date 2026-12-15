@@ -48,16 +48,16 @@ Status: work in progress. Everything shown is descriptive. The data are asking p
 - Your browser does contact third parties when you open the page: Esri and OpenStreetMap tile servers for base maps, and Google Fonts for typefaces. Those providers can see your IP address under their own policies.
 - To report a security problem, open a GitHub issue without exploit details or personal data, or use GitHub’s private vulnerability reporting if it is enabled for this repository.
 
-## Final results (updated 18 November 2026)
+## Current results (preliminary, updated 18 November 2026)
 
-- HCMC: matching ATT within 500 m is 0.204 (SE 0.118, about +22.6%); hedonic baseline (5-km FE) is −0.153 (SE 0.026), shrinking to −0.059 (p CR1 = 0.085, wild bootstrap p = 0.218) with 2-km FE. Only 8% of placebo ATTs exceed the real ATT. Hanoi: ATT 0.052 (SE 0.069); 62% of placebo ATTs exceed real.
+- HCMC: the matched conditional difference within 500 m (labelled ATT in the code; a conditional difference, not a causal effect of the Metro) is 0.204 (SE 0.118, about +22.6%); hedonic baseline (5-km FE) is −0.153 (SE 0.026), shrinking to −0.059 (p CR1 = 0.085, wild bootstrap p = 0.218) with 2-km FE. Only 8% of placebo ATTs exceed the real ATT. Hanoi: ATT 0.052 (SE 0.069); 62% of placebo ATTs exceed real.
 - Before–after: ward difference-in-differences with 2019–2024 Wayback listings (expanded sample) gives −0.065 (SE 0.063; bootstrap p = 0.31); no increase in the near-station gap after opening. Pre-trends are not flat.
 - The `final-s` section of the site shows these results; older panels come from preliminary runs.
 
 ## Method and main numbers in brief
 
 - Hedonic regressions of ln asking price per m² on ln distance to the nearest station, with property attributes, distance to the centre and location fixed effects; local-linear spatial discontinuity checks at 500 m and 800 m as diagnostics only; spatial lag, error and Durbin models; geographically weighted regression and random forest with SHAP for exploration.
-- Pooled Chợ Tốt–GuLand run of 24 October 2026 (exploratory, not frozen): 35,528 listings with common support, 34,174 after trimming. Elasticity of asking price to distance −0.263 (95% CI −0.302 to −0.225) with 5 km cell fixed effects; −0.089 (95% CI −0.228 to 0.049) with 500 m cell fixed effects.
+- Earlier pooled Chợ Tốt–GuLand run of 24 October 2026 (exploratory, not frozen; see Current results above for the later run): 35,528 listings with common support, 34,174 after trimming. Elasticity of asking price to distance −0.263 (95% CI −0.302 to −0.225) with 5 km cell fixed effects; −0.089 (95% CI −0.228 to 0.049) with 500 m cell fixed effects.
 - Reading: a continuous gradient, no support for a step at conventional radii, and much of the raw gradient is location. The effect of the Metro itself is not identified.
 - Daily runs only monitor. A paper uses one run frozen on a date declared in advance; later data are holdout and the specification is not changed after seeing results.
 
